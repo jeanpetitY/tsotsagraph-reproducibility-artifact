@@ -1,0 +1,20 @@
+{
+  "input_file": "data/context/fdc_component_contextual_test.jsonl",
+  "gold_file": "data/gold/fdc/fdc_component_reviewed.csv",
+  "reviewed_subject_count": 124,
+  "evaluable_subject_count": 123,
+  "negative_subject_count": 1,
+  "missing_subject_count": 0,
+  "prediction_count": 124,
+  "correct_prediction_count": 117,
+  "precision": 0.9435,
+  "recall": 0.9512,
+  "f1": 0.9474,
+  "coverage": 1.0,
+  "hits_at_1": 0.9512,
+  "hits_at_5": 1.0,
+  "mrr": 0.9729,
+  "missing_subjects": [],
+  "split_file": "data/splits/fdc_component_split.json",
+  "partition": "test"
+}

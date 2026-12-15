@@ -1,0 +1,6 @@
+kind,question_id_a,question_id_b,similarity,question_a,question_b,duplicate_author_code,duplicate_source_row
+near_duplicate,external.71d5c3c3eaa7eab4,external.ddb87d3ee7f7b8b6,0.9474,What is vitamin A needed for?,What is vitamin B6 needed for?,,
+near_duplicate,external.441ac02e54f3cde8,external.1a99bfd1ce37ddea,0.9756,Which African foods are rich in vitamin A?,Which African foods are rich in vitamin E?,,
+near_duplicate,external.ac594e107d67b3e7,external.9d5d8c5248360cb3,0.9492,What is vitamin B1 also called?,What is vitamin C also called?,,
+near_duplicate,external.9ff9581176ff89c7,external.5c32e61c160a4fb7,0.9355,Which vitamins are fat-soluble?,Which vitamins are water-soluble?,,
+near_duplicate,external.d9c2d74ea281319d,external.4a13e4f86b0ee706,0.9778,How much vitamin C does an adult need per day?,How much vitamin A does an adult need per day?,,

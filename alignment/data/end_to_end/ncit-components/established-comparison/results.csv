@@ -1,0 +1,12 @@
+system,family,candidate_scope,precision,recall,f1,coverage,top1_accuracy,candidate_recall_at_k,report
+Lexical,internal comparator,candidate-constrained,0.3143,0.3548,0.3333,0.9545,0.3548,1.0,ncit_component_lexical_test.json
+Embedding,internal comparator,candidate-constrained,0.6393,0.4194,0.5065,0.5545,0.5806,1.0,ncit_component_embedding_test.json
+Qwen3-8B label-only,internal comparator,candidate-constrained,0.6596,0.6667,0.6631,0.8545,0.6667,1.0,ncit_component_llm_qwen3_8b_test.json
+Qwen3-8B + context,internal comparator,candidate-constrained,0.79,0.8495,0.8187,0.9091,0.8495,1.0,ncit_component_llm_context_qwen3_8b_test.json
+OntoAligner fuzzy,established matcher,complete target vocabulary,0.45454545454545453,0.5376344086021505,0.4926108374384236,1.0,0.45454545454545453,0.5376344086021505,ontoaligner-fuzzy/evaluation.json
+OntoAligner TF-IDF,established matcher,complete target vocabulary,0.2727272727272727,0.3225806451612903,0.2955665024630542,1.0,0.2727272727272727,0.6129032258064516,ontoaligner-tfidf/evaluation.json
+OntoAligner SBERT,established matcher,complete target vocabulary,0.4909090909090909,0.5806451612903226,0.5320197044334976,1.0,0.4909090909090909,0.8602150537634409,ontoaligner-sbert-minilm/evaluation.json
+OLaLa + Qwen3-8B,established matcher,complete target vocabulary,0.4636363636363636,0.5483870967741935,0.5024630541871921,1.0,0.4636363636363636,0.978494623655914,ontoaligner-olala-qwen3-8b/evaluation.json
+LogMap 4.0,established matcher,complete target vocabulary,0.41333333333333333,0.3333333333333333,0.36904761904761907,0.6818181818181818,0.2818181818181818,0.4731182795698925,logmap-4.0/evaluation.json
+BERTMapLt 0.9.3,established matcher,complete target vocabulary,0.4246575342465753,0.3333333333333333,0.37349397590361444,0.6636363636363637,0.2818181818181818,0.6021505376344086,bertmaplt-0.9.3/evaluation.json
+Qwen3-8B-context-full-vocabulary,proposed method,complete target vocabulary,0.6667,0.7527,0.7071,0.9545,0.7527,0.9355,${ARTIFACT_ROOT}/alignment/data/end_to_end/ncit-components/ncit_context_qwen3_8b_evaluation.json

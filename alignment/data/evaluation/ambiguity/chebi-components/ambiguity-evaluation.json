@@ -1,0 +1,109 @@
+{
+  "ambiguity_definition": {
+    "default_interpretation": "exact lexical tie",
+    "feature": "top-two frozen lexical candidate score margin",
+    "requires_at_least_two_candidates": true,
+    "threshold": 0.0,
+    "uses_gold": false
+  },
+  "bootstrap_samples": 10000,
+  "interaction": {
+    "accuracy_delta_difference": 0.015384615384615385,
+    "confidence_interval_95": {
+      "lower": 0.0,
+      "upper": 0.046153846153846156
+    }
+  },
+  "partition": "test",
+  "provenance": {
+    "baseline": {
+      "path": "data/context/chebi_component_llm_qwen3_8b.jsonl",
+      "sha256": "945349778e294c5761b3c0fee77f4494d0976b6a94556ca0a02c5395f04ebc05",
+      "size_bytes": 232733
+    },
+    "candidates": {
+      "path": "data/candidates/chebi_component_candidates.jsonl",
+      "sha256": "5e031bb48f370b9fb6ff3218c5878faa414f32e68bff9fea4d9f91fd4555710a",
+      "size_bytes": 85941
+    },
+    "gold": {
+      "path": "data/gold/chebi/chebi_component_reviewed.csv",
+      "sha256": "06daa5680bfb8bf8176fd4bd89884cdfa229fafb3e26c22a8b75cb852f1bb913",
+      "size_bytes": 51406
+    },
+    "method": {
+      "path": "data/context/chebi_component_llm_context_qwen3_8b_test.jsonl",
+      "sha256": "060869e899fdb6e7a5149a2d179b927247166d91e475543c5fc1177e32db0229",
+      "size_bytes": 345982
+    },
+    "split": {
+      "path": "data/splits/chebi_component_split.json",
+      "sha256": "7f0ff1c3690876c7757ee112618cc78d111afa68c52220879375a242cde71078",
+      "size_bytes": 7064
+    }
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "strata": {
+    "ambiguous": {
+      "accuracy_delta": 0.015384615384615385,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0,
+        "upper": 0.046153846153846156
+      },
+      "baseline": {
+        "accuracy": 0.7846153846153846,
+        "coverage": 0.9692,
+        "f1": 0.8197,
+        "precision": 0.7937,
+        "recall": 0.8475
+      },
+      "mcnemar_exact_p": 1.0,
+      "method": {
+        "accuracy": 0.8,
+        "coverage": 0.9846,
+        "f1": 0.8293,
+        "precision": 0.7969,
+        "recall": 0.8644
+      },
+      "subject_count": 65,
+      "transitions": {
+        "correction": 1,
+        "regression": 0,
+        "stable_correct": 51,
+        "stable_error": 13
+      }
+    },
+    "non_ambiguous": {
+      "accuracy_delta": 0.0,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "baseline": {
+        "accuracy": 0.9459459459459459,
+        "coverage": 0.973,
+        "f1": 0.9722,
+        "precision": 0.9722,
+        "recall": 0.9722
+      },
+      "mcnemar_exact_p": 1.0,
+      "method": {
+        "accuracy": 0.9459459459459459,
+        "coverage": 0.973,
+        "f1": 0.9722,
+        "precision": 0.9722,
+        "recall": 0.9722
+      },
+      "subject_count": 37,
+      "transitions": {
+        "correction": 0,
+        "regression": 0,
+        "stable_correct": 35,
+        "stable_error": 2
+      }
+    }
+  },
+  "subject_count": 102,
+  "task": "chebi-components"
+}

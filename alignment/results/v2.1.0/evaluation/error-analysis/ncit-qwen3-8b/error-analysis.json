@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "task": "NCIT components",
+  "partition": "test",
+  "subject_count": 110,
+  "baseline": {
+    "name": "llm-qwen3-8b",
+    "file": "data/context/ncit_component_llm_qwen3_8b.jsonl",
+    "sha256": "1a4a22b1133c90a6419d229210c8c0400bffc1647df2909952781f72c4468c65",
+    "states": {
+      "abstained_positive": 2,
+      "correct_abstention": 14,
+      "correct_match": 62,
+      "false_positive": 3,
+      "wrong_target": 29
+    }
+  },
+  "method": {
+    "name": "llm-context-qwen3-8b",
+    "file": "data/context/ncit_component_llm_context_qwen3_8b_test.jsonl",
+    "sha256": "52494241369baf7bbcafe7465655262f9ab1abb3b2a88540c7b3117d96400d2e",
+    "states": {
+      "correct_abstention": 10,
+      "correct_match": 79,
+      "false_positive": 7,
+      "wrong_target": 14
+    }
+  },
+  "gold_file": "data/gold/ncit/ncit_component_reviewed.csv",
+  "gold_sha256": "d6c9c41e043b20f038dcfcb678ebca37ea5361f312b35db0bda9de2adf5da74b",
+  "split_file": "data/splits/ncit_component_split.json",
+  "split_sha256": "4f229bc8ad62a72dc430b8e29771ba59cff5b8ca41ab6f99153ebba38276b7e1",
+  "transitions": {
+    "correction": 18,
+    "preserved_correct": 71,
+    "preserved_error": 16,
+    "regression": 5
+  },
+  "actions_by_transition": {
+    "abstain": {
+      "preserved_correct": 8
+    },
+    "keep": {
+      "preserved_correct": 63,
+      "preserved_error": 16
+    },
+    "override": {
+      "correction": 18,
+      "regression": 5
+    }
+  }
+}

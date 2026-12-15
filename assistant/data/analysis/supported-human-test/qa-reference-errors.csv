@@ -1,0 +1,53 @@
+question_id,category,error_type,question,abstention_reason,predicted_answer,answer_f1
+supported.053498c5096bad68,geographic_provenance,abstention,"What is the geographical provenance of Pearl millet, IKMP 7 variety, whole grains, raw , n=1?",unsupported_question_type,[],0.0
+supported.071429400b4f7721,nutrient_lookup,abstention,"How much total monounsaturated fatty acids is present in a 100 g portion of Melon seed, small, elongated, kernel only, dried, raw?",component_not_resolved,[],0.0
+supported.085c8e866530e00c,nutrient_lookup,abstention,"What is the reported protein level in 100 g of Maize, combined varieties, whole kernel, dry, raw?",unsupported_question_type,[],0.0
+supported.09efd6484a1aefb8,geographic_provenance,abstention,What is the country of origin for Saka’a leaves?,unsupported_question_type,[],0.0
+supported.0a5aaaf6345f6e4c,ingredient_relation,abstention,Which components make up Banana stew?,unsupported_question_type,[],0.0
+supported.0bebd91b7f27490d,food_composition,abstention,"What nutritional measurements are available for Squash, fresh-AP?",unsupported_question_type,[],0.0
+supported.0d150eb2b7f24381,geographic_provenance,abstention,What country or countries is Sweet baobab paste associated with?,unsupported_question_type,[],0.0
+supported.1007e498ddab95c8,geographic_provenance,abstention,What country association is recorded for Djindja and chilli\pepper?,unsupported_question_type,[],0.0
+supported.13f06d606f711b2b,food_composition,abstention,"What nutritional constituents are reported for Sorghum, whole grains, white, boiled (without salt), drained?",unsupported_question_type,[],0.0
+supported.1524770f3dfcfd60,food_composition,abstention,What nutritional information is recorded for nouilles?,unsupported_question_type,[],0.0
+supported.1973c8bb96ac96bb,food_composition,abstention,"Which nutrients or related components are listed for Mackerel, fillet, grilled (without salt or fat)?",unsupported_question_type,[],0.0
+supported.1b7eddf5277cc7bd,geographic_provenance,abstention,Which country is English style with egusi linked to?,unsupported_question_type,[],0.0
+supported.1bfa019f165754c2,nutrient_comparison,abstention,"How do Onion, fresh, raw and Onion, fresh, boiled (as part of a recipe) compare in total polyunsaturated fatty acids?",unsupported_question_type,[],0.0
+supported.2995a479f552df41,nutrient_comparison,abstention,"Looking at equal 100 g portions, which has more preformed niacin: Camel meat, stewed (as part of a recipe) or Beef meat, ground, ca. 10% fat, raw?",unsupported_question_type,[],0.0
+supported.2ad08f46d0a44672,nutrient_comparison,abstention,"Between cowpeas and degermed white maize, boiled and cowpeas and fonio, boiled, which one contains a higher amount of total saturated fatty acids?",component_not_resolved,[],0.0
+supported.2b69f927b89f34fd,nutrient_comparison,abstention,"Which contains the larger amount of Vitamin B12 in 100 g, Beef meat, lean, ca. 5% fat, stewed (as part of a recipe) or Chicken liver, grilled (without salt or fat)?",unsupported_question_type,[],0.0
+supported.31847f9327a57d84,food_composition,abstention,"What nutritional constituents are reported for Rice, brown, boiled (as part of a recipe)?",unsupported_question_type,[],0.0
+supported.3f67f81eec1c607e,nutrient_comparison,abstention,"What is the difference in energy (kJ) between Ground bean, dry, raw and Ground bean, not soaked, boiled (without salt), drained?",unsupported_question_type,[],0.0
+supported.43aa2e022c5b68a3,nutrient_comparison,abstention,"Per 100 g, which food has a greater amount of Magnesium: Bean, green, boiled (without salt), drained or Cabbage, white, raw?",unsupported_question_type,[],0.0
+supported.5477d40b67aee0c1,food_composition,abstention,"Which nutrients make up North African catfish, fillet, steamed (without salt)?",unsupported_question_type,[],0.0
+supported.557e0aa44d203674,geographic_provenance,abstention,What country is associated with the food item Others sea and fresh fish?,unsupported_question_type,[],0.0
+supported.5714b1af32901400,ingredient_relation,abstention,What are the reported components in Nnem salé?,unsupported_question_type,[],0.0
+supported.6166f9f6e73f0990,geographic_provenance,abstention,Which country's food records include foutou of cassava and ripe plantain?,unsupported_question_type,[],0.0
+supported.6fda0641d6e36522,food_composition,abstention,"Which nutrients are documented for Rice, white, boiled (without salt), drained?",unsupported_question_type,[],0.0
+supported.740c28b2abe57199,food_composition,abstention,"What does the nutritional profile of North African catfish, fillet, raw include?",unsupported_question_type,[],0.0
+supported.790084ca5bc157f7,nutrient_comparison,abstention,"How do Teff, whole grains, raw and Porridge, tô, from wholegrain yellow maize meal (without salt) compare regarding vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]?",unsupported_question_type,[],0.0
+supported.7ebdcd306576146d,food_composition,abstention,"What nutritional profile is reported for African yam bean, soaked, boiled in different water (without salt), drained?",unsupported_question_type,[],0.0
+supported.80ade8fe4f79a1c8,nutrient_lookup,abstention,"For 100 g of Breastmilk, mature, what is the amount of Calcium?",unsupported_question_type,[],0.0
+supported.8293751d8715f74a,nutrient_lookup,abstention,"What is the level of linoleic acid in Chicken, light meat without skin, raw?",unsupported_question_type,[],0.0
+supported.831929e3f6b47f98,geographic_provenance,abstention,What country is associated with Cocoyam?,unsupported_question_type,[],0.0
+supported.84e5289942329777,geographic_provenance,abstention,Which country do Paï leaves originate from?,unsupported_question_type,[],0.0
+supported.87ac2164685eb69f,geographic_provenance,abstention,From which country does Millet porridge with sugar come?,unsupported_question_type,[],0.0
+supported.89556343735ec428,nutrient_comparison,abstention,"Of Yam, tuber, pale, boiled (as part of a recipe) and jute mallow leaf sauce with lamb, vegetables, fermented African locust beans and red palm oil, which has more Beta-carotene in a 100 g portion?",unsupported_question_type,[],0.0
+supported.97b7186e3ea97677,geographic_provenance,abstention,Which country is associated with Dried and smoked fish and shrimps?,unsupported_question_type,[],0.0
+supported.994af425d991be64,ingredient_relation,abstention,Which food items are used to make Eru fufu?,unsupported_question_type,[],0.0
+supported.9cd72e6c777e73ef,nutrient_lookup,abstention,"What is the quantity of beta-carotene equivalents or [beta-carotene] in Guinea fowl meat, stewed (as part of a recipe)?",unsupported_question_type,[],0.0
+supported.a0ba2fa66d95f3ce,nutrient_lookup,abstention,"What amount of Alpha-linolenic acid does a 100 g serving of Camel meat, grilled (without salt or fat) provide?",unsupported_question_type,[],0.0
+supported.af8d7c70546fd161,ingredient_relation,abstention,What goes into preparing Lombo?,unsupported_question_type,[],0.0
+supported.b28185442e2cb4e3,food_composition,abstention,"Which nutrients are found in Cowpea, dehulled, raw?",unsupported_question_type,[],0.0
+supported.bf86632a30d32f4c,nutrient_lookup,abstention,"What quantity of Riboflavin (vitamin B2) is reported for 100 g of Crab, flesh (body and claw), raw?",unsupported_question_type,[],0.0
+supported.c46a39f1745377f6,geographic_provenance,abstention,What is the recorded country association for Baobab soup -beef meat?,unsupported_question_type,[],0.0
+supported.c78ed34cd3358378,food_composition,partial_answer,"Which nutritional components are reported for Drumstick,leaves,raw?",,"[""Ash"", ""calcium"", ""carbohydrate available"", ""Copper"", ""Energy"", ""Fat"", ""Fibre"", ""Folate"", ""Iron"", ""Magnesium"", ""Niacin"", ""Phosporus"", ""Potassium"", ""protein"", ""Riboflavine"", ""Sodium"", ""ß-carotene equivalent"", ""Thiamin"", ""Vitamin A-RAE"", ""Vitamin B6"", ""Vitamin C"", ""vitamin E"", ""Water"", ""Zinc""]",0.9583333333333334
+supported.c8a5a4cba4f99667,nutrient_lookup,abstention,"What is the amount of Thiamine (vitamin B1) in 100 g of Vegetable oil, unfortified?",unsupported_question_type,[],0.0
+supported.cd0b08fa48fc4b04,geographic_provenance,abstention,"What country is associated with Pearl millet, IKMP 13 variety, whole grains, raw , n=1?",unsupported_question_type,[],0.0
+supported.d59fb9d966b7ea60,geographic_provenance,abstention,Which national food context is associated with Yellow soup with sissongo leaves?,unsupported_question_type,[],0.0
+supported.d96f954c8e5ec52b,nutrient_comparison,abstention,"How do Wheat flour, wholemeal, unfortified and Rice, white, polished, boiled (as part of a recipe) compare in total monounsaturated fatty acids?",unsupported_question_type,[],0.0
+supported.da19ccf11d5e13fc,nutrient_comparison,abstention,"Between Carbonated drink (e.g. Coca-Cola, Sprite) and Oil palm, nut (kernel), shelled, raw, which contains more available carbohydrate per 100 g?",unsupported_question_type,[],0.0
+supported.dc97a214e8f7f2ab,food_composition,abstention,"What nutrients and chemical components are present in Termite, dried, raw?",unsupported_question_type,[],0.0
+supported.f3aeada033a68499,geographic_provenance,abstention,Which country is Stock cube and salt associated with?,unsupported_question_type,[],0.0
+supported.f80d88341d52efe0,nutrient_lookup,abstention,"What amount of zinc is found in Pearl millet, flour (bran removed)?",unsupported_question_type,[],0.0
+supported.f99b88b32049640d,geographic_provenance,abstention,Which country is linked to Coucouma in the food records?,unsupported_question_type,[],0.0
+supported.fae22905095df5c6,food_composition,abstention,What components are included in the nutritional profile of sausage?,unsupported_question_type,[],0.0

@@ -1,0 +1,64 @@
+{
+  "accepted_reference_count": 93,
+  "artifacts": {
+    "entity-map.csv": {
+      "path": "data/established_matchers/ncit-components/entity-map.csv",
+      "sha256": "01f72ccbe176511fbc8c375ba53b82243b54e60e2b80d33a97244127e989cb99",
+      "size_bytes": 44793179
+    },
+    "reference.rdf": {
+      "path": "data/established_matchers/ncit-components/reference.rdf",
+      "sha256": "6c315bdf92f362540ae30e60a857bced226dc54ba5e776ae16bf83444a37c901",
+      "size_bytes": 42338
+    },
+    "reference.tsv": {
+      "path": "data/established_matchers/ncit-components/reference.tsv",
+      "sha256": "b0fa30f2a1da79b27bdf770f16e93537c6e54a67e9383a9e7e0e502aa3de0bef",
+      "size_bytes": 20532
+    },
+    "source-proxy.owl": {
+      "path": "data/established_matchers/ncit-components/source-proxy.owl",
+      "sha256": "54bf458ca87bc09c0984048004f5618011cd0e801442feba6e56d0fb7bd97f39",
+      "size_bytes": 29826
+    },
+    "target-proxy.owl": {
+      "path": "data/established_matchers/ncit-components/target-proxy.owl",
+      "sha256": "405dd88b83a409b917ea0532dfe6098a070f45a91eb77b402f996ffef872f8a3",
+      "size_bytes": 91946898
+    }
+  },
+  "inputs": {
+    "gold": {
+      "path": "data/gold/ncit/ncit_component_reviewed.csv",
+      "sha256": "d6c9c41e043b20f038dcfcb678ebca37ea5361f312b35db0bda9de2adf5da74b",
+      "size_bytes": 121326
+    },
+    "graph": {
+      "path": "../download/releases/v2.1.0/tsotsa_food_kg_v2.1.0.ttl",
+      "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+      "size_bytes": 41076522
+    },
+    "split": {
+      "path": "data/splits/ncit_component_split.json",
+      "sha256": "4f229bc8ad62a72dc430b8e29771ba59cff5b8ca41ab6f99153ebba38276b7e1",
+      "size_bytes": 7580
+    },
+    "target_terms": {
+      "path": "source/ncit/ncit_terms.jsonl",
+      "sha256": "6f4bfd69a110e2041bc1953c1e4a0d5d8654b4fab14adc869e594dc3a08446c6",
+      "size_bytes": 47235989
+    }
+  },
+  "limitations": [
+    "Proxy owl:Class declarations do not change the source KG semantics.",
+    "Matcher equivalence output is mapped back to rdf:type for evaluation.",
+    "The proxy preserves labels and aliases but not full graph structure."
+  ],
+  "partition": "test",
+  "proxy_semantics": "class-to-class equivalence used only as matcher I/O",
+  "schema_version": 1,
+  "source_count": 110,
+  "target_count": 209910,
+  "target_kind": "biomedical_concept",
+  "task_semantics": "TSOTSA individual-to-external-class rdf:type prediction"
+}

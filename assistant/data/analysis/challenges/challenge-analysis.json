@@ -1,0 +1,145 @@
+{
+  "protocol": {
+    "analysis": "paired_full_pipeline_robustness",
+    "config": "experiments/qa-challenge-analysis.json",
+    "config_sha256": "00bc3ae98e05d2ff70cd52cceef62204f77b7266196ac7d44ba11340fcb87853",
+    "reference_condition": "hybrid_kag",
+    "case_count": 100,
+    "bootstrap_samples": 10000,
+    "seed": 42,
+    "accuracy_test": "two_sided_exact_mcnemar",
+    "multiple_testing_correction": "holm"
+  },
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "conditions": {
+    "kg_query": {
+      "label": "KG query-only",
+      "case_count": 100,
+      "clean_accuracy": 0.97,
+      "clean_accuracy_ci95": [
+        0.93,
+        1.0
+      ],
+      "noisy_accuracy": 0.53,
+      "noisy_accuracy_ci95": [
+        0.43,
+        0.63
+      ],
+      "robustness_drop": 0.44,
+      "noisy_coverage": 0.56,
+      "appropriate_abstention_rate": 1.0,
+      "failure_stage_counts": {
+        "not_recorded": 100
+      },
+      "files": {
+        "robustness": "data/runs/kg-query/robustness.predictions.jsonl",
+        "robustness_sha256": "36901b13db91163c47e59f0fccfbee8e19f044d86b7150fbdeca76484a0e22f9",
+        "abstention": "data/runs/kg-query/abstention.predictions.jsonl",
+        "abstention_sha256": "0cc791ac91479c19394ca21be5eb7967c018c63bb4bc92686116e97db68b581a",
+        "summary": "data/runs/kg-query/challenges.summary.json",
+        "summary_sha256": "a53053a7092b2bcc1e4a722baf03d2f2d169373557e2e68692ed2b748b0c7d69"
+      }
+    },
+    "semantic_rag": {
+      "label": "Semantic RAG",
+      "case_count": 100,
+      "clean_accuracy": 0.72,
+      "clean_accuracy_ci95": [
+        0.63,
+        0.81
+      ],
+      "noisy_accuracy": 0.7,
+      "noisy_accuracy_ci95": [
+        0.61,
+        0.79
+      ],
+      "robustness_drop": 0.02,
+      "noisy_coverage": 0.96,
+      "appropriate_abstention_rate": 0.96,
+      "failure_stage_counts": {
+        "answer_generation": 12,
+        "entity_resolution": 17,
+        "llm_abstention": 2,
+        "semantic_retrieval": 10,
+        "success": 59
+      },
+      "files": {
+        "robustness": "data/runs/semantic-llm/robustness.predictions.jsonl",
+        "robustness_sha256": "f5154ee90c23dedf6c2e2cc590aeedc3e99af85e9b2b20e0bd1a97051c4959bd",
+        "abstention": "data/runs/semantic-llm/abstention.predictions.jsonl",
+        "abstention_sha256": "203d60520c352b7fb74840154cb52c32c7b79d808d1eaef5c11f22dd455ca4a4",
+        "summary": "data/runs/semantic-llm/challenges.summary.json",
+        "summary_sha256": "aeee726e6f6e0c7adf1b58f1ebd1e564ea65e4fa5d9beb3d59ec032e3e91f1e4"
+      }
+    },
+    "hybrid_kag": {
+      "label": "Hybrid KAG",
+      "case_count": 100,
+      "clean_accuracy": 0.99,
+      "clean_accuracy_ci95": [
+        0.97,
+        1.0
+      ],
+      "noisy_accuracy": 0.8,
+      "noisy_accuracy_ci95": [
+        0.72,
+        0.87
+      ],
+      "robustness_drop": 0.19,
+      "noisy_coverage": 0.86,
+      "appropriate_abstention_rate": 1.0,
+      "failure_stage_counts": {
+        "entity_resolution": 14,
+        "semantic_retrieval": 10,
+        "success": 76
+      },
+      "files": {
+        "robustness": "data/runs/hybrid-kag/robustness.predictions.jsonl",
+        "robustness_sha256": "1b7764263febecd3ce25344b723ed0be1663c7c280a29e57f216afdc6d6f830c",
+        "abstention": "data/runs/hybrid-kag/abstention.predictions.jsonl",
+        "abstention_sha256": "bdb54b3e267f59872a8b44a746959b376e87dd56a3366de22752a2ba67243b97",
+        "summary": "data/runs/hybrid-kag/challenges.summary.json",
+        "summary_sha256": "4d01de8467217d272160f620057cae63a11a3cc51e15ff10cca7420b0f7260d5"
+      }
+    }
+  },
+  "pairwise_comparisons": [
+    {
+      "reference": "hybrid_kag",
+      "comparator": "kg_query",
+      "noisy_accuracy_difference": 0.27,
+      "difference_ci95": [
+        0.19,
+        0.36
+      ],
+      "reference_correct_comparator_wrong": 27,
+      "reference_wrong_comparator_correct": 0,
+      "discordant_pairs": 27,
+      "p_value": 1.4901161193847656e-08,
+      "holm_adjusted_p_value": 2.9802322387695312e-08,
+      "significant_at_0_05": true
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "semantic_rag",
+      "noisy_accuracy_difference": 0.1,
+      "difference_ci95": [
+        -0.01,
+        0.2
+      ],
+      "reference_correct_comparator_wrong": 20,
+      "reference_wrong_comparator_correct": 10,
+      "discordant_pairs": 30,
+      "p_value": 0.09873714670538902,
+      "holm_adjusted_p_value": 0.09873714670538902,
+      "significant_at_0_05": false
+    }
+  ]
+}

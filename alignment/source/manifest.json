@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "documented_at": "2026-09-10",
+  "path_base": "alignment module directory",
+  "sources": {
+    "orkg_source_export": {
+      "version": null,
+      "source_type": "live ORKG graph export",
+      "snapshot_date": "2026-09-10",
+      "downloaded_at": "2026-09-10T12:35:02+02:00",
+      "path": "../download/data/food_graph.ttl",
+      "intended_release_output": "TSOTSAGraph v2.1.0",
+      "sha256": "02e73ae27afb73b1e0a4dba598211ce311396d3217c5af5fc049859f33edb700"
+    },
+    "foodon": {
+      "version": "2025-12-30",
+      "version_iri": "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl",
+      "snapshot_date": "2026-08-27",
+      "files": {
+        "ontology": {
+          "path": "source/foodon/foodon.owl",
+          "sha256": "1e11fc50283c6498697a7aca9606c9d914f1cda71cc5510e006d949c32df7db0"
+        },
+        "synonyms": {
+          "path": "source/foodon/foodon-synonyms.tsv",
+          "sha256": "1900fb2c80d834287cfdd0b52a98957b18269e86c197617711bc3a5d8541deb2"
+        }
+      }
+    },
+    "foodkg": {
+      "version": null,
+      "version_note": "The public endpoint does not expose an upstream release identifier in the local snapshot.",
+      "endpoint": "https://inciteprojects.idea.rpi.edu/foodkg/namespace/kb",
+      "snapshot_date": "2026-08-28",
+      "term_count": 703295,
+      "path": "source/foodkg/foodkg_terms.jsonl",
+      "sha256": "b6a7400cc9518207867f983cec03a027d3e8aa24e48525ec7c8bf256cc5f7fd6"
+    },
+    "fdc": {
+      "version": "Foundation Foods 2026-04-30",
+      "upstream_release_date": "2026-04-30",
+      "source_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-04-30.zip",
+      "snapshot_date": "2026-09-10",
+      "term_count": 477,
+      "selection_policy": "All rows from the upstream nutrient.csv table are retained; no local nutrient filtering is applied.",
+      "files": {
+        "official_archive": {
+          "path": "source/fdc/releases/FoodData_Central_foundation_food_csv_2026-04-30.zip",
+          "sha256": "70457ee9d9342f43bda2010318c85f04210c689fdeb9cd2da4c513b0e8dbc655"
+        },
+        "nutrients": {
+          "path": "source/fdc/nutrients.csv",
+          "sha256": "20879071b3a996eb3190c8767030781011712d3d5f22f7655d9e1e58cff16c03"
+        }
+      }
+    },
+    "chebi": {
+      "version": "255",
+      "version_iri": "http://purl.obolibrary.org/obo/chebi/255/chebi.owl",
+      "upstream_release_date": "2026-09-09",
+      "snapshot_date": "2026-09-10",
+      "term_count": 218533,
+      "files": {
+        "ontology": {
+          "path": "source/chebi/chebi.owl",
+          "sha256": "1d3392298f71ed8f099c69107416d41b7b85fb61228eb1649b86210a55ae4ea9"
+        },
+        "terms": {
+          "path": "source/chebi/chebi_terms.jsonl",
+          "sha256": "bc9838abd2a94f4650b53514745c90330fc244ad0040dfca235604d4260972c9"
+        },
+        "context": {
+          "path": "source/chebi/chebi_context.jsonl",
+          "sha256": "2a066ebe5e51354fc6389b1889ea2c0c1b191b870c402d70946aa7bb5bd60513",
+          "generated_at": "2026-09-15",
+          "scope": "151 target classes from chebi_component_candidates.jsonl",
+          "candidate_sha256": "5e031bb48f370b9fb6ff3218c5878faa414f32e68bff9fea4d9f91fd4555710a",
+          "features": ["direct superclass labels", "definitions"]
+        }
+      }
+    },
+    "ncit": {
+      "version": "26.02d",
+      "version_iri": "http://purl.obolibrary.org/obo/ncit/releases/2026-03-19/ncit.owl",
+      "upstream_release_date": "2026-03-19",
+      "snapshot_date": "2026-09-10",
+      "term_count": 209910,
+      "files": {
+        "ontology": {
+          "path": "source/ncit/ncit.owl",
+          "sha256": "1f89a02063ff807183dcdc8eac43ef88f65d5eb525cc88709ee8c57fa5f9e780"
+        },
+        "terms": {
+          "path": "source/ncit/ncit_terms.jsonl",
+          "sha256": "6f4bfd69a110e2041bc1953c1e4a0d5d8654b4fab14adc869e594dc3a08446c6"
+        },
+        "context": {
+          "path": "source/ncit/ncit_context.jsonl",
+          "sha256": "41ebad3bfc6ec3810d74ef89a0dd0072620c44443b3a7f35ccff0f044b4186ad",
+          "generated_at": "2026-09-15",
+          "scope": "225 target classes from ncit_component_candidates.jsonl",
+          "candidate_sha256": "e725e0db6aafb467e32e72f739d04b736ed27cf0e60238270bc8f90b14c3fa9c",
+          "features": ["direct superclass labels", "definitions"]
+        }
+      }
+    }
+  }
+}

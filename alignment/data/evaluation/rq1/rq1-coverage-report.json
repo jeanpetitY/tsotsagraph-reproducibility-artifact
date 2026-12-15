@@ -1,0 +1,238 @@
+{
+  "artifacts": {
+    "food_level_csv": "data/evaluation/rq1/fao-food-coverage.csv",
+    "paper_table_markdown": "data/evaluation/rq1/rq1-coverage-table.md",
+    "report_json": "data/evaluation/rq1/rq1-coverage-report.json"
+  },
+  "descriptive_coverage": {
+    "common_name": {
+      "assertion_count": 1026,
+      "coverage": 1.0,
+      "food_count": 1026,
+      "foods_with_value": 1026
+    },
+    "description": {
+      "assertion_count": 0,
+      "coverage": 0.0,
+      "food_count": 1026,
+      "foods_with_value": 0
+    },
+    "eaten_with": {
+      "assertion_count": 0,
+      "coverage": 0.0,
+      "food_count": 1026,
+      "foods_with_value": 0
+    },
+    "food_component": {
+      "assertion_count": 49787,
+      "coverage": 1.0,
+      "food_count": 1026,
+      "foods_with_value": 1026
+    },
+    "food_form": {
+      "assertion_count": 0,
+      "coverage": 0.0,
+      "food_count": 1026,
+      "foods_with_value": 0
+    },
+    "food_group": {
+      "assertion_count": 1025,
+      "coverage": 0.9990253411306043,
+      "food_count": 1026,
+      "foods_with_value": 1025
+    },
+    "food_image": {
+      "assertion_count": 0,
+      "coverage": 0.0,
+      "food_count": 1026,
+      "foods_with_value": 0
+    },
+    "food_type": {
+      "assertion_count": 0,
+      "coverage": 0.0,
+      "food_count": 1026,
+      "foods_with_value": 0
+    },
+    "geographical_area": {
+      "assertion_count": 1027,
+      "coverage": 0.9990253411306043,
+      "food_count": 1026,
+      "foods_with_value": 1025
+    },
+    "ingredient": {
+      "assertion_count": 3729,
+      "coverage": 0.9990253411306043,
+      "food_count": 1026,
+      "foods_with_value": 1025
+    },
+    "label": {
+      "assertion_count": 1026,
+      "coverage": 1.0,
+      "food_count": 1026,
+      "foods_with_value": 1026
+    },
+    "local_name": {
+      "assertion_count": 68,
+      "coverage": 0.06627680311890838,
+      "food_count": 1026,
+      "foods_with_value": 68
+    },
+    "provenance": {
+      "assertion_count": 1026,
+      "coverage": 1.0,
+      "food_count": 1026,
+      "foods_with_value": 1026
+    },
+    "rdf_type": {
+      "assertion_count": 4461,
+      "coverage": 1.0,
+      "food_count": 1026,
+      "foods_with_value": 1026
+    },
+    "sample_basis": {
+      "assertion_count": 1026,
+      "coverage": 1.0,
+      "food_count": 1026,
+      "foods_with_value": 1026
+    },
+    "scientific_name": {
+      "assertion_count": 843,
+      "coverage": 0.8216374269005848,
+      "food_count": 1026,
+      "foods_with_value": 843
+    }
+  },
+  "end_to_end_sample_estimates": {
+    "foodkg": {
+      "confidence_interval_95": {
+        "lower": 0.305,
+        "upper": 0.435
+      },
+      "interpretation": "adjudicated estimate for the historically unlinked sample; no direct projection to the full FAO population",
+      "primary_alignment_count": 74,
+      "primary_alignment_yield": 0.37,
+      "sample_source_count": 200
+    },
+    "foodon": {
+      "confidence_interval_95": {
+        "lower": 0.815,
+        "upper": 0.91
+      },
+      "interpretation": "adjudicated estimate for the historically unlinked sample; no direct projection to the full FAO population",
+      "primary_alignment_count": 173,
+      "primary_alignment_yield": 0.865,
+      "sample_source_count": 200
+    }
+  },
+  "historical_mapping_lower_bounds": {
+    "foodkg": {
+      "accepted_mapping_rows": 5,
+      "accepted_subject_count": 5,
+      "interpretation": "candidate-constrained historical lower bound",
+      "primary_population_coverage_lower_bound": 0.004873294346978557,
+      "primary_subject_count": 5,
+      "relation_counts": {
+        "skos:closeMatch": 5
+      }
+    },
+    "foodon": {
+      "accepted_mapping_rows": 35,
+      "accepted_subject_count": 35,
+      "interpretation": "candidate-constrained historical lower bound",
+      "primary_population_coverage_lower_bound": 0.0341130604288499,
+      "primary_subject_count": 35,
+      "relation_counts": {
+        "rdf:type": 35
+      }
+    }
+  },
+  "interpretation": {
+    "end_to_end": "Sample estimates are included only from completed, adjudicated end-to-end reports.",
+    "historical_mappings": "Reviewed historical mappings are candidate-constrained lower bounds, not estimates of target-resource absence.",
+    "internal": "Descriptive coverage is computed over all explicitly typed FAO West Africa foods in the frozen release. Direct template properties and rdf:type classification are reported separately."
+  },
+  "neighbourhood_richness": {
+    "component_observation_completeness": {
+      "observation_count": 49787,
+      "quantity_node_count": 49799,
+      "quantity_nodes_with_numeric_value": {
+        "count": 49457,
+        "coverage": 0.9931323922167111,
+        "denominator": 49799
+      },
+      "quantity_nodes_with_unit": {
+        "count": 49799,
+        "coverage": 1.0,
+        "denominator": 49799
+      },
+      "with_component_name": {
+        "count": 49787,
+        "coverage": 1.0,
+        "denominator": 49787
+      },
+      "with_quantity_value": {
+        "count": 49787,
+        "coverage": 1.0,
+        "denominator": 49787
+      }
+    },
+    "component_observation_links": 49787,
+    "components_per_food": {
+      "maximum": 54,
+      "mean": 48.52534113060429,
+      "median": 50.0,
+      "minimum": 14,
+      "q1": 48.0,
+      "q3": 50.0
+    },
+    "ingredient_links": 3729,
+    "ingredients_per_food": {
+      "maximum": 11,
+      "mean": 3.634502923976608,
+      "median": 4.0,
+      "minimum": 0,
+      "q1": 3.0,
+      "q3": 4.0
+    },
+    "unique_component_observations": 49787,
+    "unique_ingredient_resources": 661
+  },
+  "population_definition": {
+    "class_iri": "http://orkg.org/orkg/class/C133000",
+    "criterion": "explicit rdf:type ORKG FAO West Africa class",
+    "food_count": 1026
+  },
+  "provenance": {
+    "end_to_end_reports": {
+      "foodkg": {
+        "path": "data/end_to_end/evaluation/foodkg/evaluation.json",
+        "sha256": "462a12242f9d3c1fe539851fe495b98b552820f1596706a498993396dc64d6e5",
+        "size_bytes": 4018
+      },
+      "foodon": {
+        "path": "data/end_to_end/evaluation/foodon/evaluation.json",
+        "sha256": "47c137b8d871f222e58d37367aca9564b89fed4b61461ed4bf67173468dfee79",
+        "size_bytes": 4030
+      }
+    },
+    "graph": {
+      "path": "../download/releases/v2.1.0/tsotsa_food_kg_v2.1.0.ttl",
+      "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+      "size_bytes": 41076522
+    },
+    "mapping_files": {
+      "foodkg": {
+        "path": "data/gold/foodkg/foodkg_food_recipe_reviewed.csv",
+        "sha256": "76435a8d1d12e980afa2e7d0127f730416de8d408d7cc65b3102c0a8d8460ea6",
+        "size_bytes": 91139
+      },
+      "foodon": {
+        "path": "data/gold/foodon/foodon_food_class_reviewed.csv",
+        "sha256": "9b1b78154c0f8bfee2000748f3bd82a5dbdca16131645ffd5c056623577e6b7b",
+        "size_bytes": 34986
+      }
+    }
+  },
+  "schema_version": 1,
+  "study": "RQ1 African-food representation coverage"
+}

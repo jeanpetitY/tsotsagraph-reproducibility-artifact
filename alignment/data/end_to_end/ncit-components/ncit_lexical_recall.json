@@ -1,0 +1,35 @@
+{
+  "candidate_files": [
+    {
+      "path": "data/end_to_end/ncit-components/ncit_lexical_top10.jsonl",
+      "sha256": "5257f80b68ff30c2e4a592c6c4d3ec3596d801e66f2740e5137f96a4d38e1455"
+    }
+  ],
+  "control_subject_count": 93,
+  "gold_file": "data/gold/ncit/ncit_component_reviewed.csv",
+  "gold_sha256": "d6c9c41e043b20f038dcfcb678ebca37ea5361f312b35db0bda9de2adf5da74b",
+  "methods": {
+    "ncit_lexical_top10": {
+      "control_subject_count": 93,
+      "missed_subjects": [],
+      "mrr": 0.622222,
+      "recall_at_1": 0.354839,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0
+    },
+    "union": {
+      "control_subject_count": 93,
+      "missed_subjects": [],
+      "mrr": 0.622222,
+      "recall_at_1": 0.354839,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0
+    }
+  },
+  "ranks": [
+    1,
+    5,
+    10
+  ],
+  "schema_version": 1
+}

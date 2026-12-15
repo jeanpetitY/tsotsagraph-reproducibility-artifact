@@ -1,0 +1,778 @@
+{
+  "protocol": {
+    "analysis": "paired_final_test_analysis",
+    "config": "experiments/supported-human-qa-final-analysis.json",
+    "config_sha256": "3121f4b0bcdea555030183b84c8040a3a8fbd7a6eac1d04425166de265b21105",
+    "reference_condition": "hybrid_kag",
+    "question_count": 100,
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 42,
+    "confidence_level": 0.95,
+    "accuracy_test": "two_sided_exact_mcnemar",
+    "multiple_testing_correction": "holm"
+  },
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "conditions": {
+    "llm_only": {
+      "label": "LLM-only (closed book)",
+      "predictions": "data/runs/supported-human/llm-only/test.predictions.jsonl",
+      "predictions_sha256": "7c8c98d33edb3d3b29532e83cacd49cb5f0928b934d38ef3c564a792eb702fcf",
+      "question_count": 100,
+      "accuracy": 0.07,
+      "accuracy_ci95": [
+        0.03,
+        0.12
+      ],
+      "macro_f1": 0.107546,
+      "macro_f1_ci95": [
+        0.061149,
+        0.162252
+      ],
+      "coverage": 0.68,
+      "evidence_coverage": 0.0,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "provenance_completeness": 0.0,
+      "generation_error_count": 1
+    },
+    "semantic_rag": {
+      "label": "Semantic retrieval + LLM",
+      "predictions": "data/runs/supported-human/semantic-llm/test.predictions.jsonl",
+      "predictions_sha256": "ca6eeca21d92428085fc50d95123a23f5a08451083ca2a2c05ac3183000657bc",
+      "question_count": 100,
+      "accuracy": 0.64,
+      "accuracy_ci95": [
+        0.54,
+        0.73
+      ],
+      "macro_f1": 0.749788,
+      "macro_f1_ci95": [
+        0.669271,
+        0.823228
+      ],
+      "coverage": 0.94,
+      "evidence_coverage": 0.99,
+      "citation_coverage": 0.99,
+      "citation_validity": 0.99,
+      "provenance_completeness": 0.47,
+      "generation_error_count": 1
+    },
+    "kg_query_only": {
+      "label": "KG query-only",
+      "predictions": "data/runs/supported-human/kg-query/test.predictions.jsonl",
+      "predictions_sha256": "e76118536baa4856e0b585ef0bc0230dc75292bca8ec58ee58ae92f144000223",
+      "question_count": 100,
+      "accuracy": 0.47,
+      "accuracy_ci95": [
+        0.37,
+        0.57
+      ],
+      "macro_f1": 0.47,
+      "macro_f1_ci95": [
+        0.37,
+        0.57
+      ],
+      "coverage": 0.47,
+      "evidence_coverage": 0.47,
+      "citation_coverage": null,
+      "citation_validity": null,
+      "provenance_completeness": 0.45,
+      "generation_error_count": 0
+    },
+    "hybrid_kag": {
+      "label": "TSOTSAGraph-grounded hybrid KAG",
+      "predictions": "data/runs/supported-human/hybrid-kag/test.predictions.jsonl",
+      "predictions_sha256": "30e21076c617205f4a5450f4713bb23cf8ee56d1e58ad44f15f2b6c8ffdd8a4b",
+      "question_count": 100,
+      "accuracy": 0.48,
+      "accuracy_ci95": [
+        0.38,
+        0.58
+      ],
+      "macro_f1": 0.489583,
+      "macro_f1_ci95": [
+        0.39,
+        0.589167
+      ],
+      "coverage": 0.49,
+      "evidence_coverage": 0.49,
+      "citation_coverage": 0.49,
+      "citation_validity": 0.49,
+      "provenance_completeness": 0.49,
+      "generation_error_count": 0
+    },
+    "no_semantic": {
+      "label": "Hybrid KAG without semantic retrieval",
+      "predictions": "data/runs/supported-human/hybrid-kag/ablations/no-semantic.test.predictions.jsonl",
+      "predictions_sha256": "caaed36140872e88e0027e7520de93547350f2adabefb808a55cd9fb5dff18df",
+      "question_count": 100,
+      "accuracy": 0.47,
+      "accuracy_ci95": [
+        0.37,
+        0.57
+      ],
+      "macro_f1": 0.47,
+      "macro_f1_ci95": [
+        0.37,
+        0.57
+      ],
+      "coverage": 0.47,
+      "evidence_coverage": 0.47,
+      "citation_coverage": 0.47,
+      "citation_validity": 0.47,
+      "provenance_completeness": 0.45,
+      "generation_error_count": 0
+    },
+    "no_evidence": {
+      "label": "Hybrid KAG without RDF evidence",
+      "predictions": "data/runs/supported-human/hybrid-kag/ablations/no-evidence.test.predictions.jsonl",
+      "predictions_sha256": "72eb49d3b8aeca4c2d41823f7fcc664cb62b665d80db8cf142be6c1a0a4c6b68",
+      "question_count": 100,
+      "accuracy": 0.49,
+      "accuracy_ci95": [
+        0.39,
+        0.59
+      ],
+      "macro_f1": 0.49,
+      "macro_f1_ci95": [
+        0.4,
+        0.59
+      ],
+      "coverage": 0.49,
+      "evidence_coverage": 0.0,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "provenance_completeness": 0.49,
+      "generation_error_count": 0
+    },
+    "no_provenance": {
+      "label": "Hybrid KAG without provenance",
+      "predictions": "data/runs/supported-human/hybrid-kag/ablations/no-provenance.test.predictions.jsonl",
+      "predictions_sha256": "c37fe7cf7acdeae25f83ccc7d42b8cfab4231919c8616986ded71b34ac97a6d7",
+      "question_count": 100,
+      "accuracy": 0.48,
+      "accuracy_ci95": [
+        0.38,
+        0.58
+      ],
+      "macro_f1": 0.489583,
+      "macro_f1_ci95": [
+        0.39,
+        0.589167
+      ],
+      "coverage": 0.49,
+      "evidence_coverage": 0.49,
+      "citation_coverage": 0.49,
+      "citation_validity": 0.49,
+      "provenance_completeness": 0.0,
+      "generation_error_count": 0
+    }
+  },
+  "pairwise_comparisons": [
+    {
+      "reference": "hybrid_kag",
+      "comparator": "llm_only",
+      "accuracy_difference": 0.41,
+      "accuracy_difference_ci95": [
+        0.3,
+        0.52
+      ],
+      "macro_f1_difference": 0.382037,
+      "macro_f1_difference_ci95": [
+        0.269071,
+        0.485642
+      ],
+      "reference_correct_comparator_wrong": 45,
+      "reference_wrong_comparator_correct": 4,
+      "discordant_pairs": 49,
+      "p_value": 8.225455871979648e-10,
+      "holm_adjusted_p_value": 4.935273523187789e-09,
+      "significant_at_0_05": true
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "semantic_rag",
+      "accuracy_difference": -0.16,
+      "accuracy_difference_ci95": [
+        -0.28,
+        -0.03975
+      ],
+      "macro_f1_difference": -0.260205,
+      "macro_f1_difference_ci95": [
+        -0.37707,
+        -0.143308
+      ],
+      "reference_correct_comparator_wrong": 13,
+      "reference_wrong_comparator_correct": 29,
+      "discordant_pairs": 42,
+      "p_value": 0.019520472782460274,
+      "holm_adjusted_p_value": 0.09760236391230137,
+      "significant_at_0_05": false
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "kg_query_only",
+      "accuracy_difference": 0.01,
+      "accuracy_difference_ci95": [
+        -0.02,
+        0.05
+      ],
+      "macro_f1_difference": 0.019583,
+      "macro_f1_difference_ci95": [
+        -0.000833,
+        0.05
+      ],
+      "reference_correct_comparator_wrong": 2,
+      "reference_wrong_comparator_correct": 1,
+      "discordant_pairs": 3,
+      "p_value": 1.0,
+      "holm_adjusted_p_value": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "no_semantic",
+      "accuracy_difference": 0.01,
+      "accuracy_difference_ci95": [
+        -0.02,
+        0.04
+      ],
+      "macro_f1_difference": 0.019583,
+      "macro_f1_difference_ci95": [
+        -0.000833,
+        0.05
+      ],
+      "reference_correct_comparator_wrong": 2,
+      "reference_wrong_comparator_correct": 1,
+      "discordant_pairs": 3,
+      "p_value": 1.0,
+      "holm_adjusted_p_value": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "no_evidence",
+      "accuracy_difference": -0.01,
+      "accuracy_difference_ci95": [
+        -0.03,
+        0.0
+      ],
+      "macro_f1_difference": -0.000417,
+      "macro_f1_difference_ci95": [
+        -0.00125,
+        0.0
+      ],
+      "reference_correct_comparator_wrong": 0,
+      "reference_wrong_comparator_correct": 1,
+      "discordant_pairs": 1,
+      "p_value": 1.0,
+      "holm_adjusted_p_value": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "no_provenance",
+      "accuracy_difference": 0.0,
+      "accuracy_difference_ci95": [
+        0.0,
+        0.0
+      ],
+      "macro_f1_difference": 0.0,
+      "macro_f1_difference_ci95": [
+        0.0,
+        0.0
+      ],
+      "reference_correct_comparator_wrong": 0,
+      "reference_wrong_comparator_correct": 0,
+      "discordant_pairs": 0,
+      "p_value": 1.0,
+      "holm_adjusted_p_value": 1.0,
+      "significant_at_0_05": false
+    }
+  ],
+  "reference_error_analysis": {
+    "condition": "hybrid_kag",
+    "error_count": 52,
+    "by_type": {
+      "abstention": 51,
+      "partial_answer": 1
+    },
+    "errors": [
+      {
+        "question_id": "supported.053498c5096bad68",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "What is the geographical provenance of Pearl millet, IKMP 7 variety, whole grains, raw , n=1?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.071429400b4f7721",
+        "category": "nutrient_lookup",
+        "error_type": "abstention",
+        "question": "How much total monounsaturated fatty acids is present in a 100 g portion of Melon seed, small, elongated, kernel only, dried, raw?",
+        "abstention_reason": "component_not_resolved",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.085c8e866530e00c",
+        "category": "nutrient_lookup",
+        "error_type": "abstention",
+        "question": "What is the reported protein level in 100 g of Maize, combined varieties, whole kernel, dry, raw?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.09efd6484a1aefb8",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "What is the country of origin for Saka’a leaves?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.0a5aaaf6345f6e4c",
+        "category": "ingredient_relation",
+        "error_type": "abstention",
+        "question": "Which components make up Banana stew?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.0bebd91b7f27490d",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "What nutritional measurements are available for Squash, fresh-AP?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.0d150eb2b7f24381",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "What country or countries is Sweet baobab paste associated with?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.1007e498ddab95c8",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "What country association is recorded for Djindja and chilli\\pepper?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.13f06d606f711b2b",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "What nutritional constituents are reported for Sorghum, whole grains, white, boiled (without salt), drained?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.1524770f3dfcfd60",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "What nutritional information is recorded for nouilles?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.1973c8bb96ac96bb",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "Which nutrients or related components are listed for Mackerel, fillet, grilled (without salt or fat)?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.1b7eddf5277cc7bd",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "Which country is English style with egusi linked to?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.1bfa019f165754c2",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "How do Onion, fresh, raw and Onion, fresh, boiled (as part of a recipe) compare in total polyunsaturated fatty acids?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.2995a479f552df41",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "Looking at equal 100 g portions, which has more preformed niacin: Camel meat, stewed (as part of a recipe) or Beef meat, ground, ca. 10% fat, raw?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.2ad08f46d0a44672",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "Between cowpeas and degermed white maize, boiled and cowpeas and fonio, boiled, which one contains a higher amount of total saturated fatty acids?",
+        "abstention_reason": "component_not_resolved",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.2b69f927b89f34fd",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "Which contains the larger amount of Vitamin B12 in 100 g, Beef meat, lean, ca. 5% fat, stewed (as part of a recipe) or Chicken liver, grilled (without salt or fat)?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.31847f9327a57d84",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "What nutritional constituents are reported for Rice, brown, boiled (as part of a recipe)?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.3f67f81eec1c607e",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "What is the difference in energy (kJ) between Ground bean, dry, raw and Ground bean, not soaked, boiled (without salt), drained?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.43aa2e022c5b68a3",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "Per 100 g, which food has a greater amount of Magnesium: Bean, green, boiled (without salt), drained or Cabbage, white, raw?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.5477d40b67aee0c1",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "Which nutrients make up North African catfish, fillet, steamed (without salt)?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.557e0aa44d203674",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "What country is associated with the food item Others sea and fresh fish?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.5714b1af32901400",
+        "category": "ingredient_relation",
+        "error_type": "abstention",
+        "question": "What are the reported components in Nnem salé?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.6166f9f6e73f0990",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "Which country's food records include foutou of cassava and ripe plantain?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.6fda0641d6e36522",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "Which nutrients are documented for Rice, white, boiled (without salt), drained?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.740c28b2abe57199",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "What does the nutritional profile of North African catfish, fillet, raw include?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.790084ca5bc157f7",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "How do Teff, whole grains, raw and Porridge, tô, from wholegrain yellow maize meal (without salt) compare regarding vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.7ebdcd306576146d",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "What nutritional profile is reported for African yam bean, soaked, boiled in different water (without salt), drained?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.80ade8fe4f79a1c8",
+        "category": "nutrient_lookup",
+        "error_type": "abstention",
+        "question": "For 100 g of Breastmilk, mature, what is the amount of Calcium?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.8293751d8715f74a",
+        "category": "nutrient_lookup",
+        "error_type": "abstention",
+        "question": "What is the level of linoleic acid in Chicken, light meat without skin, raw?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.831929e3f6b47f98",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "What country is associated with Cocoyam?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.84e5289942329777",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "Which country do Paï leaves originate from?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.87ac2164685eb69f",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "From which country does Millet porridge with sugar come?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.89556343735ec428",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "Of Yam, tuber, pale, boiled (as part of a recipe) and jute mallow leaf sauce with lamb, vegetables, fermented African locust beans and red palm oil, which has more Beta-carotene in a 100 g portion?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.97b7186e3ea97677",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "Which country is associated with Dried and smoked fish and shrimps?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.994af425d991be64",
+        "category": "ingredient_relation",
+        "error_type": "abstention",
+        "question": "Which food items are used to make Eru fufu?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.9cd72e6c777e73ef",
+        "category": "nutrient_lookup",
+        "error_type": "abstention",
+        "question": "What is the quantity of beta-carotene equivalents or [beta-carotene] in Guinea fowl meat, stewed (as part of a recipe)?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.a0ba2fa66d95f3ce",
+        "category": "nutrient_lookup",
+        "error_type": "abstention",
+        "question": "What amount of Alpha-linolenic acid does a 100 g serving of Camel meat, grilled (without salt or fat) provide?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.af8d7c70546fd161",
+        "category": "ingredient_relation",
+        "error_type": "abstention",
+        "question": "What goes into preparing Lombo?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.b28185442e2cb4e3",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "Which nutrients are found in Cowpea, dehulled, raw?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.bf86632a30d32f4c",
+        "category": "nutrient_lookup",
+        "error_type": "abstention",
+        "question": "What quantity of Riboflavin (vitamin B2) is reported for 100 g of Crab, flesh (body and claw), raw?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.c46a39f1745377f6",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "What is the recorded country association for Baobab soup -beef meat?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.c78ed34cd3358378",
+        "category": "food_composition",
+        "error_type": "partial_answer",
+        "question": "Which nutritional components are reported for Drumstick,leaves,raw?",
+        "abstention_reason": null,
+        "predicted_answer": "[\"Ash\", \"calcium\", \"carbohydrate available\", \"Copper\", \"Energy\", \"Fat\", \"Fibre\", \"Folate\", \"Iron\", \"Magnesium\", \"Niacin\", \"Phosporus\", \"Potassium\", \"protein\", \"Riboflavine\", \"Sodium\", \"ß-carotene equivalent\", \"Thiamin\", \"Vitamin A-RAE\", \"Vitamin B6\", \"Vitamin C\", \"vitamin E\", \"Water\", \"Zinc\"]",
+        "answer_f1": 0.9583333333333334
+      },
+      {
+        "question_id": "supported.c8a5a4cba4f99667",
+        "category": "nutrient_lookup",
+        "error_type": "abstention",
+        "question": "What is the amount of Thiamine (vitamin B1) in 100 g of Vegetable oil, unfortified?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.cd0b08fa48fc4b04",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "What country is associated with Pearl millet, IKMP 13 variety, whole grains, raw , n=1?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.d59fb9d966b7ea60",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "Which national food context is associated with Yellow soup with sissongo leaves?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.d96f954c8e5ec52b",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "How do Wheat flour, wholemeal, unfortified and Rice, white, polished, boiled (as part of a recipe) compare in total monounsaturated fatty acids?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.da19ccf11d5e13fc",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "Between Carbonated drink (e.g. Coca-Cola, Sprite) and Oil palm, nut (kernel), shelled, raw, which contains more available carbohydrate per 100 g?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.dc97a214e8f7f2ab",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "What nutrients and chemical components are present in Termite, dried, raw?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.f3aeada033a68499",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "Which country is Stock cube and salt associated with?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.f80d88341d52efe0",
+        "category": "nutrient_lookup",
+        "error_type": "abstention",
+        "question": "What amount of zinc is found in Pearl millet, flour (bran removed)?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.f99b88b32049640d",
+        "category": "geographic_provenance",
+        "error_type": "abstention",
+        "question": "Which country is linked to Coucouma in the food records?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "supported.fae22905095df5c6",
+        "category": "food_composition",
+        "error_type": "abstention",
+        "question": "What components are included in the nutritional profile of sausage?",
+        "abstention_reason": "unsupported_question_type",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      }
+    ]
+  }
+}

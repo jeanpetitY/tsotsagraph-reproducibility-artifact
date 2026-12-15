@@ -1,0 +1,50 @@
+{
+  "adjudicated_pair_count": 7,
+  "audit_decision_counts": {
+    "accepted": 34,
+    "rejected": 100
+  },
+  "audited_pair_count": 134,
+  "consensus_pair_count": 127,
+  "extended_gold": {
+    "path": "data/end_to_end/ncit-components/output-audit/evaluation/ncit_component_extended_gold.csv",
+    "sha256": "33141d9dd8712c096f429778d424bad2bdcaf52a63dd513306bd0ac05726f319",
+    "size_bytes": 159549
+  },
+  "extended_pair_count": 549,
+  "historical_pair_count": 415,
+  "inputs": {
+    "adjudication": {
+      "path": "data/end_to_end/ncit-components/output-audit/evaluation/disagreements.csv",
+      "sha256": "af53c331113acf94d16399e5cb55355e275a4778006407a5c512e29c00ee3c27",
+      "size_bytes": 2968
+    },
+    "annotator_a": {
+      "path": "data/end_to_end/ncit-components/output-audit/novel-output-review-annotator-a.csv",
+      "sha256": "c89d000ec9e30f83dec49bb1f3edbc89ef84accf2b370f34de2e07f222c2838d",
+      "size_bytes": 33128
+    },
+    "annotator_b": {
+      "path": "data/end_to_end/ncit-components/output-audit/novel-output-review-annotator-b.csv",
+      "sha256": "5c42588a2bb284ef3f1fdfcfdaccf53643af21b2c6af20a2e54c99a7e37df175",
+      "size_bytes": 24944
+    },
+    "historical_gold": {
+      "path": "data/gold/ncit/ncit_component_reviewed.csv",
+      "sha256": "d6c9c41e043b20f038dcfcb678ebca37ea5361f312b35db0bda9de2adf5da74b",
+      "size_bytes": 121326
+    },
+    "manifest": {
+      "path": "data/end_to_end/ncit-components/output-audit/manifest.json",
+      "sha256": "7d8fa7bfcd7b946fb57bad861bb8655c9122fd3a5277e51177dee7e22c1f3c2a",
+      "size_bytes": 4024
+    },
+    "pool": {
+      "path": "data/end_to_end/ncit-components/output-audit/novel-output-pool.jsonl",
+      "sha256": "7c7a3087b29eb316618b0d17562042af68b8b930ad4824f72f48fbe5d4d1f2c8",
+      "size_bytes": 109304
+    }
+  },
+  "schema_version": 1,
+  "study": "method-blind incremental matcher-output audit"
+}

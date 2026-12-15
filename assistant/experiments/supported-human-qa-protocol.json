@@ -1,0 +1,199 @@
+{
+  "protocol": "tsotsagraph-supported-human-qa-confirmatory-v1",
+  "frozen_on": "2026-10-12",
+  "status": "frozen_before_completed_author_questions",
+  "code_base_commit": "614f4a97ecc1b695cbd627cf5acb3963e1692c32",
+  "release": {
+    "version": "v2.1.0",
+    "zenodo_doi": "[DOI withheld during review]",
+    "graph_sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8"
+  },
+  "estimand": {
+    "name": "supported_fresh_human_wording_performance",
+    "description": "Performance on independently phrased natural questions whose requested facts are guaranteed to occur in the frozen release.",
+    "scope": "Confirmatory linguistic-robustness evaluation on fresh wording for held-out test facts.",
+    "non_claim": "The study does not measure generalization to unseen facts because the fact cards are sampled from the existing held-out graph-derived test population."
+  },
+  "authoring": {
+    "question_count": 100,
+    "authors": 2,
+    "questions_per_author": 50,
+    "categories": {
+      "ingredient_relation": 20,
+      "geographic_provenance": 20,
+      "food_composition": 20,
+      "nutrient_lookup": 20,
+      "nutrient_comparison": 20
+    },
+    "selection_seed": 42,
+    "entity_disjoint_across_cards": true,
+    "known_release_errata_excluded": true,
+    "packages": [
+      {
+        "author": "author-a",
+        "path": "data/benchmark/supported-authoring/author-a-authoring-package.zip",
+        "sha256": "70064e91f37ad846c845b4dddb4c68a88414ba2890a1748073430ddfb578a9fc"
+      },
+      {
+        "author": "author-b",
+        "path": "data/benchmark/supported-authoring/author-b-authoring-package.zip",
+        "sha256": "66f472e2b0f979bfe0a70e2dcca6800097e13ad29f3399e567ca54f737b3b2a5"
+      }
+    ],
+    "blinding": [
+      "Authors receive readable fact cards and question-family names only.",
+      "Authors do not receive RDF, SPARQL, IRIs, stored source wording, prompts, system predictions, or the private gold key.",
+      "Completed packets are preserved byte-for-byte and are not filtered using system outputs."
+    ]
+  },
+  "systems": {
+    "primary_conditions": [
+      "llm_only_closed_book",
+      "semantic_retrieval_plus_llm",
+      "kg_query_only",
+      "hybrid_kag"
+    ],
+    "mechanism_ablations": [
+      "hybrid_kag_no_semantic",
+      "hybrid_kag_no_evidence",
+      "hybrid_kag_no_provenance"
+    ],
+    "generation": {
+      "model": "Qwen/Qwen3-8B",
+      "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 1024,
+      "thinking": false
+    },
+    "retrieval": {
+      "embedding_model": "intfloat/multilingual-e5-large",
+      "embedding_revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+      "collection": "tsotsa-food-kg-v2-1-0",
+      "top_k": 10,
+      "max_graph_evidence": 12
+    },
+    "prompt_sha256": {
+      "llm_only": "b8e38b70431b37176fdcb213d508e8b0556cc12599fb53e4a9bf537b424b2a7f",
+      "semantic_rag": "50fbb335685c813cc4eb53268f89a3e162ebfef754d67434e1d20ff63435008a",
+      "hybrid_kag": "70f3753cfff15374b62027bd9a9981ada2fc993f546e9631c7261ab4456777d1"
+    }
+  },
+  "confirmatory_hypotheses": [
+    {
+      "id": "H1",
+      "comparison": "hybrid_kag > semantic_retrieval_plus_llm",
+      "primary_metric": "answer_exact_accuracy",
+      "rationale": "Structured graph execution should improve factual exactness beyond text-only semantic retrieval."
+    },
+    {
+      "id": "H2",
+      "comparison": "kg_query_only > llm_only_closed_book",
+      "primary_metric": "answer_exact_accuracy",
+      "rationale": "Direct access to frozen graph assertions should improve exact answers over model memory."
+    },
+    {
+      "id": "H3",
+      "comparison": "hybrid_kag vs kg_query_only",
+      "primary_metric": "answer_exact_accuracy",
+      "direction": "two_sided",
+      "rationale": "This comparison tests whether LLM verbalization changes the structured system rather than assuming an improvement."
+    }
+  ],
+  "analysis": {
+    "primary_metric": "answer_exact_accuracy",
+    "secondary_metrics": [
+      "token_macro_f1",
+      "coverage",
+      "evidence_coverage",
+      "provenance_completeness"
+    ],
+    "stratification": "Report all metrics separately for each of the five preregistered question categories.",
+    "uncertainty": "Question-level paired percentile bootstrap with 10000 samples and seed 42.",
+    "significance": "Two-sided exact McNemar tests with Holm correction across the three confirmatory comparisons.",
+    "alpha": 0.05,
+    "failure_policy": "Generation, parsing, retrieval, or query failures count as incorrect; no question is removed because a system fails.",
+    "missing_data_policy": "A returned packet with any blank or duplicated question fails validation before any system is run.",
+    "interpretation": "Effect sizes and confidence intervals are reported regardless of statistical significance."
+  },
+  "freeze_policy": [
+    "No prompt, model, embedding, index, retrieval parameter, query template, scorer, or gold answer may be changed after completed author packets are opened.",
+    "All 100 validated questions are evaluated once by every frozen condition.",
+    "Any unavoidable infrastructure-only repair must preserve semantics, be documented, and trigger reruns for every affected condition.",
+    "The original unconstrained and entity-conditioned external benchmarks remain reported separately and are not replaced by this supported set."
+  ],
+  "frozen_files": [
+    {
+      "path": "data/benchmark/supported-authoring/authoring-manifest.json",
+      "sha256": "2d732b1375d3ef686c6b143437abe14a8da3f5d371952be896cdb98772fe14da"
+    },
+    {
+      "path": "data/benchmark/supported-authoring/private-gold-key.jsonl",
+      "sha256": "ee046a6a2fd5603954ab90a2a404db8a87343de94133332e43aa8cdc478f336a"
+    },
+    {
+      "path": "data/benchmark/supported-authoring/author-a-authoring-package.zip",
+      "sha256": "70064e91f37ad846c845b4dddb4c68a88414ba2890a1748073430ddfb578a9fc"
+    },
+    {
+      "path": "data/benchmark/supported-authoring/author-b-authoring-package.zip",
+      "sha256": "66f472e2b0f979bfe0a70e2dcca6800097e13ad29f3399e567ca54f737b3b2a5"
+    },
+    {
+      "path": "assistant/baselines/llm_only.py",
+      "sha256": "baba33feee932601b75116bbb422912d4b777a93691b524754c30d90371ee6e0"
+    },
+    {
+      "path": "assistant/baselines/kg_query.py",
+      "sha256": "2bcf5d16cfa89f130679414f3d60df1194c9b843366660eb74edcda3f789862f"
+    },
+    {
+      "path": "assistant/baselines/semantic_llm.py",
+      "sha256": "4be126d3c3ba8e9bd739c66dab60f28bc990b25dcf7cbd58fba110e0a6a95b1b"
+    },
+    {
+      "path": "assistant/baselines/hybrid_kag.py",
+      "sha256": "9514d61b05f697e3cc2d31218034028693df67f8d835a31110ca3534992e7588"
+    },
+    {
+      "path": "assistant/baselines/evaluation.py",
+      "sha256": "58a39b21a1b497000f26a765e6972d07fb79fc5cbf6ae8f19f6f523fb7a6c215"
+    },
+    {
+      "path": "assistant/retrieval/qdrant.py",
+      "sha256": "8c1a54508fa1225616f91596a5918d52c9bc689e96815498b323cd43b1c8d58f"
+    },
+    {
+      "path": "assistant/kg/store.py",
+      "sha256": "da5d37438eba5379d93a87b946665b704e8a5925f3198798ebf25255cee4194d"
+    },
+    {
+      "path": "assistant/kg/mappings.py",
+      "sha256": "9c35541169e7272326df3aa4574e3e0238ff18589966116922e035d2049eae03"
+    },
+    {
+      "path": "assistant/analysis/results.py",
+      "sha256": "8cb897dfb77b481c4e3e7f04776a6b23d83505b230887348c14ee06cb68a6586"
+    },
+    {
+      "path": "assistant/benchmark/supported_authoring.py",
+      "sha256": "0deca650515ec30479d9a5cda6ffe81f5608dd686933c6ba0c4eb750db35197d"
+    },
+    {
+      "path": "assistant/benchmark/validation.py",
+      "sha256": "f2df1a8d37a3208c96206b8589af22ce663bf84b32154a35f93000e6ebe9ea4d"
+    },
+    {
+      "path": "experiments/run_supported_human_qa.sh",
+      "sha256": "b913a9f988cbd8fc0859a201b454ae684842847bba32d9e010be0c6d46997bb5"
+    },
+    {
+      "path": "assistant/models/schemas.py",
+      "sha256": "983f7d9099a4e79c0cd6478f11de1cfa242bc99a549710697b278b71d7de3fba"
+    },
+    {
+      "path": "main.py",
+      "sha256": "6e976978ee5883641df7ef2dfb934d0181fc1f892449f1b1cf8faec11777c4f1"
+    }
+  ]
+}

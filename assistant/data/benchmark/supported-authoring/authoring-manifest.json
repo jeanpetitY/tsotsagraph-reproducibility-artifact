@@ -1,0 +1,72 @@
+{
+  "protocol": "fact-conditioned-independent-human-authoring-v1",
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "seed": 42,
+  "per_category": 20,
+  "question_count": 100,
+  "authors": {
+    "author-a": {
+      "question_count": 50,
+      "categories": {
+        "ingredient_relation": 10,
+        "geographic_provenance": 10,
+        "food_composition": 10,
+        "nutrient_lookup": 10,
+        "nutrient_comparison": 10
+      }
+    },
+    "author-b": {
+      "question_count": 50,
+      "categories": {
+        "ingredient_relation": 10,
+        "geographic_provenance": 10,
+        "food_composition": 10,
+        "nutrient_lookup": 10,
+        "nutrient_comparison": 10
+      }
+    }
+  },
+  "inputs": {
+    "benchmark": {
+      "path": "data/benchmark/benchmark.test.jsonl",
+      "sha256": "c8f4c7d0ea461205793a29266d3928f18c254c6cc0bda82f33838fc87f0eafc1"
+    },
+    "errata": {
+      "path": "../quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-errata.csv",
+      "sha256": "e68317de04e3e2d40d88ddd862724321de3306639ff9eac90300b776f8715946"
+    }
+  },
+  "outputs": {
+    "author-a-fact-cards.csv": {
+      "sha256": "83fc11f03ed41ed7e5f4200a8501a87ed57561c0b66169a0018f08f173b6e9f3",
+      "size_bytes": 17362
+    },
+    "author-b-fact-cards.csv": {
+      "sha256": "ed7f605bc761bd48a1982dd6f0ec4a1f3558bf5e2baa35cf846f0e3ac7278f99",
+      "size_bytes": 17063
+    },
+    "author-a-authoring-package.zip": {
+      "sha256": "70064e91f37ad846c845b4dddb4c68a88414ba2890a1748073430ddfb578a9fc",
+      "size_bytes": 3354
+    },
+    "author-b-authoring-package.zip": {
+      "sha256": "66f472e2b0f979bfe0a70e2dcca6800097e13ad29f3399e567ca54f737b3b2a5",
+      "size_bytes": 3942
+    },
+    "private-gold-key.jsonl": {
+      "sha256": "ee046a6a2fd5603954ab90a2a404db8a87343de94133332e43aa8cdc478f336a",
+      "size_bytes": 1025108
+    },
+    "AUTHORING_GUIDELINES.md": {
+      "sha256": "227f10b772e787940b42a0c08ed0f0535ec718cea3bd854558e952d89337945d",
+      "size_bytes": 931
+    }
+  }
+}

@@ -1,0 +1,1196 @@
+{
+  "dimensions": {
+    "disjointness": {
+      "conflicts": [],
+      "disjoint_class_pairs": 10,
+      "explicit_conflict_count": 0
+    },
+    "labels": {
+      "coverage": 0.999987,
+      "population": "ORKG resource IRIs occurring as subject or object",
+      "resource_count": 78214,
+      "resources_with_label": 78213,
+      "resources_without_label": 1,
+      "resources_without_label_iris": [
+        "http://orkg.org/orkg/resource/R592343"
+      ]
+    },
+    "property_completeness": {
+      "node_shape_target_count": 3,
+      "shapes": [
+        {
+          "instance_count": 66123,
+          "node_shape": "https://tsotsa.org/shape/food-kg/FoodComponentShape",
+          "population_scope": "class_closure",
+          "properties": [
+            {
+              "instance_count": 66123,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 66123,
+              "path": "http://orkg.org/orkg/predicate/METHOD",
+              "presence_coverage": 0.0,
+              "present_count": 0,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodComponentShape/method"
+            },
+            {
+              "instance_count": 66123,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 65998,
+              "path": "http://orkg.org/orkg/predicate/P20080",
+              "presence_coverage": 0.00189,
+              "present_count": 125,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodComponentShape/sample"
+            },
+            {
+              "instance_count": 66123,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 2209,
+              "path": "http://orkg.org/orkg/predicate/P5086",
+              "presence_coverage": 0.966593,
+              "present_count": 63914,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodComponentShape/value"
+            },
+            {
+              "instance_count": 66123,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 66122,
+              "path": "http://orkg.org/orkg/predicate/P62073",
+              "presence_coverage": 1.5e-05,
+              "present_count": 1,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodComponentShape/foodComponent"
+            },
+            {
+              "instance_count": 66123,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 66123,
+              "path": "http://orkg.org/orkg/predicate/Tool",
+              "presence_coverage": 0.0,
+              "present_count": 0,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodComponentShape/tool"
+            }
+          ],
+          "target_class": "http://orkg.org/orkg/class/C34009"
+        },
+        {
+          "instance_count": 4989,
+          "node_shape": "https://tsotsa.org/shape/food-kg/FoodShape",
+          "population_scope": "class_closure",
+          "properties": [
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 3354,
+              "path": "http://orkg.org/orkg/predicate/P135009",
+              "presence_coverage": 0.327721,
+              "present_count": 1635,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/geographicalArea"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 4490,
+              "path": "http://orkg.org/orkg/predicate/P142020",
+              "presence_coverage": 0.10002,
+              "present_count": 499,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/localName"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": 1,
+              "max_count_violations": 0,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 4962,
+              "path": "http://orkg.org/orkg/predicate/P142021",
+              "presence_coverage": 0.005412,
+              "present_count": 27,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodType"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 4817,
+              "path": "http://orkg.org/orkg/predicate/P142022",
+              "presence_coverage": 0.034476,
+              "present_count": 172,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodForm"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": 1,
+              "max_count_violations": 0,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 3824,
+              "path": "http://orkg.org/orkg/predicate/P142023",
+              "presence_coverage": 0.233514,
+              "present_count": 1165,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/scientificName"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 1593,
+              "path": "http://orkg.org/orkg/predicate/P142024",
+              "presence_coverage": 0.680698,
+              "present_count": 3396,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/commonName"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 4745,
+              "path": "http://orkg.org/orkg/predicate/P142026",
+              "presence_coverage": 0.048908,
+              "present_count": 244,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodImage"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 4944,
+              "path": "http://orkg.org/orkg/predicate/P151019",
+              "presence_coverage": 0.00902,
+              "present_count": 45,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/eatenWith"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 4946,
+              "path": "http://orkg.org/orkg/predicate/P20098",
+              "presence_coverage": 0.008619,
+              "present_count": 43,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/hasDescription"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 3742,
+              "path": "http://orkg.org/orkg/predicate/P6003",
+              "presence_coverage": 0.24995,
+              "present_count": 1247,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/hasIngredient"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 3582,
+              "path": "http://orkg.org/orkg/predicate/P62002",
+              "presence_coverage": 0.28202,
+              "present_count": 1407,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodGroup"
+            },
+            {
+              "instance_count": 4989,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 3220,
+              "path": "http://orkg.org/orkg/predicate/P62073",
+              "presence_coverage": 0.35458,
+              "present_count": 1769,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodComponent"
+            }
+          ],
+          "target_class": "http://orkg.org/orkg/class/C34019"
+        },
+        {
+          "instance_count": 1834,
+          "node_shape": "https://tsotsa.org/shape/food-kg/FoodShape",
+          "population_scope": "selected_food_resources",
+          "properties": [
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 199,
+              "path": "http://orkg.org/orkg/predicate/P135009",
+              "presence_coverage": 0.891494,
+              "present_count": 1635,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/geographicalArea"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 1335,
+              "path": "http://orkg.org/orkg/predicate/P142020",
+              "presence_coverage": 0.272083,
+              "present_count": 499,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/localName"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": 1,
+              "max_count_violations": 0,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 1807,
+              "path": "http://orkg.org/orkg/predicate/P142021",
+              "presence_coverage": 0.014722,
+              "present_count": 27,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodType"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 1662,
+              "path": "http://orkg.org/orkg/predicate/P142022",
+              "presence_coverage": 0.093784,
+              "present_count": 172,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodForm"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": 1,
+              "max_count_violations": 0,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 944,
+              "path": "http://orkg.org/orkg/predicate/P142023",
+              "presence_coverage": 0.485278,
+              "present_count": 890,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/scientificName"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 395,
+              "path": "http://orkg.org/orkg/predicate/P142024",
+              "presence_coverage": 0.784624,
+              "present_count": 1439,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/commonName"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 1600,
+              "path": "http://orkg.org/orkg/predicate/P142026",
+              "presence_coverage": 0.12759,
+              "present_count": 234,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodImage"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 1789,
+              "path": "http://orkg.org/orkg/predicate/P151019",
+              "presence_coverage": 0.024537,
+              "present_count": 45,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/eatenWith"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 1791,
+              "path": "http://orkg.org/orkg/predicate/P20098",
+              "presence_coverage": 0.023446,
+              "present_count": 43,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/hasDescription"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 587,
+              "path": "http://orkg.org/orkg/predicate/P6003",
+              "presence_coverage": 0.679935,
+              "present_count": 1247,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/hasIngredient"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 427,
+              "path": "http://orkg.org/orkg/predicate/P62002",
+              "presence_coverage": 0.767176,
+              "present_count": 1407,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodGroup"
+            },
+            {
+              "instance_count": 1834,
+              "max_count": null,
+              "max_count_violations": null,
+              "min_count": 0,
+              "min_count_violations": 0,
+              "missing_count": 65,
+              "path": "http://orkg.org/orkg/predicate/P62073",
+              "presence_coverage": 0.964558,
+              "present_count": 1769,
+              "property_shape": "https://tsotsa.org/shape/food-kg/FoodShape/foodComponent"
+            }
+          ],
+          "target_class": "http://orkg.org/orkg/class/C34019"
+        }
+      ]
+    },
+    "provenance": {
+      "direct_entity_provenance": {
+        "all_orkg_subject_resources": {
+          "coverage": 0.894544,
+          "resource_count": 78213,
+          "resources_with_standard_provenance": 69965,
+          "resources_without_standard_provenance": 8248
+        },
+        "food": {
+          "coverage": 1.0,
+          "resource_count": 1834,
+          "resources_with_standard_provenance": 1834,
+          "resources_without_standard_provenance": 0
+        },
+        "food_component": {
+          "coverage": 0.997278,
+          "resource_count": 66123,
+          "resources_with_standard_provenance": 65943,
+          "resources_without_standard_provenance": 180
+        },
+        "food_ingredient": {
+          "coverage": 0.97898,
+          "resource_count": 2236,
+          "resources_with_standard_provenance": 2189,
+          "resources_without_standard_provenance": 47
+        }
+      },
+      "graph_artifacts": {
+        "coverage": 1.0,
+        "ontologies_with_standard_provenance": 1,
+        "ontology_count": 1
+      },
+      "orkg_structure": {
+        "contribution_typing_coverage": 0.895311,
+        "dataset_source_classes": {
+          "fao_west_africa_food": {
+            "class": "http://orkg.org/orkg/class/C133000",
+            "coverage_of_food_population": 0.559433,
+            "food_resources": 1026
+          },
+          "usda_food": {
+            "class": "http://orkg.org/orkg/class/C123036",
+            "coverage_of_food_population": 0.10578,
+            "food_resources": 194
+          }
+        },
+        "food_resources": 1834,
+        "foods_typed_as_contribution": 1642,
+        "foods_with_incoming_orkg_source": 1833,
+        "foods_without_source_provenance": 0,
+        "generated_dataset_source_count": 3,
+        "incoming_orkg_source_coverage": 0.999455
+      },
+      "predicates": [
+        "http://purl.org/dc/terms/source",
+        "http://www.w3.org/ns/prov#wasDerivedFrom"
+      ],
+      "scope_notice": "Direct entity provenance counts only dcterms:source and prov:wasDerivedFrom assertions. ORKG Contribution typing and dataset-source classes are reported separately and are not treated as equivalent to standard provenance links."
+    },
+    "schema_consistency": {
+      "generic_mixed_properties": [
+        "http://orkg.org/orkg/predicate/P142024",
+        "http://orkg.org/orkg/predicate/P20080",
+        "http://orkg.org/orkg/predicate/P62093"
+      ],
+      "generic_mixed_property_count": 3,
+      "mixed_literal_resource_properties": [
+        "http://orkg.org/orkg/predicate/P142024",
+        "http://orkg.org/orkg/predicate/P20080",
+        "http://orkg.org/orkg/predicate/P62093"
+      ],
+      "mixed_literal_resource_property_count": 3,
+      "properties": [
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34009",
+              "coverage": 0.0,
+              "explicitly_conforming_occurrences": 0,
+              "value_occurrences": 167
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/METHOD",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/Method",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 167,
+              "value_occurrences": 167
+            }
+          ],
+          "resource_objects": 167,
+          "triples": 167
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P1005",
+          "ranges": [],
+          "resource_objects": 8,
+          "triples": 8
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 0.830133,
+              "explicitly_conforming_occurrences": 1686,
+              "value_occurrences": 2031
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P135009",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C86012",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 2031,
+              "value_occurrences": 2031
+            }
+          ],
+          "resource_objects": 2031,
+          "triples": 2031
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 194,
+          "predicate": "http://orkg.org/orkg/predicate/P14",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 194
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 0.980507,
+              "explicitly_conforming_occurrences": 503,
+              "value_occurrences": 513
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P142020",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 513,
+              "value_occurrences": 513
+            }
+          ],
+          "resource_objects": 513,
+          "triples": 513
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 27,
+              "value_occurrences": 27
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P142021",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 27,
+              "value_occurrences": 27
+            }
+          ],
+          "resource_objects": 27,
+          "triples": 27
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 172,
+              "value_occurrences": 172
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P142022",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C86013",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 172,
+              "value_occurrences": 172
+            }
+          ],
+          "resource_objects": 172,
+          "triples": 172
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 0.502146,
+              "explicitly_conforming_occurrences": 585,
+              "value_occurrences": 1165
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P142023",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C86010",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 1165,
+              "value_occurrences": 1165
+            }
+          ],
+          "resource_objects": 1165,
+          "triples": 1165
+        },
+        {
+          "declarations": [
+            "rdf"
+          ],
+          "domains": [],
+          "literal_objects": 204,
+          "predicate": "http://orkg.org/orkg/predicate/P142024",
+          "ranges": [],
+          "resource_objects": 3434,
+          "triples": 3638
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P142025",
+          "ranges": [],
+          "resource_objects": 473,
+          "triples": 473
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 0.818493,
+              "explicitly_conforming_occurrences": 239,
+              "value_occurrences": 292
+            }
+          ],
+          "literal_objects": 292,
+          "predicate": "http://orkg.org/orkg/predicate/P142026",
+          "ranges": [
+            {
+              "class_or_datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 292,
+              "value_occurrences": 292
+            }
+          ],
+          "resource_objects": 0,
+          "triples": 292
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 52,
+              "value_occurrences": 52
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P151019",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 52,
+              "value_occurrences": 52
+            }
+          ],
+          "resource_objects": 52,
+          "triples": 52
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P152025",
+          "ranges": [],
+          "resource_objects": 5,
+          "triples": 5
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 194,
+          "predicate": "http://orkg.org/orkg/predicate/P183112",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 194
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 194,
+          "predicate": "http://orkg.org/orkg/predicate/P183114",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 194
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 150,
+          "predicate": "http://orkg.org/orkg/predicate/P183194",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 150
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P183197",
+          "ranges": [],
+          "resource_objects": 1219,
+          "triples": 1219
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 194,
+          "predicate": "http://orkg.org/orkg/predicate/P184317",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 194
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 194,
+          "predicate": "http://orkg.org/orkg/predicate/P184318",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 194
+        },
+        {
+          "declarations": [
+            "rdf"
+          ],
+          "domains": [],
+          "literal_objects": 1220,
+          "predicate": "http://orkg.org/orkg/predicate/P20080",
+          "ranges": [],
+          "resource_objects": 125,
+          "triples": 1345
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 43,
+              "value_occurrences": 43
+            }
+          ],
+          "literal_objects": 43,
+          "predicate": "http://orkg.org/orkg/predicate/P20098",
+          "ranges": [
+            {
+              "class_or_datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 43,
+              "value_occurrences": 43
+            }
+          ],
+          "resource_objects": 0,
+          "triples": 43
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P31",
+          "ranges": [],
+          "resource_objects": 1675,
+          "triples": 1675
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P32",
+          "ranges": [],
+          "resource_objects": 5767,
+          "triples": 5767
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P37600",
+          "ranges": [],
+          "resource_objects": 3,
+          "triples": 3
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 2,
+          "predicate": "http://orkg.org/orkg/predicate/P4001",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 2
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P41843",
+          "ranges": [],
+          "resource_objects": 1,
+          "triples": 1
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P45074",
+          "ranges": [],
+          "resource_objects": 2,
+          "triples": 2
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C23008",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 64241,
+              "value_occurrences": 64241
+            }
+          ],
+          "literal_objects": 64241,
+          "predicate": "http://orkg.org/orkg/predicate/P45075",
+          "ranges": [
+            {
+              "class_or_datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 64241,
+              "value_occurrences": 64241
+            }
+          ],
+          "resource_objects": 0,
+          "triples": 64241
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C23008",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 64573,
+              "value_occurrences": 64573
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P45076",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C23009",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 64573,
+              "value_occurrences": 64573
+            }
+          ],
+          "resource_objects": 64573,
+          "triples": 64573
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 2,
+          "predicate": "http://orkg.org/orkg/predicate/P45081",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 2
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P46004",
+          "ranges": [],
+          "resource_objects": 1,
+          "triples": 1
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34009",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 63934,
+              "value_occurrences": 63934
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P5086",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C23008",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 63934,
+              "value_occurrences": 63934
+            }
+          ],
+          "resource_objects": 63934,
+          "triples": 63934
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 0.731163,
+              "explicitly_conforming_occurrences": 3571,
+              "value_occurrences": 4884
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P6003",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C77007",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 4884,
+              "value_occurrences": 4884
+            }
+          ],
+          "resource_objects": 4884,
+          "triples": 4884
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 0.754797,
+              "explicitly_conforming_occurrences": 1062,
+              "value_occurrences": 1407
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P62002",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34000",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 1407,
+              "value_occurrences": 1407
+            }
+          ],
+          "resource_objects": 1407,
+          "triples": 1407
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34019",
+              "coverage": 0.69013,
+              "explicitly_conforming_occurrences": 45561,
+              "value_occurrences": 66018
+            }
+          ],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P62073",
+          "ranges": [
+            {
+              "class_or_datatype": "http://orkg.org/orkg/class/C34009",
+              "coverage": 1.0,
+              "explicitly_conforming_occurrences": 66018,
+              "value_occurrences": 66018
+            }
+          ],
+          "resource_objects": 66018,
+          "triples": 66018
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/P62090",
+          "ranges": [],
+          "resource_objects": 1071,
+          "triples": 1071
+        },
+        {
+          "declarations": [
+            "rdf"
+          ],
+          "domains": [],
+          "literal_objects": 58028,
+          "predicate": "http://orkg.org/orkg/predicate/P62093",
+          "ranges": [],
+          "resource_objects": 5896,
+          "triples": 63924
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 2,
+          "predicate": "http://orkg.org/orkg/predicate/SAME_AS",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 2
+        },
+        {
+          "declarations": [
+            "datatype"
+          ],
+          "domains": [],
+          "literal_objects": 18,
+          "predicate": "http://orkg.org/orkg/predicate/description",
+          "ranges": [],
+          "resource_objects": 0,
+          "triples": 18
+        },
+        {
+          "declarations": [
+            "object"
+          ],
+          "domains": [],
+          "literal_objects": 0,
+          "predicate": "http://orkg.org/orkg/predicate/wikidata:P1114",
+          "ranges": [],
+          "resource_objects": 673,
+          "triples": 673
+        }
+      ],
+      "property_count": 40,
+      "undeclared_properties": [],
+      "undeclared_property_count": 0
+    },
+    "shacl": {
+      "conforms": true,
+      "constraint_component_counts": {},
+      "executed": true,
+      "findings": [],
+      "path_counts": {},
+      "result_count": 0,
+      "results_graph": "data/v2.1.0/linked/shacl-results.ttl",
+      "results_graph_sha256": "4a53a3befd9bcdb7273ef3d6e47a83be519927771faee49ef0d2a44ee23be2be",
+      "severity_counts": {}
+    },
+    "structure": {
+      "blank_node_terms": 0,
+      "iri_terms": 141012,
+      "language_literal_occurrences": 0,
+      "literal_terms": 94189,
+      "triples": 994965,
+      "typed_literal_occurrences": 265431,
+      "unique_objects": 232919,
+      "unique_predicates": 66,
+      "unique_subjects": 140319
+    },
+    "vocabulary": {
+      "declared_annotation_properties": 0,
+      "declared_classes": 16,
+      "declared_datatype_properties": 14,
+      "declared_object_properties": 26,
+      "declared_rdf_properties": 3,
+      "object_datatype_punning": [],
+      "object_datatype_punning_count": 0,
+      "used_classes": 379
+    }
+  },
+  "elapsed_seconds": 43.535,
+  "generated_at": "2026-09-15T16:57:32.715695+00:00",
+  "input": {
+    "path": "${ARTIFACT_ROOT}/download/releases/v2.1.0/tsotsa_food_kg_v2.1.0.ttl",
+    "rdf_format": "turtle",
+    "release_manifest": {
+      "graph_checksum_verified": true,
+      "graph_expected_sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+      "path": "${ARTIFACT_ROOT}/download/releases/v2.1.0/manifest.json",
+      "release_layers": {
+        "entity_provenance_triples": 78455,
+        "final_triples": 994965,
+        "generated_triples": 578698,
+        "mapping_triples": 22886,
+        "metadata_triples": 4,
+        "normalization_triples": 477103,
+        "orkg_source_triples": 476099,
+        "orkg_template_constraint_triples": 110,
+        "other_generated_triples": 92,
+        "prior_generated_triples_removed_from_input": 29,
+        "property_schema_triples": 32,
+        "provenance_metadata_triples": 6,
+        "removed_or_rewritten_source_triples": 59832,
+        "tsotsa_local_constraint_triples": 10
+      },
+      "release_version": "v2.1.0",
+      "sha256": "0d9a0b720918451603dc65c20240ebf77a90354542f77c805c904fedb778afa5"
+    },
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "size_bytes": 41076522
+  },
+  "interpretation": {
+    "correctness_notice": "Automated conformance does not establish factual correctness; correctness evidence is documented separately through the upstream ORKG curation protocol.",
+    "open_world_notice": "Missing explicit domain or range types are coverage indicators, not OWL inconsistency claims.",
+    "shacl_scope_notice": "SHACL conformance verifies the declared constraints. Properties with minCount 0 remain optional, so their absence is reported as coverage rather than a validation violation."
+  },
+  "issue_count": 0,
+  "issue_summary": {},
+  "profile": "linked",
+  "schema_version": 2
+}

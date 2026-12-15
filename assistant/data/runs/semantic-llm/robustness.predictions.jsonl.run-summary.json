@@ -1,0 +1,119 @@
+{
+  "protocol": {
+    "condition": "semantic_retrieval_plus_llm",
+    "prediction_input": [
+      "natural_language_question",
+      "qdrant_evidence"
+    ],
+    "top_k": 10,
+    "gold_sparql_exposed_to_system": false,
+    "gold_metadata_used_only_for_scoring": true,
+    "system_prompt": "You answer food and nutrition questions using only the supplied TSOTSAGraph evidence.\nReturn one JSON object and no prose outside it, with these keys:\nanswer: always a JSON list of strings, or an empty list when abstaining;\nunit: a string or null;\nfood_iris: a list of food IRIs used;\nanswer_entity_iris: a list containing only the entity IRI or IRIs selected as the answer;\nevidence_point_ids: a list of evidence point identifiers used;\nabstained: a boolean;\nabstention_reason: a short string or null.\nFirst resolve the exact food named in the question from food_label, rdf_label, and aliases. Treat similarly named foods with another food_iri as distractors. You may combine chunks only when they have the same food_iri. For component or ingredient questions, copy only the requested names into answer; never include their values or units and never join the list into one string. For a numeric nutrient lookup, put only the numeric value as one string in answer and put its unit in unit. For comparison questions, put only the winning food name in answer and only its IRI in answer_entity_iris. Preserve names and units exactly as stated in the evidence. If the exact requested evidence is insufficient, abstain instead of guessing."
+  },
+  "overall": {
+    "question_count": 100,
+    "answered_count": 96,
+    "coverage": 0.96,
+    "answer_accuracy": 0.7,
+    "conditional_answer_accuracy": 0.729167,
+    "macro_answer_precision": 0.810417,
+    "macro_answer_recall": 0.777896,
+    "macro_answer_f1": 0.781371,
+    "citation_coverage": 1.0,
+    "citation_validity": 1.0,
+    "retrieval_provenance_completeness": 0.44,
+    "generation_error_count": 0,
+    "abstention_reasons": {
+      "Insufficient evidence to determine which food contains more Energy (kJ).": 1,
+      "Insufficient evidence to determine which food contains more Fatty acids, total monounsaturated.": 1,
+      "Insufficient evidence to determine which food contains more Gamma-tocopherol.": 1,
+      "Insufficient evidence to determine which food contains more Linoleic acid.": 1
+    }
+  },
+  "by_category": {
+    "food_composition": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.25,
+      "conditional_answer_accuracy": 0.25,
+      "macro_answer_precision": 0.760417,
+      "macro_answer_recall": 0.539478,
+      "macro_answer_f1": 0.59852,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.2,
+      "generation_error_count": 0,
+      "abstention_reasons": {}
+    },
+    "geographic_provenance": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.9,
+      "conditional_answer_accuracy": 0.9,
+      "macro_answer_precision": 0.941667,
+      "macro_answer_recall": 1.0,
+      "macro_answer_f1": 0.958333,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.9,
+      "generation_error_count": 0,
+      "abstention_reasons": {}
+    },
+    "ingredient_relation": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 1.0,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 1.0,
+      "macro_answer_recall": 1.0,
+      "macro_answer_f1": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.7,
+      "generation_error_count": 0,
+      "abstention_reasons": {}
+    },
+    "nutrient_comparison": {
+      "question_count": 20,
+      "answered_count": 16,
+      "coverage": 0.8,
+      "answer_accuracy": 0.5,
+      "conditional_answer_accuracy": 0.625,
+      "macro_answer_precision": 0.5,
+      "macro_answer_recall": 0.5,
+      "macro_answer_f1": 0.5,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.25,
+      "generation_error_count": 0,
+      "abstention_reasons": {
+        "Insufficient evidence to determine which food contains more Energy (kJ).": 1,
+        "Insufficient evidence to determine which food contains more Fatty acids, total monounsaturated.": 1,
+        "Insufficient evidence to determine which food contains more Gamma-tocopherol.": 1,
+        "Insufficient evidence to determine which food contains more Linoleic acid.": 1
+      }
+    },
+    "nutrient_lookup": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.85,
+      "conditional_answer_accuracy": 0.85,
+      "macro_answer_precision": 0.85,
+      "macro_answer_recall": 0.85,
+      "macro_answer_f1": 0.85,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.15,
+      "generation_error_count": 0,
+      "abstention_reasons": {}
+    }
+  },
+  "files": {
+    "predictions": "data/runs/semantic-llm/robustness.predictions.jsonl",
+    "summary": "data/runs/semantic-llm/robustness.predictions.jsonl.run-summary.json"
+  }
+}

@@ -1,0 +1,113 @@
+item_id,task,subject_iri,subject_label,subject_kind,target_iri,target_label,annotator_status,annotator_relation,annotator_note
+f263377a30e32705,ChEBI components,http://orkg.org/orkg/resource/R723784,Zn,component,http://purl.obolibrary.org/obo/CHEBI_27363,zinc atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+43eed17e75f528fb,ChEBI components,http://orkg.org/orkg/resource/R723784,Zn,component,http://purl.obolibrary.org/obo/CHEBI_37254,zincide,rejected,,
+4c8286e968067754,ChEBI components,http://orkg.org/orkg/resource/R723784,Zn,component,http://purl.obolibrary.org/obo/CHEBI_37255,zinc(1+),rejected,,
+93d821c34a3b43ef,ChEBI components,http://orkg.org/orkg/resource/R204349,Valine,component,http://purl.obolibrary.org/obo/CHEBI_16414,L-valine,rejected,,
+cffb50715dd7e415,ChEBI components,http://orkg.org/orkg/resource/R204349,Valine,component,http://purl.obolibrary.org/obo/CHEBI_27266,valine,accepted,rdf:type,Generic amino-acid class selected because the source lacks an L/D stereochemical qualifier.
+81684340db8fca02,ChEBI components,http://orkg.org/orkg/resource/R719391,Ash,component,http://purl.obolibrary.org/obo/CHEBI_29763,arsanediyl group,rejected,,candidates are arsenic-related entities and do not denote food ash.
+4866166f1d065bb9,ChEBI components,http://orkg.org/orkg/resource/R719391,Ash,component,http://purl.obolibrary.org/obo/CHEBI_29764,arsanylidene group,rejected,,candidates are arsenic-related entities and do not denote food ash.
+51935d590bdb5440,ChEBI components,http://orkg.org/orkg/resource/R719391,Ash,component,http://purl.obolibrary.org/obo/CHEBI_33104,hydridoarsenic(2.) (triplet),rejected,,candidates are arsenic-related entities and do not denote food ash.
+a6952f96491edda7,ChEBI components,http://orkg.org/orkg/resource/R713212,Calcium,component,http://purl.obolibrary.org/obo/CHEBI_22984,calcium atom,accepted,rdf:type,
+4f60de99067444da,ChEBI components,http://orkg.org/orkg/resource/R713212,Calcium,component,http://purl.obolibrary.org/obo/CHEBI_29320,calcium(0),rejected,,
+87614342237cb127,ChEBI components,http://orkg.org/orkg/resource/R713279,protein,component,http://purl.obolibrary.org/obo/CHEBI_16541,protein polypeptide chain,rejected,,
+889e1eabc1d9c774,ChEBI components,http://orkg.org/orkg/resource/R713279,protein,component,http://purl.obolibrary.org/obo/CHEBI_36080,protein,accepted,rdf:type,
+6dc98a15ac55bfdf,ChEBI components,http://orkg.org/orkg/resource/R728430,Co,component,http://purl.obolibrary.org/obo/CHEBI_17245,carbon monoxide,rejected,,
+4f890f331b61edaf,ChEBI components,http://orkg.org/orkg/resource/R728430,Co,component,http://purl.obolibrary.org/obo/CHEBI_27638,cobalt atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+47af5c8977ffd583,ChEBI components,http://orkg.org/orkg/resource/R728430,Co,component,http://purl.obolibrary.org/obo/CHEBI_29333,oxidocarbon(.1+),rejected,,
+5858b11a40cf6f33,ChEBI components,http://orkg.org/orkg/resource/R728430,Co,component,http://purl.obolibrary.org/obo/CHEBI_29335,oxidocarbonate(.1-),rejected,,
+146cc05e2d209060,ChEBI components,http://orkg.org/orkg/resource/R728430,Co,component,http://purl.obolibrary.org/obo/CHEBI_85033,cobalt(1+),rejected,,
+4d5492eda9a29b0c,ChEBI components,http://orkg.org/orkg/resource/R734351,Fe,component,http://purl.obolibrary.org/obo/CHEBI_18248,iron atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+2f122b5674ce5dcd,ChEBI components,http://orkg.org/orkg/resource/R734351,Fe,component,http://purl.obolibrary.org/obo/CHEBI_74712,Phe-Glu,rejected,,
+e3f23b35c685e5c4,ChEBI components,http://orkg.org/orkg/resource/R728435,Li,component,http://purl.obolibrary.org/obo/CHEBI_30144,lithide,rejected,,
+5258703cfdd28bb3,ChEBI components,http://orkg.org/orkg/resource/R728435,Li,component,http://purl.obolibrary.org/obo/CHEBI_30145,lithium atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+818591bbdf992a9c,ChEBI components,http://orkg.org/orkg/resource/R728435,Li,component,http://purl.obolibrary.org/obo/CHEBI_49713,lithium(1+),rejected,,
+ef9e1ecef49e376c,ChEBI components,http://orkg.org/orkg/resource/R728435,Li,component,http://purl.obolibrary.org/obo/CHEBI_74540,Leu-Ile,rejected,,
+3c47834c04e387d9,ChEBI components,http://orkg.org/orkg/resource/R693130,Copper,component,http://purl.obolibrary.org/obo/CHEBI_28694,copper atom,accepted,rdf:type,
+4e69e49e86c5edab,ChEBI components,http://orkg.org/orkg/resource/R693130,Copper,component,http://purl.obolibrary.org/obo/CHEBI_30052,copper(0),rejected,,
+7f8a37e48cb48f91,ChEBI components,http://orkg.org/orkg/resource/R693130,Copper,component,http://purl.obolibrary.org/obo/CHEBI_748257,copper,rejected,,
+e67342dec3118dbd,ChEBI components,http://orkg.org/orkg/resource/R722452,Ca,component,http://purl.obolibrary.org/obo/CHEBI_22984,calcium atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+7e7e750ee2b37368,ChEBI components,http://orkg.org/orkg/resource/R722452,Ca,component,http://purl.obolibrary.org/obo/CHEBI_39099,calcium(1+),rejected,,
+817699ba100e1132,ChEBI components,http://orkg.org/orkg/resource/R693137,Magnesium,component,http://purl.obolibrary.org/obo/CHEBI_25107,magnesium atom,accepted,rdf:type,
+1da3f7af1b069918,ChEBI components,http://orkg.org/orkg/resource/R722449,Mg,component,http://purl.obolibrary.org/obo/CHEBI_25107,magnesium atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+d80a8afcd53ae007,ChEBI components,http://orkg.org/orkg/resource/R722449,Mg,component,http://purl.obolibrary.org/obo/CHEBI_73611,Met-Gly,rejected,,
+8bbf0e711688b9ce,ChEBI components,http://orkg.org/orkg/resource/R713255,Omega-6 fatty acid,component,http://purl.obolibrary.org/obo/CHEBI_36009,omega-6 fatty acid,accepted,rdf:type,
+2f6f7127356a526e,ChEBI components,http://orkg.org/orkg/resource/R204352,Aspartic acid,component,http://purl.obolibrary.org/obo/CHEBI_17053,L-aspartic acid,rejected,,
+116f1917c3079dc2,ChEBI components,http://orkg.org/orkg/resource/R204352,Aspartic acid,component,http://purl.obolibrary.org/obo/CHEBI_22660,aspartic acid,accepted,rdf:type,Generic amino-acid class selected because the source lacks an L/D stereochemical qualifier.
+fd0efca6834d9ee0,ChEBI components,http://orkg.org/orkg/resource/R203189,vitamin B 1,component,http://purl.obolibrary.org/obo/CHEBI_15852,aquacob(III)alamin,rejected,,"offered candidates are B12/B2-related entities, not vitamin B1 (thiamine)."
+5547070e7715a7d5,ChEBI components,http://orkg.org/orkg/resource/R203189,vitamin B 1,component,http://purl.obolibrary.org/obo/CHEBI_17439,cyanocob(III)alamin,rejected,,"offered candidates are B12/B2-related entities, not vitamin B1 (thiamine)."
+50c8e83481fa68f7,ChEBI components,http://orkg.org/orkg/resource/R203189,vitamin B 1,component,http://purl.obolibrary.org/obo/CHEBI_176843,vitamin B12,rejected,,"offered candidates are B12/B2-related entities, not vitamin B1 (thiamine)."
+b825bb91e62380d6,ChEBI components,http://orkg.org/orkg/resource/R203189,vitamin B 1,component,http://purl.obolibrary.org/obo/CHEBI_57986,riboflavin(1-),rejected,,"offered candidates are B12/B2-related entities, not vitamin B1 (thiamine)."
+3b42b6e6e2522dd4,ChEBI components,http://orkg.org/orkg/resource/R203189,vitamin B 1,component,http://purl.obolibrary.org/obo/CHEBI_754405,cyanocobalamin,rejected,,"offered candidates are B12/B2-related entities, not vitamin B1 (thiamine)."
+883bba7faf0580f2,ChEBI components,http://orkg.org/orkg/resource/R203188,vitamin B 2,component,http://purl.obolibrary.org/obo/CHEBI_176838,vitamin B2,accepted,rdf:type,
+f05113c69cb6a3ec,ChEBI components,http://orkg.org/orkg/resource/R708698,Protein,component,http://purl.obolibrary.org/obo/CHEBI_16541,protein polypeptide chain,rejected,,
+593d29ad0e6b656f,ChEBI components,http://orkg.org/orkg/resource/R708698,Protein,component,http://purl.obolibrary.org/obo/CHEBI_36080,protein,accepted,rdf:type,
+0b58a69d1a6d3c88,ChEBI components,http://orkg.org/orkg/resource/R711393,lipids,component,http://purl.obolibrary.org/obo/CHEBI_18059,lipid,accepted,rdf:type,
+3eb135af3492972c,ChEBI components,http://orkg.org/orkg/resource/R713297,Selenium,component,http://purl.obolibrary.org/obo/CHEBI_27568,selenium atom,accepted,rdf:type,
+1ecef48d47557ff8,ChEBI components,http://orkg.org/orkg/resource/R723790,Mn,component,http://purl.obolibrary.org/obo/CHEBI_141442,Met-Asn,rejected,,
+5255f12e12c67e95,ChEBI components,http://orkg.org/orkg/resource/R723790,Mn,component,http://purl.obolibrary.org/obo/CHEBI_18291,manganese atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+c6629dd37fbe193b,ChEBI components,http://orkg.org/orkg/resource/R723790,Mn,component,http://purl.obolibrary.org/obo/CHEBI_33011,manganide,rejected,,
+4cf7733e39bbc7c4,ChEBI components,http://orkg.org/orkg/resource/R713231,Iron,component,http://purl.obolibrary.org/obo/CHEBI_18248,iron atom,accepted,rdf:type,
+568a64996f33a7a5,ChEBI components,http://orkg.org/orkg/resource/R737277,Phosphore,component,http://purl.obolibrary.org/obo/CHEBI_28659,phosphorus atom,accepted,rdf:type,
+ddb8c3c0e9648a8e,ChEBI components,http://orkg.org/orkg/resource/R728471,Mo,component,http://purl.obolibrary.org/obo/CHEBI_28685,molybdenum atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+954974bd867c4ac5,ChEBI components,http://orkg.org/orkg/resource/R203174,copper,component,http://purl.obolibrary.org/obo/CHEBI_28694,copper atom,accepted,rdf:type,
+6e79d98e06fa47f1,ChEBI components,http://orkg.org/orkg/resource/R203174,copper,component,http://purl.obolibrary.org/obo/CHEBI_30052,copper(0),rejected,,
+7d27808c6fa7769d,ChEBI components,http://orkg.org/orkg/resource/R203174,copper,component,http://purl.obolibrary.org/obo/CHEBI_748257,copper,rejected,,
+4c876ff6b3d1d8b7,ChEBI components,http://orkg.org/orkg/resource/R715443,A,component,http://purl.obolibrary.org/obo/CHEBI_13193,hydrogen acceptor,rejected,,one-letter source is ambiguous and no Vitamin A candidate is present.
+fb2e96247866392f,ChEBI components,http://orkg.org/orkg/resource/R715443,A,component,http://purl.obolibrary.org/obo/CHEBI_15339,acceptor,rejected,,one-letter source is ambiguous and no Vitamin A candidate is present.
+3332a5889b27c2f6,ChEBI components,http://orkg.org/orkg/resource/R715443,A,component,http://purl.obolibrary.org/obo/CHEBI_16449,alanine,rejected,,one-letter source is ambiguous and no Vitamin A candidate is present.
+b4b905ec47eee875,ChEBI components,http://orkg.org/orkg/resource/R715443,A,component,http://purl.obolibrary.org/obo/CHEBI_16708,adenine,rejected,,one-letter source is ambiguous and no Vitamin A candidate is present.
+9aba0581e26f4950,ChEBI components,http://orkg.org/orkg/resource/R715443,A,component,http://purl.obolibrary.org/obo/CHEBI_16977,L-alanine,rejected,,one-letter source is ambiguous and no Vitamin A candidate is present.
+9212298f07fa2b98,ChEBI components,http://orkg.org/orkg/resource/R713258,Phosphorus,component,http://purl.obolibrary.org/obo/CHEBI_28659,phosphorus atom,accepted,rdf:type,
+6c7c8418d3c48539,ChEBI components,http://orkg.org/orkg/resource/R713258,Phosphorus,component,http://purl.obolibrary.org/obo/CHEBI_30207,phosphorus(.),rejected,,
+edeac40a83ad2d6e,ChEBI components,http://orkg.org/orkg/resource/R713258,Phosphorus,component,http://purl.obolibrary.org/obo/CHEBI_35895,tetraphosphorus,rejected,,
+a3342f169f2245db,ChEBI components,http://orkg.org/orkg/resource/R203171,iron,component,http://purl.obolibrary.org/obo/CHEBI_18248,iron atom,accepted,rdf:type,
+81b9cf94d607312e,ChEBI components,http://orkg.org/orkg/resource/R716986,Protein,component,http://purl.obolibrary.org/obo/CHEBI_16541,protein polypeptide chain,rejected,,
+dcb289062e643591,ChEBI components,http://orkg.org/orkg/resource/R716986,Protein,component,http://purl.obolibrary.org/obo/CHEBI_36080,protein,accepted,rdf:type,
+45fc82a19d583c4d,ChEBI components,http://orkg.org/orkg/resource/R725762,Lutein,component,http://purl.obolibrary.org/obo/CHEBI_28838,lutein,accepted,rdf:type,
+aa369c9c57bda1fc,ChEBI components,http://orkg.org/orkg/resource/R729277,Lithium,component,http://purl.obolibrary.org/obo/CHEBI_30145,lithium atom,accepted,rdf:type,
+848c66fb57f2b5b2,ChEBI components,http://orkg.org/orkg/resource/R722408,K,component,http://purl.obolibrary.org/obo/CHEBI_18019,L-lysine,rejected,,
+4d676ba2bc78bc21,ChEBI components,http://orkg.org/orkg/resource/R722408,K,component,http://purl.obolibrary.org/obo/CHEBI_25094,lysine,rejected,,
+24b2d15026f0fc63,ChEBI components,http://orkg.org/orkg/resource/R722408,K,component,http://purl.obolibrary.org/obo/CHEBI_26216,potassium atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+f6d0fd462af3f137,ChEBI components,http://orkg.org/orkg/resource/R722408,K,component,http://purl.obolibrary.org/obo/CHEBI_29103,potassium(1+),rejected,,
+641d0366fdd3e2a6,ChEBI components,http://orkg.org/orkg/resource/R722408,K,component,http://purl.obolibrary.org/obo/CHEBI_29104,kalide,rejected,,
+33b3d94c45098340,ChEBI components,http://orkg.org/orkg/resource/R734526,Phosphorus,component,http://purl.obolibrary.org/obo/CHEBI_28659,phosphorus atom,accepted,rdf:type,
+eb95e6f6a1a28020,ChEBI components,http://orkg.org/orkg/resource/R734526,Phosphorus,component,http://purl.obolibrary.org/obo/CHEBI_30207,phosphorus(.),rejected,,
+90aa44767a348dca,ChEBI components,http://orkg.org/orkg/resource/R734526,Phosphorus,component,http://purl.obolibrary.org/obo/CHEBI_35895,tetraphosphorus,rejected,,
+07b897edf193649d,ChEBI components,http://orkg.org/orkg/resource/R735319,Vitamin B6,component,http://purl.obolibrary.org/obo/CHEBI_16709,pyridoxine,rejected,,
+bb633c8d92cefd2c,ChEBI components,http://orkg.org/orkg/resource/R735319,Vitamin B6,component,http://purl.obolibrary.org/obo/CHEBI_27306,vitamin B6,accepted,rdf:type,
+5201787323c0b6f5,ChEBI components,http://orkg.org/orkg/resource/R722955,Vitamin A,component,http://purl.obolibrary.org/obo/CHEBI_12777,vitamin A,accepted,rdf:type,
+bd7dfa4e35cfc39e,ChEBI components,http://orkg.org/orkg/resource/R722955,Vitamin A,component,http://purl.obolibrary.org/obo/CHEBI_17336,all-trans-retinol,rejected,,
+73c960381cabc370,ChEBI components,http://orkg.org/orkg/resource/R707923,Proteins,component,http://purl.obolibrary.org/obo/CHEBI_36080,protein,accepted,rdf:type,
+07d135fd165791f1,ChEBI components,http://orkg.org/orkg/resource/R204342,Leucine,component,http://purl.obolibrary.org/obo/CHEBI_15603,L-leucine,rejected,,
+bb355d489ca82461,ChEBI components,http://orkg.org/orkg/resource/R204342,Leucine,component,http://purl.obolibrary.org/obo/CHEBI_25017,leucine,accepted,rdf:type,Generic amino-acid class selected because the source lacks an L/D stereochemical qualifier.
+9b58aa12a7e0f79a,ChEBI components,http://orkg.org/orkg/resource/R203177,vitamin A,component,http://purl.obolibrary.org/obo/CHEBI_12777,vitamin A,accepted,rdf:type,
+1ecd0782e15ad8a5,ChEBI components,http://orkg.org/orkg/resource/R203177,vitamin A,component,http://purl.obolibrary.org/obo/CHEBI_17336,all-trans-retinol,rejected,,
+6fd360ad66572772,ChEBI components,http://orkg.org/orkg/resource/R728441,Ni,component,http://purl.obolibrary.org/obo/CHEBI_141421,Asn-Ile,rejected,,
+c63b9fb4b38902d1,ChEBI components,http://orkg.org/orkg/resource/R728441,Ni,component,http://purl.obolibrary.org/obo/CHEBI_28112,nickel atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+a07b068f3d15b1c1,ChEBI components,http://orkg.org/orkg/resource/R728441,Ni,component,http://purl.obolibrary.org/obo/CHEBI_30399,nickel(1+),rejected,,
+3208ba50385cd02c,ChEBI components,http://orkg.org/orkg/resource/R204346,Proline,component,http://purl.obolibrary.org/obo/CHEBI_17203,L-proline,rejected,,
+56c0c401a5a9bd82,ChEBI components,http://orkg.org/orkg/resource/R204346,Proline,component,http://purl.obolibrary.org/obo/CHEBI_26271,proline,accepted,rdf:type,Generic amino-acid class selected because the source lacks an L/D stereochemical qualifier.
+822fae09637ca117,ChEBI components,http://orkg.org/orkg/resource/R204354,Tyrosine,component,http://purl.obolibrary.org/obo/CHEBI_17895,L-tyrosine,rejected,,
+a81f0f646f1aaad5,ChEBI components,http://orkg.org/orkg/resource/R204354,Tyrosine,component,http://purl.obolibrary.org/obo/CHEBI_18186,tyrosine,accepted,rdf:type,Generic amino-acid class selected because the source lacks an L/D stereochemical qualifier.
+7443909c1509bf01,ChEBI components,http://orkg.org/orkg/resource/R204354,Tyrosine,component,http://purl.obolibrary.org/obo/CHEBI_32783,tyrosinyl radical,rejected,,
+837c13ee74d7ab8d,ChEBI components,http://orkg.org/orkg/resource/R728444,V,component,http://purl.obolibrary.org/obo/CHEBI_16414,L-valine,rejected,,
+900e01f19ea3bcea,ChEBI components,http://orkg.org/orkg/resource/R728444,V,component,http://purl.obolibrary.org/obo/CHEBI_27698,vanadium atom,accepted,rdf:type,Element/atom class selected over ion or unrelated abbreviation candidates.
+83dffe5fde5819c8,ChEBI components,http://orkg.org/orkg/resource/R728444,V,component,http://purl.obolibrary.org/obo/CHEBI_30015,L-valine residue,rejected,,
+ea456b26d5dbb9c0,ChEBI components,http://orkg.org/orkg/resource/R728444,V,component,http://purl.obolibrary.org/obo/CHEBI_33005,vanadium(1+),rejected,,
+afdafadbc318ae51,ChEBI components,http://orkg.org/orkg/resource/R723144,phosporus,component,http://purl.obolibrary.org/obo/CHEBI_28659,phosphorus atom,accepted,rdf:type,
+964571fadb8d7ad3,ChEBI components,http://orkg.org/orkg/resource/R723144,phosporus,component,http://purl.obolibrary.org/obo/CHEBI_30207,phosphorus(.),rejected,,
+0f47bbe09fad4df2,ChEBI components,http://orkg.org/orkg/resource/R723144,phosporus,component,http://purl.obolibrary.org/obo/CHEBI_35895,tetraphosphorus,rejected,,
+30b492643679c3ad,ChEBI components,http://orkg.org/orkg/resource/R710091,Acid,component,http://purl.obolibrary.org/obo/CHEBI_37527,acid,accepted,rdf:type,
+2ddb20c1ad4dc9a8,ChEBI components,http://orkg.org/orkg/resource/R734517,Carbohydrate,component,http://purl.obolibrary.org/obo/CHEBI_16646,carbohydrate,accepted,rdf:type,
+5f685e4511a00a32,ChEBI components,http://orkg.org/orkg/resource/R203613,Beta-carotene,component,http://purl.obolibrary.org/obo/CHEBI_17579,beta-carotene,accepted,rdf:type,
+9743465875597527,ChEBI components,http://orkg.org/orkg/resource/R693143,Iron,component,http://purl.obolibrary.org/obo/CHEBI_18248,iron atom,accepted,rdf:type,
+68f2a8af22f6c2b4,ChEBI components,http://orkg.org/orkg/resource/R724278,Phosporus,component,http://purl.obolibrary.org/obo/CHEBI_28659,phosphorus atom,accepted,rdf:type,
+03c65ab71d6d3852,ChEBI components,http://orkg.org/orkg/resource/R724278,Phosporus,component,http://purl.obolibrary.org/obo/CHEBI_30207,phosphorus(.),rejected,,
+6f8034ec5d241707,ChEBI components,http://orkg.org/orkg/resource/R724278,Phosporus,component,http://purl.obolibrary.org/obo/CHEBI_35895,tetraphosphorus,rejected,,
+7e294615a384b8e6,ChEBI components,http://orkg.org/orkg/resource/R713306,Sodium,component,http://purl.obolibrary.org/obo/CHEBI_26708,sodium atom,accepted,rdf:type,
+977481534c53336c,ChEBI components,http://orkg.org/orkg/resource/R715448,D,component,http://purl.obolibrary.org/obo/CHEBI_17053,L-aspartic acid,rejected,,"one-letter source is ambiguous and offered candidates denote aspartic acid/deuterium-related entities, not Vitamin D."
+1891eee238a2a3d1,ChEBI components,http://orkg.org/orkg/resource/R715448,D,component,http://purl.obolibrary.org/obo/CHEBI_22660,aspartic acid,rejected,,"one-letter source is ambiguous and offered candidates denote aspartic acid/deuterium-related entities, not Vitamin D."
+8f9ac9022a9fee74,ChEBI components,http://orkg.org/orkg/resource/R715448,D,component,http://purl.obolibrary.org/obo/CHEBI_23774,dihydrouridine,rejected,,"one-letter source is ambiguous and offered candidates denote aspartic acid/deuterium-related entities, not Vitamin D."
+a6006e50aaa89c56,ChEBI components,http://orkg.org/orkg/resource/R715448,D,component,http://purl.obolibrary.org/obo/CHEBI_29233,deuteron,rejected,,"one-letter source is ambiguous and offered candidates denote aspartic acid/deuterium-related entities, not Vitamin D."
+f829816e2c3cfa02,ChEBI components,http://orkg.org/orkg/resource/R715448,D,component,http://purl.obolibrary.org/obo/CHEBI_29237,deuterium atom,rejected,,"one-letter source is ambiguous and offered candidates denote aspartic acid/deuterium-related entities, not Vitamin D."
+dbcb6bfc6d4e8c32,ChEBI components,http://orkg.org/orkg/resource/R735212,ß-carotene,component,http://purl.obolibrary.org/obo/CHEBI_23042,carotene,accepted,rdf:type,Carotene is a broader valid class for beta-carotene when the specific beta-carotene candidate is absent.

@@ -1,0 +1,810 @@
+{
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203158": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203158",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C129698",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203158",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C48058",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203159": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203159",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C90377",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203159",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C65147",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203160": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203162": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203164": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203164",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C344",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203165": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203165",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C39320",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203165",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C52395",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203169": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203169",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C331",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203169",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64488",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203169",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68241",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203170": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203171": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203171",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68256",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203171",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74679",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203171",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C598",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203172": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203172",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68277",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203173": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203173",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68295",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203173",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C80210",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203174": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203174",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C111161",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203174",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C198935",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203174",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68249",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203174",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C391",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203176": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203176",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68266",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203176",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C624",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203177": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203177",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C938",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203177",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74895",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203184": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203184",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74905",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203184",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C941",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203184",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29029",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203185": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203185",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C942",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203186": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203186",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29365",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203188": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203190": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203190",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1334",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203200": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203200",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C172469",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203200",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68492",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203613": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203613",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1016",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203616": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203617": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203617",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1334",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203896": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204339": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204339",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C154739",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204342": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204343": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204348": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204348",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1115",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204348",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74739",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204349": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204349",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122160",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204350": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204350",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29601",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204350",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C81280",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204351": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204351",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29600",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204351",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122238",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204352": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204352",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122097",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204354": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204356": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204356",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122091",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204357": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204358": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR691541": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR691541",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68295",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR691541",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C80210",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693130": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693130",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C111161",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693130",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C198935",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693130",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68249",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693130",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C391",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693137": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693140": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693143": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693143",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68256",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693143",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74679",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693143",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C598",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707906": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707906",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C210204",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707918": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707918",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C39320",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707918",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C52395",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707923": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707923",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C17021",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707938": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707946": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707946",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C344",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708208": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708208",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C17021",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708708": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708712": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708712",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C129698",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708712",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C48058",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710081": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710081",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C49952",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710081",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68492",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710081",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1502",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710088": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710091": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR711393": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713212": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713212",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C331",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713212",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64488",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713212",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68241",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713215": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713215",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C344",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713221": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713221",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C129698",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713221",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C48058",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713224": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713224",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C129698",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713224",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C48058",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713231": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713231",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68256",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713231",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74679",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713231",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C598",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713234": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713237": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713237",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68266",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713237",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C624",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713247": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713247",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C493",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713255": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713255",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C2563",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713258": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713258",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68277",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713279": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713290": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713290",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C808",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713316": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713316",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C874",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713337": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713337",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C938",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713337",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74895",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713340": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713340",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1334",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713347": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713347",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29365",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713351": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713351",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C90377",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713351",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C65147",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713356": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713356",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68295",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713356",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C80210",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR714266": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR714266",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C39320",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR714266",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C52395",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715443": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715443",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C938",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715443",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74895",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715448": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715448",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74905",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715448",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C941",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715448",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29029",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715451": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715451",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C942",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715457": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715457",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C808",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715465": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715467": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR716986": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR717119": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR717119",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C874",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR717489": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR719391": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR719391",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C39320",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR719391",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C52395",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722404": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722449": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722452": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722455": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722921": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722955": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722955",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C938",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722955",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74895",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723767": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723767",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C39320",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723767",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C52395",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723776": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723784": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723787": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723787",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C16477",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723787",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C204703",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723790": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723790",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C52348",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR725498": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR726284": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR726284",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122097",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728427": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728430": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728435": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728438": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728438",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C52348",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728441": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728441",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C16915",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728444": [],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729256": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729256",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C210287",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729256",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68247",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729258": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729258",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C198934",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729258",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C210284",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729258",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68245",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729263": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729263",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68272",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729277": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729277",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1318",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729277",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C189505",
+            1.0
+        ],
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729277",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C95186",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR730262": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR730262",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C16915",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR734517": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR734517",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C344",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR734526": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR734526",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68277",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR735319": [
+        [
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR735319",
+            "https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1334",
+            1.0
+        ]
+    ],
+    "https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR737269": []
+}

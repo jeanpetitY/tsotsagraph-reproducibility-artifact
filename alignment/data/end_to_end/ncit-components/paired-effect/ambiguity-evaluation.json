@@ -1,0 +1,109 @@
+{
+  "ambiguity_definition": {
+    "default_interpretation": "exact lexical tie",
+    "feature": "top-two frozen lexical candidate score margin",
+    "requires_at_least_two_candidates": true,
+    "threshold": 0.0,
+    "uses_gold": false
+  },
+  "bootstrap_samples": 10000,
+  "interaction": {
+    "accuracy_delta_difference": -0.18512573568753343,
+    "confidence_interval_95": {
+      "lower": -0.35901551631888706,
+      "upper": -0.03905831995719636
+    }
+  },
+  "partition": "test",
+  "provenance": {
+    "baseline": {
+      "path": "data/end_to_end/ncit-components/ncit_llm_qwen3_8b.jsonl",
+      "sha256": "54107a98de89c9bb0a62d4f6920d9a9d9a1226d9ef4c3393a89e761fbb8679b8",
+      "size_bytes": 3100047
+    },
+    "candidates": {
+      "path": "data/end_to_end/ncit-components/ncit_union_top20.jsonl",
+      "sha256": "b2a20be9a703fc5f965f9f9431b84e37447a91ee0ddbbbc37396c6b5cdf8888c",
+      "size_bytes": 1272362
+    },
+    "gold": {
+      "path": "data/gold/ncit/ncit_component_reviewed.csv",
+      "sha256": "d6c9c41e043b20f038dcfcb678ebca37ea5361f312b35db0bda9de2adf5da74b",
+      "size_bytes": 121326
+    },
+    "method": {
+      "path": "data/end_to_end/ncit-components/ncit_context_qwen3_8b_test.jsonl",
+      "sha256": "4afd92ff5d44c2465ae3521209fda1e6902da503b0c49b2108221583b4235215",
+      "size_bytes": 3511658
+    },
+    "split": {
+      "path": "data/splits/ncit_component_split.json",
+      "sha256": "4f229bc8ad62a72dc430b8e29771ba59cff5b8ca41ab6f99153ebba38276b7e1",
+      "size_bytes": 7580
+    }
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "strata": {
+    "ambiguous": {
+      "accuracy_delta": -0.09523809523809523,
+      "accuracy_delta_ci_95": {
+        "lower": -0.23809523809523808,
+        "upper": 0.0
+      },
+      "baseline": {
+        "accuracy": 0.6190476190476191,
+        "coverage": 0.9048,
+        "f1": 0.6471,
+        "precision": 0.5789,
+        "recall": 0.7333
+      },
+      "mcnemar_exact_p": 0.5,
+      "method": {
+        "accuracy": 0.5238095238095238,
+        "coverage": 0.9048,
+        "f1": 0.5294,
+        "precision": 0.4737,
+        "recall": 0.6
+      },
+      "subject_count": 21,
+      "transitions": {
+        "correction": 0,
+        "regression": 2,
+        "stable_correct": 11,
+        "stable_error": 8
+      }
+    },
+    "non_ambiguous": {
+      "accuracy_delta": 0.0898876404494382,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0,
+        "upper": 0.19101123595505617
+      },
+      "baseline": {
+        "accuracy": 0.6292134831460674,
+        "coverage": 0.9438,
+        "f1": 0.642,
+        "precision": 0.619,
+        "recall": 0.6667
+      },
+      "mcnemar_exact_p": 0.11531829833984375,
+      "method": {
+        "accuracy": 0.7191011235955056,
+        "coverage": 0.9663,
+        "f1": 0.7439,
+        "precision": 0.7093,
+        "recall": 0.7821
+      },
+      "subject_count": 89,
+      "transitions": {
+        "correction": 14,
+        "regression": 6,
+        "stable_correct": 50,
+        "stable_error": 19
+      }
+    }
+  },
+  "subject_count": 110,
+  "task": "NCIT-complete-vocabulary"
+}

@@ -1,0 +1,20 @@
+{
+  "input_file": "data/context/foodkg_ingredient_llm_falcon3_7b.jsonl",
+  "gold_file": "data/reviewed/foodkg/foodkg_ingredient_reviewed.csv",
+  "reviewed_subject_count": 637,
+  "evaluable_subject_count": 571,
+  "negative_subject_count": 66,
+  "missing_subject_count": 0,
+  "prediction_count": 575,
+  "correct_prediction_count": 571,
+  "precision": 0.993,
+  "recall": 1.0,
+  "f1": 0.9965,
+  "coverage": 0.9027,
+  "hits_at_1": 1.0,
+  "hits_at_5": 1.0,
+  "mrr": 1.0,
+  "missing_subjects": [],
+  "split_file": "data/splits/foodkg_ingredient_split.json",
+  "partition": "test"
+}

@@ -1,0 +1,20 @@
+{
+  "baseline_ranking_file": "data/end_to_end/ncit-components/ncit_llm_qwen3_8b.jsonl",
+  "baseline_ranking_sha256": "54107a98de89c9bb0a62d4f6920d9a9d9a1226d9ef4c3393a89e761fbb8679b8",
+  "endpoint": "http://127.0.0.1:8765/v1/chat/completions",
+  "excluded_facets": [
+    "definition",
+    "hierarchy",
+    "type",
+    "unit"
+  ],
+  "input_sha256": "b2a20be9a703fc5f965f9f9431b84e37447a91ee0ddbbbc37396c6b5cdf8888c",
+  "max_tokens": 256,
+  "max_value_chars": 240,
+  "max_values_per_facet": 12,
+  "model": "Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218",
+  "prompt_version": "baseline-anchored-graph-context-v1",
+  "schema_version": 1,
+  "seed": 42,
+  "temperature": 0.0
+}

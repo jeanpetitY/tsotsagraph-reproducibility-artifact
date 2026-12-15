@@ -1,0 +1,40 @@
+{
+  "reference_condition": "hybrid_kag",
+  "conditions": [
+    {
+      "id": "llm_only",
+      "label": "LLM-only (closed book)",
+      "predictions": "data/runs/supported-human/llm-only/test.predictions.jsonl"
+    },
+    {
+      "id": "semantic_rag",
+      "label": "Semantic retrieval + LLM",
+      "predictions": "data/runs/supported-human/semantic-llm/test.predictions.jsonl"
+    },
+    {
+      "id": "kg_query_only",
+      "label": "KG query-only",
+      "predictions": "data/runs/supported-human/kg-query/test.predictions.jsonl"
+    },
+    {
+      "id": "hybrid_kag",
+      "label": "TSOTSAGraph-grounded hybrid KAG",
+      "predictions": "data/runs/supported-human/hybrid-kag/test.predictions.jsonl"
+    },
+    {
+      "id": "no_semantic",
+      "label": "Hybrid KAG without semantic retrieval",
+      "predictions": "data/runs/supported-human/hybrid-kag/ablations/no-semantic.test.predictions.jsonl"
+    },
+    {
+      "id": "no_evidence",
+      "label": "Hybrid KAG without RDF evidence",
+      "predictions": "data/runs/supported-human/hybrid-kag/ablations/no-evidence.test.predictions.jsonl"
+    },
+    {
+      "id": "no_provenance",
+      "label": "Hybrid KAG without provenance",
+      "predictions": "data/runs/supported-human/hybrid-kag/ablations/no-provenance.test.predictions.jsonl"
+    }
+  ]
+}

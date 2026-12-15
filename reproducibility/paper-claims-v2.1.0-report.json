@@ -1,0 +1,1520 @@
+{
+  "schema_version": 1,
+  "release": "v2.1.0",
+  "spec_file": "reproducibility/paper-claims-v2.1.0.json",
+  "claim_count": 167,
+  "passed_count": 167,
+  "failed_count": 0,
+  "conforms": true,
+  "results": [
+    {
+      "id": "release-version",
+      "manuscript": "Abstract and Experimental Setup",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "expected": "v2.1.0",
+      "actual": "v2.1.0",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-triples",
+      "manuscript": "Abstract; Table 3",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "expected": 994965,
+      "actual": 994965,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-triples",
+      "manuscript": "Table 3",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "expected": 476099,
+      "actual": 476099,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "generated-triples",
+      "manuscript": "Table 3",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "expected": 578698,
+      "actual": 578698,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "primary-foods",
+      "manuscript": "Abstract; Sections 1 and 5.1",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "expected": 1834,
+      "actual": 1834,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-foods",
+      "manuscript": "Abstract; Sections 1, 3.1, and 5.1",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "expected": 1026,
+      "actual": 1026,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "foods-with-geography",
+      "manuscript": "Section 5.1",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "expected": 1635,
+      "actual": 1635,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-checksum",
+      "manuscript": "Reproducibility artifact",
+      "source": "download/releases/v2.1.0/tsotsa_food_kg_v2.1.0.ttl",
+      "expected": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+      "actual": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-component-observations",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 49787,
+      "actual": 49787,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-ingredient-links",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 3729,
+      "actual": 3729,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "foodon-end-to-end-yield",
+      "manuscript": "Abstract; Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 0.865,
+      "actual": 0.865,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "foodkg-end-to-end-yield",
+      "manuscript": "Abstract; Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 0.37,
+      "actual": 0.37,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "shacl-conforms",
+      "manuscript": "Abstract; Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "quality-issue-count",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "factual-audit-correct",
+      "manuscript": "Abstract; Table 3",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "expected": 189,
+      "actual": 189,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "factual-audit-total",
+      "manuscript": "Abstract; Table 3",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "factual-audit-correctness",
+      "manuscript": "Abstract; Section 5.2",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "expected": 0.945,
+      "actual": 0.945,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "factual-audit-fao-correct",
+      "manuscript": "Section 5.2",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "expected": 100,
+      "actual": 100,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "factual-audit-scholarly-correct",
+      "manuscript": "Section 5.2",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "expected": 89,
+      "actual": 89,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "factual-audit-ac1",
+      "manuscript": "Table 3; Section 5.2",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "expected": 0.893475,
+      "actual": 0.893475,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "factual-audit-known-errors",
+      "manuscript": "Section 5.2; Limitations",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "expected": 11,
+      "actual": 11,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "factual-audit-release-remains-immutable",
+      "manuscript": "Limitations",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-numeric-value-unit-pairs",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "expected": 6516,
+      "actual": 6516,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-numeric-value-unit-pairs",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "expected": 64214,
+      "actual": 64214,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-reviewed-links",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "expected": 2164,
+      "actual": 2164,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-blind-audit-agreements",
+      "manuscript": "Abstract; Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/evaluation/agreement.json",
+      "expected": 127,
+      "actual": 127,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-blind-audit-pairs",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/evaluation/agreement.json",
+      "expected": 134,
+      "actual": 134,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-blind-audit-kappa",
+      "manuscript": "Abstract; Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/evaluation/agreement.json",
+      "expected": 0.8633847946402563,
+      "actual": 0.8633847946402563,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-context-f1",
+      "manuscript": "Abstract; Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 0.8095238095238095,
+      "actual": 0.8095238095238095,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-label-only-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 0.6538461538461539,
+      "actual": 0.6538461538461539,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-equal-call-no-rdf-f1",
+      "manuscript": "Abstract; Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/complete-vocabulary-no-graph-equal-call-test-evaluation.json",
+      "expected": 0.6794,
+      "actual": 0.6794,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-equal-call-context-corrections",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/complete-vocabulary-equal-call-control-comparison.json",
+      "expected": 14,
+      "actual": 14,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-equal-call-context-regressions",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/complete-vocabulary-equal-call-control-comparison.json",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-equal-call-context-p-value",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/complete-vocabulary-equal-call-control-comparison.json",
+      "expected": 0.0001220703125,
+      "actual": 0.0001220703125,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-ontoaligner-sbert-f1",
+      "manuscript": "Abstract; Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 0.5953488372093023,
+      "actual": 0.5953488372093023,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-context-label-corrections",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 17,
+      "actual": 17,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-context-label-regressions",
+      "manuscript": "Abstract; Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-context-label-p-value",
+      "manuscript": "Abstract; Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 1.52587890625e-05,
+      "actual": 1.52587890625e-05,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-test-size",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 384,
+      "actual": 384,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-hybrid-accuracy",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.992188,
+      "actual": 0.992188,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-kg-accuracy",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.966146,
+      "actual": 0.966146,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-rag-accuracy",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.705729,
+      "actual": 0.705729,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-test-size",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 237,
+      "actual": 237,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "mapping-qa-ablation-size",
+      "manuscript": "Section 5.4; Limitations",
+      "source": "assistant/data/analysis/external-mapping-ablation.json",
+      "expected": 240,
+      "actual": 240,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "mapping-qa-ablation-changes",
+      "manuscript": "Section 5.4; Limitations",
+      "source": "assistant/data/analysis/external-mapping-ablation.json",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "mapping-qa-ablation-identical",
+      "manuscript": "Section 5.4; Limitations",
+      "source": "assistant/data/analysis/external-mapping-ablation.json",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-kg-supported-f1",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.56,
+      "actual": 0.56,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-hybrid-supported-f1",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.56,
+      "actual": 0.56,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-rag-exact",
+      "manuscript": "Abstract; Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.12,
+      "actual": 0.12,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-kg-behavior",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.818565,
+      "actual": 0.818565,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-always-abstain-behavior",
+      "manuscript": "Table 5; Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.776371,
+      "actual": 0.776371,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-kg-abstention",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.967391,
+      "actual": 0.967391,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "qa-known-error-contamination",
+      "manuscript": "Section 5.2; Limitations",
+      "source": "assistant/data/analysis/quality-overlap/qa-known-errors-overlap.json",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-contribution-count",
+      "manuscript": "Section 3.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "expected": 16,
+      "actual": 16,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-contribution-food-links",
+      "manuscript": "Section 3.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "expected": 1675,
+      "actual": 1675,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-scope-cameroon-contributions",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "expected": 12,
+      "actual": 12,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-scope-cameroon-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "expected": 1352,
+      "actual": 1352,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-scope-tanzania-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "expected": 83,
+      "actual": 83,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-scope-historical-west-africa-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "expected": 238,
+      "actual": 238,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-scope-mali-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "source-scope-other-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-common-name-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 1.0,
+      "actual": 1.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-component-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 1.0,
+      "actual": 1.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-ingredient-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 0.9990253411306043,
+      "actual": 0.9990253411306043,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-geographic-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 0.9990253411306043,
+      "actual": 0.9990253411306043,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-scientific-name-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 0.8216374269005848,
+      "actual": 0.8216374269005848,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-unique-ingredients",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 661,
+      "actual": 661,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-historical-foodon-links",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 35,
+      "actual": 35,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "wafct-historical-foodkg-links",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "expected": 5,
+      "actual": 5,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-object-properties",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "expected": 26,
+      "actual": 26,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-datatype-properties",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "expected": 14,
+      "actual": 14,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-named-individuals",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "expected": 59834,
+      "actual": 59834,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-provenance-subjects",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "expected": 72130,
+      "actual": 72130,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-labeled-resources",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "expected": 78213,
+      "actual": 78213,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-label-population",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "expected": 78214,
+      "actual": 78214,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-disjointness-conflicts",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-primary-food-provenance",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "expected": 1.0,
+      "actual": 1.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-component-provenance",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "expected": 0.997278,
+      "actual": 0.997278,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "release-ingredient-provenance",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "expected": 0.97898,
+      "actual": 0.97898,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-foodon-food-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.9963,
+      "actual": 0.9963,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-foodon-ingredient-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.9971,
+      "actual": 0.9971,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-foodkg-food-lexical-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.9333,
+      "actual": 0.9333,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-foodkg-ingredient-lexical-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.7809,
+      "actual": 0.7809,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-foodkg-ingredient-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.9983,
+      "actual": 0.9983,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-fdc-lexical-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.9393,
+      "actual": 0.9393,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-fdc-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.9959,
+      "actual": 0.9959,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-chebi-lexical-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.6735,
+      "actual": 0.6735,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-chebi-e5-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.8325,
+      "actual": 0.8325,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-chebi-label-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.8763,
+      "actual": 0.8763,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-chebi-context-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.8821,
+      "actual": 0.8821,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-ncit-label-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.6631,
+      "actual": 0.6631,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-ncit-context-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.8187,
+      "actual": 0.8187,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-ncit-label-gpt-f1",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.6243,
+      "actual": 0.6243,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-ncit-context-gpt-f1",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.8432,
+      "actual": 0.8432,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-ncit-no-graph-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.6809,
+      "actual": 0.6809,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-ncit-source-only-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.6911,
+      "actual": 0.6911,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "candidate-ncit-no-hierarchy-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "expected": 0.7396,
+      "actual": 0.7396,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-bertmaplt-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 0.348314606741573,
+      "actual": 0.348314606741573,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-logmap-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 0.34444444444444444,
+      "actual": 0.34444444444444444,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-olala-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 0.5116279069767442,
+      "actual": 0.5116279069767442,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-ontoaligner-fuzzy-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 0.46511627906976744,
+      "actual": 0.46511627906976744,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "ncit-ontoaligner-tfidf-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "expected": 0.4465116279069767,
+      "actual": 0.4465116279069767,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-llm-accuracy",
+      "manuscript": "Table 5; Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.122396,
+      "actual": 0.122396,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-hybrid-macro-f1",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.994683,
+      "actual": 0.994683,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-hybrid-coverage",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.994792,
+      "actual": 0.994792,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-hybrid-provenance",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.992188,
+      "actual": 0.992188,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-llm-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.0,
+      "actual": 0.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-rag-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.986979,
+      "actual": 0.986979,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-kg-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.96875,
+      "actual": 0.96875,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-hybrid-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.994792,
+      "actual": 0.994792,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-hybrid-vs-kg-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.01904296875,
+      "actual": 0.01904296875,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-no-semantic-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.963542,
+      "actual": 0.963542,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-no-evidence-citation",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.0,
+      "actual": 0.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-no-evidence-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.994792,
+      "actual": 0.994792,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-no-evidence-discordant",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-no-evidence-adjusted-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 1.0,
+      "actual": 1.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-no-provenance-score",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.0,
+      "actual": 0.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-no-provenance-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 0.994792,
+      "actual": 0.994792,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "derived-qa-no-provenance-discordant",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-kg-macro-status",
+      "manuscript": "Table 5; Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.567605,
+      "actual": 0.567605,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-hybrid-behavior",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.683544,
+      "actual": 0.683544,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-hybrid-abstention",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.798913,
+      "actual": 0.798913,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-rag-behavior",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.324895,
+      "actual": 0.324895,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-rag-abstention",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.315217,
+      "actual": 0.315217,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-hybrid-vs-rag-exact-p",
+      "manuscript": "Abstract; Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 0.001953125,
+      "actual": 0.001953125,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-qa-hybrid-vs-kg-behavior-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "expected": 1.2223608791828156e-08,
+      "actual": 1.2223608791828156e-08,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "robustness-kg-clean",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "expected": 0.97,
+      "actual": 0.97,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "robustness-kg-noisy",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "expected": 0.53,
+      "actual": 0.53,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "robustness-rag-noisy",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "expected": 0.7,
+      "actual": 0.7,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "robustness-hybrid-clean",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "expected": 0.99,
+      "actual": 0.99,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "robustness-hybrid-noisy",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "expected": 0.8,
+      "actual": 0.8,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-audit-count",
+      "manuscript": "Sections 4.4 and 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "expected": 100,
+      "actual": 100,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-audit-four-class-agreement",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "expected": 0.91,
+      "actual": 0.91,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-audit-four-class-kappa",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "expected": 0.8624063598838099,
+      "actual": 0.8624063598838099,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-audit-four-class-ac1",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "expected": 0.8849570719444385,
+      "actual": 0.8849570719444385,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-audit-support-agreement",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "expected": 0.95,
+      "actual": 0.95,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-audit-support-kappa",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "expected": 0.8749999999999999,
+      "actual": 0.8749999999999999,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-audit-supported-count",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "expected": 25,
+      "actual": 25,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-audit-supported-confirmed",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "expected": 25,
+      "actual": 25,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "external-audit-poststratified-four-class-agreement",
+      "manuscript": "Reproducibility artifact",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "expected": 0.9039662447257384,
+      "actual": 0.9039662447257384,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-question-count",
+      "manuscript": "Sections 4.4 and 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 100,
+      "actual": 100,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-llm-accuracy",
+      "manuscript": "Abstract; Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.07,
+      "actual": 0.07,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-llm-f1",
+      "manuscript": "Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.107546,
+      "actual": 0.107546,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-rag-accuracy",
+      "manuscript": "Abstract; Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.64,
+      "actual": 0.64,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-rag-accuracy-ci",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": [
+        0.54,
+        0.73
+      ],
+      "actual": [
+        0.54,
+        0.73
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-rag-f1",
+      "manuscript": "Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.749788,
+      "actual": 0.749788,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-rag-coverage",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.94,
+      "actual": 0.94,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-rag-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.99,
+      "actual": 0.99,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-kg-accuracy",
+      "manuscript": "Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.47,
+      "actual": 0.47,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-kg-provenance",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.45,
+      "actual": 0.45,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-llm-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.0,
+      "actual": 0.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-kg-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.47,
+      "actual": 0.47,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-hybrid-accuracy",
+      "manuscript": "Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.48,
+      "actual": 0.48,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-hybrid-f1",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.489583,
+      "actual": 0.489583,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-hybrid-coverage",
+      "manuscript": "Abstract; Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.49,
+      "actual": 0.49,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-hybrid-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.49,
+      "actual": 0.49,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-no-semantic-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.47,
+      "actual": 0.47,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-no-evidence-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.49,
+      "actual": 0.49,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-no-evidence-citation",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.0,
+      "actual": 0.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-no-provenance-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.48,
+      "actual": 0.48,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-no-provenance-score",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "expected": 0.0,
+      "actual": 0.0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-h1-difference",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "expected": -0.16,
+      "actual": -0.16,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-h1-adjusted-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "expected": 0.03904094556492055,
+      "actual": 0.03904094556492055,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-h2-difference",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "expected": 0.4,
+      "actual": 0.4,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-h2-adjusted-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "expected": 4.541497844456899e-09,
+      "actual": 4.541497844456899e-09,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-h3-difference",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "expected": 0.01,
+      "actual": 0.01,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "supported-human-h3-adjusted-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "expected": 1.0,
+      "actual": 1.0,
+      "passed": true,
+      "error": null
+    }
+  ]
+}

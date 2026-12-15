@@ -1,0 +1,59 @@
+{
+  "capabilities": {
+    "declared_datatype_properties": {
+      "delta": 14,
+      "release": 14,
+      "source": 0
+    },
+    "declared_named_individuals": {
+      "delta": 59834,
+      "release": 59834,
+      "source": 0
+    },
+    "declared_object_properties": {
+      "delta": 26,
+      "release": 26,
+      "source": 0
+    },
+    "numeric_value_unit_pairs": {
+      "delta": 57698,
+      "release": 64214,
+      "source": 6516
+    },
+    "reviewed_external_link_assertions": {
+      "delta": 2164,
+      "release": 2164,
+      "source": 0
+    },
+    "shacl_shape_triples": {
+      "delta": 110,
+      "release": 110,
+      "source": 0
+    },
+    "standard_provenance_subjects": {
+      "delta": 72130,
+      "release": 72130,
+      "source": 0
+    }
+  },
+  "release": {
+    "file": "../download/releases/v2.1.0/tsotsa_food_kg_v2.1.0.ttl",
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "schema_version": 1,
+  "source": {
+    "file": "../download/releases/v2.1.0/tsotsa_food_kg_v2.1.0.source.orkg.ttl",
+    "sha256": "89f0f2ccf6717a8fd7df47d95e7e4b196408f83ab4dad84d933035c33392ea78",
+    "triple_count": 476099
+  },
+  "source_contributions": {
+    "contribution_count": 16,
+    "contribution_food_link_count": 1675,
+    "dataset_source_count": 2,
+    "dataset_source_food_link_count": 1219,
+    "food_link_count": 2894,
+    "other_source_food_link_count": 0,
+    "source_entity_count": 18
+  }
+}

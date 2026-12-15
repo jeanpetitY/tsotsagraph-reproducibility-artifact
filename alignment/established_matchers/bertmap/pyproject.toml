@@ -1,0 +1,20 @@
+[project]
+name = "tsotsa-bertmap-baseline"
+version = "0.1.0"
+description = "Isolated DeepOnto BERTMap baseline for TSOTSAGraph"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "accelerate==0.20.3",
+    "datasets==2.13.2",
+    "deeponto==0.9.3",
+    "huggingface-hub==0.16.4",
+    "numpy==1.26.4",
+    "pandas==2.0.3",
+    "pyarrow==12.0.1",
+    "setuptools==80.9.0",
+    "torch==2.0.1",
+    "transformers==4.30.2",
+]
+
+[tool.uv]
+package = false

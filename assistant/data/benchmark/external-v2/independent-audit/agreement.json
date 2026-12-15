@@ -1,0 +1,133 @@
+{
+  "protocol": "external-qa-independent-answerability-audit-v1",
+  "evaluated_count": 100,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 42,
+  "sampling_note": "Sample agreement uses the deliberately stratified audit set; post-stratified agreement restores the frozen test-set status distribution.",
+  "multiclass": {
+    "observed_agreement": 0.91,
+    "observed_agreement_ci95": [
+      0.85,
+      0.96
+    ],
+    "cohen_kappa": 0.8624063598838099,
+    "cohen_kappa_ci95": [
+      0.7742663656884875,
+      0.9391357273280584
+    ],
+    "gwet_ac1": 0.8849570719444385,
+    "gwet_ac1_ci95": [
+      0.8079057457525826,
+      0.9495310594271775
+    ],
+    "agreement_count": 91,
+    "count": 100,
+    "by_reference_status": {
+      "answerable": {
+        "count": 22,
+        "agreement_count": 22,
+        "observed_agreement": 1.0
+      },
+      "partially_answerable": {
+        "count": 3,
+        "agreement_count": 2,
+        "observed_agreement": 0.6666666666666666
+      },
+      "unsupported": {
+        "count": 50,
+        "agreement_count": 45,
+        "observed_agreement": 0.9
+      },
+      "ambiguous": {
+        "count": 25,
+        "agreement_count": 22,
+        "observed_agreement": 0.88
+      }
+    }
+  },
+  "supported_vs_other": {
+    "observed_agreement": 0.95,
+    "observed_agreement_ci95": [
+      0.9,
+      0.99
+    ],
+    "cohen_kappa": 0.8749999999999999,
+    "cohen_kappa_ci95": [
+      0.7526978417266187,
+      0.9736842105263158
+    ],
+    "gwet_ac1": 0.9168399168399167,
+    "gwet_ac1_ci95": [
+      0.8357814068059485,
+      0.9833679833679834
+    ],
+    "agreement_count": 95,
+    "count": 100,
+    "by_reference_status": {
+      "supported": {
+        "count": 25,
+        "agreement_count": 25,
+        "observed_agreement": 1.0
+      },
+      "other": {
+        "count": 75,
+        "agreement_count": 70,
+        "observed_agreement": 0.9333333333333333
+      }
+    }
+  },
+  "poststratified": {
+    "multiclass_exact": {
+      "observed_agreement": 0.9039662447257384,
+      "observed_agreement_ci95": [
+        0.8315611814345992,
+        0.9647257383966243
+      ],
+      "population_count": 237,
+      "population_status_counts": {
+        "ambiguous": 28,
+        "answerable": 22,
+        "partially_answerable": 3,
+        "unsupported": 184
+      }
+    },
+    "supported_vs_other": {
+      "observed_agreement": 0.940365682137834,
+      "observed_agreement_ci95": [
+        0.8807313642756681,
+        0.9880731364275668
+      ],
+      "population_count": 237,
+      "population_status_counts": {
+        "other": 212,
+        "supported": 25
+      }
+    }
+  },
+  "confusion": {
+    "ambiguous->ambiguous": 22,
+    "ambiguous->answerable": 1,
+    "ambiguous->partially_answerable": 2,
+    "answerable->answerable": 22,
+    "partially_answerable->answerable": 1,
+    "partially_answerable->partially_answerable": 2,
+    "unsupported->ambiguous": 3,
+    "unsupported->answerable": 2,
+    "unsupported->unsupported": 45
+  },
+  "files": {
+    "reference_sha256": "9b62529cbaa8802c809f9bed7714567dc6deab4a3dbfbbe7f7600d522529865b",
+    "annotations_sha256": "ed75fb6954447d1cb15dc1e205ce7a21e19a38e2d3f0cb8aabd6316b836fbd65",
+    "population": {
+      "file": "data/benchmark/external-v2/final/external-benchmark.test.jsonl",
+      "sha256": "5ddd7e4f58c3cb4098acfd3732be0d328e8f908d4a2cd85483c84fff7eb846cd",
+      "count": 237,
+      "status_counts": {
+        "ambiguous": 28,
+        "answerable": 22,
+        "partially_answerable": 3,
+        "unsupported": 184
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "artifacts": {
+    "context": {
+      "path": "data/end_to_end/ncit-components/output-audit/novel-output-context.jsonl",
+      "sha256": "aa8857d1687019d8231a172d5819de6e5521d9a989c6c665d796469aeb512615",
+      "size_bytes": 69212
+    },
+    "pool": {
+      "path": "data/end_to_end/ncit-components/output-audit/novel-output-pool.jsonl",
+      "sha256": "7c7a3087b29eb316618b0d17562042af68b8b930ad4824f72f48fbe5d4d1f2c8",
+      "size_bytes": 109304
+    },
+    "reviews": [
+      {
+        "path": "data/end_to_end/ncit-components/output-audit/novel-output-review-annotator-a.csv",
+        "sha256": "a685b62c457af62fc33057df3a8d46813a1f5e6a6985b50b80e309fe12a863da",
+        "size_bytes": 23584
+      },
+      {
+        "path": "data/end_to_end/ncit-components/output-audit/novel-output-review-annotator-b.csv",
+        "sha256": "a685b62c457af62fc33057df3a8d46813a1f5e6a6985b50b80e309fe12a863da",
+        "size_bytes": 23584
+      }
+    ]
+  },
+  "depth": 1,
+  "inputs": {
+    "gold": {
+      "path": "data/gold/ncit/ncit_component_reviewed.csv",
+      "sha256": "d6c9c41e043b20f038dcfcb678ebca37ea5361f312b35db0bda9de2adf5da74b",
+      "size_bytes": 121326
+    },
+    "predictions": {
+      "bertmaplt": {
+        "path": "data/established_matchers/results/ncit-components/bertmaplt-0.9.3/predictions.jsonl",
+        "sha256": "14e02259e5331dc7537df8cd0ae85495db4b24c22d353efb58c2d5eb98c34e17",
+        "size_bytes": 20637
+      },
+      "logmap": {
+        "path": "data/established_matchers/results/ncit-components/logmap-4.0/predictions.jsonl",
+        "sha256": "99ac4ba1529d117328062a3a41e6d890e10a254d6c6a603955a1cc57fb1fca0f",
+        "size_bytes": 17373
+      },
+      "olala-qwen3": {
+        "path": "data/established_matchers/results/ncit-components/ontoaligner-olala-qwen3-8b/predictions.jsonl",
+        "sha256": "ff198def7c24586b0dbfdebf465d00a6c27bb30aedf511952622b7c78b87573f",
+        "size_bytes": 102577
+      },
+      "ontoaligner-fuzzy": {
+        "path": "data/established_matchers/results/ncit-components/ontoaligner-fuzzy/predictions.jsonl",
+        "sha256": "19d0f26a43dc56209631e2959700ad0e7cfe4a6a8f13083c76ee857584ed74a4",
+        "size_bytes": 18523
+      },
+      "ontoaligner-sbert": {
+        "path": "data/established_matchers/results/ncit-components/ontoaligner-sbert-minilm/predictions.jsonl",
+        "sha256": "5c958f3dee5bd7aa189c02f7f4c5a16706309412e25476101e51e34171e0cea7",
+        "size_bytes": 99239
+      },
+      "ontoaligner-tfidf": {
+        "path": "data/established_matchers/results/ncit-components/ontoaligner-tfidf/predictions.jsonl",
+        "sha256": "a0d7528609ff99b43c821787c200063de63eb84662989c96bb6cd2417d3dcfc4",
+        "size_bytes": 95942
+      },
+      "proposed-context": {
+        "path": "data/end_to_end/ncit-components/ncit_context_qwen3_8b_test.jsonl",
+        "sha256": "4afd92ff5d44c2465ae3521209fda1e6902da503b0c49b2108221583b4235215",
+        "size_bytes": 3511658
+      },
+      "qwen-label-only-control": {
+        "path": "data/end_to_end/ncit-components/ncit_llm_qwen3_8b.jsonl",
+        "sha256": "54107a98de89c9bb0a62d4f6920d9a9d9a1226d9ef4c3393a89e761fbb8679b8",
+        "size_bytes": 3100047
+      }
+    },
+    "source": {
+      "path": "data/end_to_end/ncit-components/test-sources.jsonl",
+      "sha256": "a86efa10a26e1ff17ca7cd50eba823c1a5c57e73cbe35d911fb69360814295bd",
+      "size_bytes": 16869
+    },
+    "target_context": {
+      "path": "data/end_to_end/ncit-components/output-audit/ncit_output_context.jsonl",
+      "sha256": "f38b6f172de62b015f4f324fd24b3f8c38207fc950be83ee5043888d109645b3",
+      "size_bytes": 377762
+    },
+    "target_terms": {
+      "path": "source/ncit/ncit_terms.jsonl",
+      "sha256": "6f4bfd69a110e2041bc1953c1e4a0d5d8654b4fab14adc869e594dc3a08446c6",
+      "size_bytes": 47235989
+    }
+  },
+  "known_system_pair_count": 538,
+  "novel_pair_count": 134,
+  "novel_source_count": 61,
+  "schema_version": 1,
+  "seed": 42,
+  "source_count": 110,
+  "study": "method-blind incremental matcher-output audit",
+  "system_count": 8,
+  "system_pair_counts": {
+    "bertmaplt": 73,
+    "logmap": 75,
+    "olala-qwen3": 110,
+    "ontoaligner-fuzzy": 110,
+    "ontoaligner-sbert": 110,
+    "ontoaligner-tfidf": 110,
+    "proposed-context": 110,
+    "qwen-label-only-control": 110
+  }
+}

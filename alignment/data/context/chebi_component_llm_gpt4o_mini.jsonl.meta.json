@@ -1,0 +1,10 @@
+{
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "input_sha256": "5e031bb48f370b9fb6ff3218c5878faa414f32e68bff9fea4d9f91fd4555710a",
+  "max_tokens": 128,
+  "model": "gpt-4o-mini-2024-07-18",
+  "prompt_version": "label-alias-choice-v1",
+  "schema_version": 1,
+  "seed": 42,
+  "temperature": 0.0
+}

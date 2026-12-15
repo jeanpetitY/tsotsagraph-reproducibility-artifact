@@ -1,0 +1,7 @@
+reference,comparator,accuracy_difference,accuracy_difference_ci95,macro_f1_difference,macro_f1_difference_ci95,reference_correct_comparator_wrong,reference_wrong_comparator_correct,discordant_pairs,p_value,holm_adjusted_p_value,significant_at_0_05
+hybrid_kag,llm_only,0.869792,"[0.835938, 0.903646]",0.828022,"[0.794258, 0.859883]",334,0,334,5.714936956411375e-101,3.428962173846825e-100,True
+hybrid_kag,semantic_rag,0.286458,"[0.242188, 0.330729]",0.223365,"[0.185239, 0.265107]",110,0,110,1.5407439555097887e-33,7.703719777548943e-33,True
+hybrid_kag,kg_query_only,0.026042,"[0.010417, 0.044271]",0.027886,"[0.012804, 0.045573]",11,1,12,0.00634765625,0.01904296875,True
+hybrid_kag,no_semantic,0.028646,"[0.013021, 0.046875]",0.027995,"[0.013021, 0.045573]",11,0,11,0.0009765625,0.00390625,True
+hybrid_kag,no_evidence,-0.002604,"[-0.007812, 0.0]",-0.000109,"[-0.000326, 0.0]",0,1,1,1.0,1.0,False
+hybrid_kag,no_provenance,-0.002604,"[-0.007812, 0.0]",-0.000109,"[-0.000326, 0.0]",0,1,1,1.0,1.0,False

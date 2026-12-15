@@ -1,0 +1,15 @@
+{
+  "baseline_ranking_file": "data/context/foodon_ingredient_llm_qwen3_8b.jsonl",
+  "baseline_ranking_sha256": "6375e382a943614929db9b32cc171b6ea81dba61a4e9cafecd898fabafd215ed",
+  "endpoint": "http://localhost:8765/v1/chat/completions",
+  "excluded_facets": [],
+  "input_sha256": "b3f995f41adf5f8277fc44382c576ce3884b7a0aebabee838acd14d2777ac553",
+  "max_tokens": 256,
+  "max_value_chars": 240,
+  "max_values_per_facet": 12,
+  "model": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+  "prompt_version": "baseline-anchored-graph-context-v1",
+  "schema_version": 1,
+  "seed": 42,
+  "temperature": 0.0
+}

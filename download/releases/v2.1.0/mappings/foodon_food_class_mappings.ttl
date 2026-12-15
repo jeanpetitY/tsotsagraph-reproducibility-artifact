@@ -1,0 +1,2298 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix tsotsa: <https://tsotsa.org/vocab/> .
+@prefix tsotsa-align: <https://tsotsa.org/alignment/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tsotsa-align:R1365022-FOODON_03303384 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1365022>,
+        <http://purl.obolibrary.org/obo/FOODON_03303384> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1365055-FOODON_03310154 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1365055>,
+        <http://purl.obolibrary.org/obo/FOODON_03310154> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1365081-FOODON_03308036 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1365081>,
+        <http://purl.obolibrary.org/obo/FOODON_03308036> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1371085-FOODON_03310046 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1371085>,
+        <http://purl.obolibrary.org/obo/FOODON_03310046> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1371404-FOODON_03305263 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1371404>,
+        <http://purl.obolibrary.org/obo/FOODON_03305263> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1371862-FOODON_03305803 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1371862>,
+        <http://purl.obolibrary.org/obo/FOODON_03305803> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1372058-FOODON_03309215 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1372058>,
+        <http://purl.obolibrary.org/obo/FOODON_03309215> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1372158-FOODON_02020152 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1372158>,
+        <http://purl.obolibrary.org/obo/FOODON_02020152> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1372216-FOODON_00002461 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1372216>,
+        <http://purl.obolibrary.org/obo/FOODON_00002461> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1373085-FOODON_03301901 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1373085>,
+        <http://purl.obolibrary.org/obo/FOODON_03301901> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1373190-FOODON_03308228 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1373190>,
+        <http://purl.obolibrary.org/obo/FOODON_03308228> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698054-FOODON_03307541 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698054>,
+        <http://purl.obolibrary.org/obo/FOODON_03307541> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698077-FOODON_03000257 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698077>,
+        <http://purl.obolibrary.org/obo/FOODON_03000257> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698080-FOODON_03311121 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698080>,
+        <http://purl.obolibrary.org/obo/FOODON_03311121> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698092-FOODON_02020152 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698092>,
+        <http://purl.obolibrary.org/obo/FOODON_02020152> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698095-FOODON_02020117 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698095>,
+        <http://purl.obolibrary.org/obo/FOODON_02020117> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698099-FOODON_02020723 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698099>,
+        <http://purl.obolibrary.org/obo/FOODON_02020723> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698101-FOODON_02020407 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698101>,
+        <http://purl.obolibrary.org/obo/FOODON_02020407> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698156-FOODON_03301826 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698156>,
+        <http://purl.obolibrary.org/obo/FOODON_03301826> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698166-FOODON_03301554 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698166>,
+        <http://purl.obolibrary.org/obo/FOODON_03301554> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698167-FOODON_00003791 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698167>,
+        <http://purl.obolibrary.org/obo/FOODON_00003791> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698170-FOODON_03302554 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698170>,
+        <http://purl.obolibrary.org/obo/FOODON_03302554> ;
+    tsotsa:confidence 97.3 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698171-FOODON_03301556 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698171>,
+        <http://purl.obolibrary.org/obo/FOODON_03301556> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698174-FOODON_00003396 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698174>,
+        <http://purl.obolibrary.org/obo/FOODON_00003396> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698176-FOODON_03301842 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698176>,
+        <http://purl.obolibrary.org/obo/FOODON_03301842> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698178-FOODON_03309767 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698178>,
+        <http://purl.obolibrary.org/obo/FOODON_03309767> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698181-FOODON_03301357 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698181>,
+        <http://purl.obolibrary.org/obo/FOODON_03301357> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698184-FOODON_03000286 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698184>,
+        <http://purl.obolibrary.org/obo/FOODON_03000286> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698186-FOODON_03306359 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698186>,
+        <http://purl.obolibrary.org/obo/FOODON_03306359> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698194-FOODON_03420157 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698194>,
+        <http://purl.obolibrary.org/obo/FOODON_03420157> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698198-FOODON_03302820 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698198>,
+        <http://purl.obolibrary.org/obo/FOODON_03302820> ;
+    tsotsa:confidence 97.56 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698204-FOODON_03301705 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698204>,
+        <http://purl.obolibrary.org/obo/FOODON_03301705> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698254-FOODON_03301901 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698254>,
+        <http://purl.obolibrary.org/obo/FOODON_03301901> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698282-FOODON_03305578 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698282>,
+        <http://purl.obolibrary.org/obo/FOODON_03305578> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698299-FOODON_02021829 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698299>,
+        <http://purl.obolibrary.org/obo/FOODON_02021829> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698314-FOODON_03309012 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698314>,
+        <http://purl.obolibrary.org/obo/FOODON_03309012> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698321-FOODON_03308115 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698321>,
+        <http://purl.obolibrary.org/obo/FOODON_03308115> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698357-FOODON_03310590 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698357>,
+        <http://purl.obolibrary.org/obo/FOODON_03310590> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698361-FOODON_03302734 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698361>,
+        <http://purl.obolibrary.org/obo/FOODON_03302734> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698373-FOODON_03305358 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698373>,
+        <http://purl.obolibrary.org/obo/FOODON_03305358> ;
+    tsotsa:confidence 97.3 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698381-FOODON_03301179 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698381>,
+        <http://purl.obolibrary.org/obo/FOODON_03301179> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698396-FOODON_03304093 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698396>,
+        <http://purl.obolibrary.org/obo/FOODON_03304093> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698439-FOODON_02021160 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698439>,
+        <http://purl.obolibrary.org/obo/FOODON_02021160> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698447-FOODON_02021161 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698447>,
+        <http://purl.obolibrary.org/obo/FOODON_02021161> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698475-FOODON_03304515 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698475>,
+        <http://purl.obolibrary.org/obo/FOODON_03304515> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698519-FOODON_03301449 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R1698519>,
+        <http://purl.obolibrary.org/obo/FOODON_03301449> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677638-FOODON_03311146 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R677638>,
+        <http://purl.obolibrary.org/obo/FOODON_03311146> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677684-FOODON_03311146 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R677684>,
+        <http://purl.obolibrary.org/obo/FOODON_03311146> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677687-FOODON_00002207 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R677687>,
+        <http://purl.obolibrary.org/obo/FOODON_00002207> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677697-FOODON_03305428 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R677697>,
+        <http://purl.obolibrary.org/obo/FOODON_03305428> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677760-FOODON_03301453 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R677760>,
+        <http://purl.obolibrary.org/obo/FOODON_03301453> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677839-FOODON_00003520 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R677839>,
+        <http://purl.obolibrary.org/obo/FOODON_00003520> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677850-FOODON_03316347 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R677850>,
+        <http://purl.obolibrary.org/obo/FOODON_03316347> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677853-FOODON_03309909 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R677853>,
+        <http://purl.obolibrary.org/obo/FOODON_03309909> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677862-FOODON_03301453 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R677862>,
+        <http://purl.obolibrary.org/obo/FOODON_03301453> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R678609-FOODON_03316347 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R678609>,
+        <http://purl.obolibrary.org/obo/FOODON_03316347> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R678631-FOODON_03316347 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R678631>,
+        <http://purl.obolibrary.org/obo/FOODON_03316347> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684345-FOODON_03420108 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R684345>,
+        <http://purl.obolibrary.org/obo/FOODON_03420108> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684365-FOODON_03307455 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R684365>,
+        <http://purl.obolibrary.org/obo/FOODON_03307455> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684443-FOODON_00004183 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R684443>,
+        <http://purl.obolibrary.org/obo/FOODON_00004183> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684485-FOODON_03310232 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R684485>,
+        <http://purl.obolibrary.org/obo/FOODON_03310232> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684534-FOODON_00003784 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R684534>,
+        <http://purl.obolibrary.org/obo/FOODON_00003784> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684938-FOODON_00004327 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R684938>,
+        <http://purl.obolibrary.org/obo/FOODON_00004327> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684951-FOODON_03316042 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R684951>,
+        <http://purl.obolibrary.org/obo/FOODON_03316042> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684952-FOODON_03316042 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R684952>,
+        <http://purl.obolibrary.org/obo/FOODON_03316042> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708340-FOODON_03306052 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708340>,
+        <http://purl.obolibrary.org/obo/FOODON_03306052> ;
+    tsotsa:confidence 90.91 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708346-FOODON_00003744 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708346>,
+        <http://purl.obolibrary.org/obo/FOODON_00003744> ;
+    tsotsa:confidence 96.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708436-FOODON_00003544 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708436>,
+        <http://purl.obolibrary.org/obo/FOODON_00003544> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708463-FOODON_00003618 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708463>,
+        <http://purl.obolibrary.org/obo/FOODON_00003618> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708480-FOODON_00004183 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708480>,
+        <http://purl.obolibrary.org/obo/FOODON_00004183> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708674-FOODON_03301055 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708674>,
+        <http://purl.obolibrary.org/obo/FOODON_03301055> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708676-FOODON_03301585 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708676>,
+        <http://purl.obolibrary.org/obo/FOODON_03301585> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710029-FOODON_00003206 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710029>,
+        <http://purl.obolibrary.org/obo/FOODON_00003206> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710042-FOODON_00003816 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710042>,
+        <http://purl.obolibrary.org/obo/FOODON_00003816> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710053-FOODON_00003899 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710053>,
+        <http://purl.obolibrary.org/obo/FOODON_00003899> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710143-FOODON_03315354 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710143>,
+        <http://purl.obolibrary.org/obo/FOODON_03315354> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710188-FOODON_03316347 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710188>,
+        <http://purl.obolibrary.org/obo/FOODON_03316347> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710418-FOODON_03301055 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710418>,
+        <http://purl.obolibrary.org/obo/FOODON_03301055> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710420-FOODON_03301585 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710420>,
+        <http://purl.obolibrary.org/obo/FOODON_03301585> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710433-FOODON_00003409 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710433>,
+        <http://purl.obolibrary.org/obo/FOODON_00003409> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710472-FOODON_03301415 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710472>,
+        <http://purl.obolibrary.org/obo/FOODON_03301415> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710477-FOODON_00003445 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710477>,
+        <http://purl.obolibrary.org/obo/FOODON_00003445> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711241-FOODON_00003597 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R711241>,
+        <http://purl.obolibrary.org/obo/FOODON_00003597> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711251-FOODON_00003618 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R711251>,
+        <http://purl.obolibrary.org/obo/FOODON_00003618> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711591-FOODON_00003784 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R711591>,
+        <http://purl.obolibrary.org/obo/FOODON_00003784> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711643-FOODON_00003445 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R711643>,
+        <http://purl.obolibrary.org/obo/FOODON_00003445> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R712065-FOODON_03304495 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R712065>,
+        <http://purl.obolibrary.org/obo/FOODON_03304495> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R712137-FOODON_03309857 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R712137>,
+        <http://purl.obolibrary.org/obo/FOODON_03309857> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R712185-FOODON_03309857 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R712185>,
+        <http://purl.obolibrary.org/obo/FOODON_03309857> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R712213-FOODON_03309857 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R712213>,
+        <http://purl.obolibrary.org/obo/FOODON_03309857> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R712562-FOODON_03316347 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R712562>,
+        <http://purl.obolibrary.org/obo/FOODON_03316347> ;
+    tsotsa:confidence 90.91 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R713184-FOODON_03315258 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713184>,
+        <http://purl.obolibrary.org/obo/FOODON_03315258> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R713191-FOODON_00003056 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713191>,
+        <http://purl.obolibrary.org/obo/FOODON_00003056> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R713653-FOODON_03316042 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713653>,
+        <http://purl.obolibrary.org/obo/FOODON_03316042> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R713715-FOODON_03310232 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713715>,
+        <http://purl.obolibrary.org/obo/FOODON_03310232> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R713975-FOODON_03310232 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713975>,
+        <http://purl.obolibrary.org/obo/FOODON_03310232> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R714041-FOODON_03316042 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R714041>,
+        <http://purl.obolibrary.org/obo/FOODON_03316042> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R714066-FOODON_00003056 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R714066>,
+        <http://purl.obolibrary.org/obo/FOODON_00003056> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R714185-FOODON_03315258 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R714185>,
+        <http://purl.obolibrary.org/obo/FOODON_03315258> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R717165-FOODON_00003206 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717165>,
+        <http://purl.obolibrary.org/obo/FOODON_00003206> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R717169-FOODON_03411222 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717169>,
+        <http://purl.obolibrary.org/obo/FOODON_03411222> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R717173-FOODON_00003784 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717173>,
+        <http://purl.obolibrary.org/obo/FOODON_00003784> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R717176-FOODON_03412114 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717176>,
+        <http://purl.obolibrary.org/obo/FOODON_03412114> ;
+    tsotsa:confidence 90.91 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R717196-FOODON_03307879 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717196>,
+        <http://purl.obolibrary.org/obo/FOODON_03307879> ;
+    tsotsa:confidence 90.91 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R717614-FOODON_00002354 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717614>,
+        <http://purl.obolibrary.org/obo/FOODON_00002354> ;
+    tsotsa:confidence 90.91 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R719389-FOODON_03309857 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R719389>,
+        <http://purl.obolibrary.org/obo/FOODON_03309857> ;
+    tsotsa:confidence 90.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R720566-FOODON_00003650 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R720566>,
+        <http://purl.obolibrary.org/obo/FOODON_00003650> ;
+    tsotsa:confidence 93.33 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R721193-FOODON_03315446 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R721193>,
+        <http://purl.obolibrary.org/obo/FOODON_03315446> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R721209-FOODON_03310387 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R721209>,
+        <http://purl.obolibrary.org/obo/FOODON_03310387> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R721757-FOODON_00003414 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R721757>,
+        <http://purl.obolibrary.org/obo/FOODON_00003414> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R721800-FOODON_00003448 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R721800>,
+        <http://purl.obolibrary.org/obo/FOODON_00003448> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R721806-FOODON_03301453 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R721806>,
+        <http://purl.obolibrary.org/obo/FOODON_03301453> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R721962-FOODON_00003650 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R721962>,
+        <http://purl.obolibrary.org/obo/FOODON_00003650> ;
+    tsotsa:confidence 96.55 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R723165-FOODON_03309857 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723165>,
+        <http://purl.obolibrary.org/obo/FOODON_03309857> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R723276-FOODON_03316347 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723276>,
+        <http://purl.obolibrary.org/obo/FOODON_03316347> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R723987-FOODON_03301318 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723987>,
+        <http://purl.obolibrary.org/obo/FOODON_03301318> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R727248-FOODON_03305285 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R727248>,
+        <http://purl.obolibrary.org/obo/FOODON_03305285> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R727327-FOODON_03310355 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R727327>,
+        <http://purl.obolibrary.org/obo/FOODON_03310355> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R727335-FOODON_03310355 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R727335>,
+        <http://purl.obolibrary.org/obo/FOODON_03310355> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R727363-FOODON_03302304 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R727363>,
+        <http://purl.obolibrary.org/obo/FOODON_03302304> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R727575-FOODON_03307043 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R727575>,
+        <http://purl.obolibrary.org/obo/FOODON_03307043> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R727613-FOODON_03305285 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R727613>,
+        <http://purl.obolibrary.org/obo/FOODON_03305285> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R727639-FOODON_03302304 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R727639>,
+        <http://purl.obolibrary.org/obo/FOODON_03302304> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728090-FOODON_00004327 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728090>,
+        <http://purl.obolibrary.org/obo/FOODON_00004327> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728103-FOODON_00003202 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728103>,
+        <http://purl.obolibrary.org/obo/FOODON_00003202> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728115-FOODON_03000288 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728115>,
+        <http://purl.obolibrary.org/obo/FOODON_03000288> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728116-FOODON_03000288 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728116>,
+        <http://purl.obolibrary.org/obo/FOODON_03000288> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728119-FOODON_00005215 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728119>,
+        <http://purl.obolibrary.org/obo/FOODON_00005215> ;
+    tsotsa:confidence 95.24 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728122-FOODON_03301005 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728122>,
+        <http://purl.obolibrary.org/obo/FOODON_03301005> ;
+    tsotsa:confidence 90.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728123-FOODON_03301005 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728123>,
+        <http://purl.obolibrary.org/obo/FOODON_03301005> ;
+    tsotsa:confidence 90.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728146-FOODON_00003445 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728146>,
+        <http://purl.obolibrary.org/obo/FOODON_00003445> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728213-FOODON_00002752 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728213>,
+        <http://purl.obolibrary.org/obo/FOODON_00002752> ;
+    tsotsa:confidence 95.24 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728216-FOODON_00002752 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728216>,
+        <http://purl.obolibrary.org/obo/FOODON_00002752> ;
+    tsotsa:confidence 95.24 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728252-FOODON_00003540 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728252>,
+        <http://purl.obolibrary.org/obo/FOODON_00003540> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728253-FOODON_00003540 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728253>,
+        <http://purl.obolibrary.org/obo/FOODON_00003540> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728263-FOODON_00003459 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728263>,
+        <http://purl.obolibrary.org/obo/FOODON_00003459> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728269-FOODON_00003459 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728269>,
+        <http://purl.obolibrary.org/obo/FOODON_00003459> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728279-FOODON_03301581 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728279>,
+        <http://purl.obolibrary.org/obo/FOODON_03301581> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728281-FOODON_03301581 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728281>,
+        <http://purl.obolibrary.org/obo/FOODON_03301581> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728294-FOODON_03301672 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728294>,
+        <http://purl.obolibrary.org/obo/FOODON_03301672> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728295-FOODON_03301672 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728295>,
+        <http://purl.obolibrary.org/obo/FOODON_03301672> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728305-FOODON_00004298 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728305>,
+        <http://purl.obolibrary.org/obo/FOODON_00004298> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728306-FOODON_00004298 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728306>,
+        <http://purl.obolibrary.org/obo/FOODON_00004298> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728316-FOODON_03411043 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728316>,
+        <http://purl.obolibrary.org/obo/FOODON_03411043> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728318-FOODON_03411043 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728318>,
+        <http://purl.obolibrary.org/obo/FOODON_03411043> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728322-FOODON_03412180 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728322>,
+        <http://purl.obolibrary.org/obo/FOODON_03412180> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728324-FOODON_03412180 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728324>,
+        <http://purl.obolibrary.org/obo/FOODON_03412180> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728329-FOODON_03413361 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728329>,
+        <http://purl.obolibrary.org/obo/FOODON_03413361> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728330-FOODON_03413361 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728330>,
+        <http://purl.obolibrary.org/obo/FOODON_03413361> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728356-FOODON_00004500 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728356>,
+        <http://purl.obolibrary.org/obo/FOODON_00004500> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728358-FOODON_00004500 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728358>,
+        <http://purl.obolibrary.org/obo/FOODON_00004500> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728376-FOODON_03307311 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728376>,
+        <http://purl.obolibrary.org/obo/FOODON_03307311> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728377-FOODON_03307311 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728377>,
+        <http://purl.obolibrary.org/obo/FOODON_03307311> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728380-FOODON_03301630 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728380>,
+        <http://purl.obolibrary.org/obo/FOODON_03301630> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728381-FOODON_03307043 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728381>,
+        <http://purl.obolibrary.org/obo/FOODON_03307043> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728382-FOODON_03301328 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728382>,
+        <http://purl.obolibrary.org/obo/FOODON_03301328> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728383-FOODON_03301328 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728383>,
+        <http://purl.obolibrary.org/obo/FOODON_03301328> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728390-FOODON_03307345 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728390>,
+        <http://purl.obolibrary.org/obo/FOODON_03307345> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728391-FOODON_03307345 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728391>,
+        <http://purl.obolibrary.org/obo/FOODON_03307345> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R730124-FOODON_03302219 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R730124>,
+        <http://purl.obolibrary.org/obo/FOODON_03302219> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R734318-FOODON_03304598 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734318>,
+        <http://purl.obolibrary.org/obo/FOODON_03304598> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R734319-FOODON_03304598 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734319>,
+        <http://purl.obolibrary.org/obo/FOODON_03304598> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R734341-FOODON_03316066 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734341>,
+        <http://purl.obolibrary.org/obo/FOODON_03316066> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R734747-FOODON_02020913 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734747>,
+        <http://purl.obolibrary.org/obo/FOODON_02020913> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R734954-FOODON_02020912 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734954>,
+        <http://purl.obolibrary.org/obo/FOODON_02020912> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R735051-FOODON_00001282 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735051>,
+        <http://purl.obolibrary.org/obo/FOODON_00001282> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R735136-FOODON_00002956 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735136>,
+        <http://purl.obolibrary.org/obo/FOODON_00002956> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R735673-FOODON_00003791 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735673>,
+        <http://purl.obolibrary.org/obo/FOODON_00003791> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R735750-FOODON_00003802 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735750>,
+        <http://purl.obolibrary.org/obo/FOODON_00003802> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R735826-FOODON_03301175 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735826>,
+        <http://purl.obolibrary.org/obo/FOODON_03301175> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R735899-FOODON_00003396 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735899>,
+        <http://purl.obolibrary.org/obo/FOODON_00003396> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R735922-FOODON_03309840 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735922>,
+        <http://purl.obolibrary.org/obo/FOODON_03309840> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R735971-FOODON_03309767 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735971>,
+        <http://purl.obolibrary.org/obo/FOODON_03309767> ;
+    tsotsa:confidence 97.14 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R737079-FOODON_03306359 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737079>,
+        <http://purl.obolibrary.org/obo/FOODON_03306359> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R737081-FOODON_03000286 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737081>,
+        <http://purl.obolibrary.org/obo/FOODON_03000286> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R737178-FOODON_03301705 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737178>,
+        <http://purl.obolibrary.org/obo/FOODON_03301705> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R739629-FOODON_00002705 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R739629>,
+        <http://purl.obolibrary.org/obo/FOODON_00002705> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R739715-FOODON_03412441 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R739715>,
+        <http://purl.obolibrary.org/obo/FOODON_03412441> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742218-FOODON_02021149 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R742218>,
+        <http://purl.obolibrary.org/obo/FOODON_02021149> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742265-FOODON_02021151 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R742265>,
+        <http://purl.obolibrary.org/obo/FOODON_02021151> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742502-FOODON_00003415 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R742502>,
+        <http://purl.obolibrary.org/obo/FOODON_00003415> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742516-FOODON_00003618 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R742516>,
+        <http://purl.obolibrary.org/obo/FOODON_00003618> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742638-FOODON_00002958 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R742638>,
+        <http://purl.obolibrary.org/obo/FOODON_00002958> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742761-FOODON_00002729 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R742761>,
+        <http://purl.obolibrary.org/obo/FOODON_00002729> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R743002-FOODON_03316061 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R743002>,
+        <http://purl.obolibrary.org/obo/FOODON_03316061> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R743092-FOODON_00003252 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R743092>,
+        <http://purl.obolibrary.org/obo/FOODON_00003252> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R743327-FOODON_00003628 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R743327>,
+        <http://purl.obolibrary.org/obo/FOODON_00003628> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R743360-FOODON_00003656 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R743360>,
+        <http://purl.obolibrary.org/obo/FOODON_00003656> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R743697-FOODON_00003615 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R743697>,
+        <http://purl.obolibrary.org/obo/FOODON_00003615> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R746711-FOODON_00003744 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R746711>,
+        <http://purl.obolibrary.org/obo/FOODON_00003744> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R746722-FOODON_03306726 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R746722>,
+        <http://purl.obolibrary.org/obo/FOODON_03306726> ;
+    tsotsa:confidence 90.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodon" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+<http://orkg.org/orkg/resource/R1365022> a <http://purl.obolibrary.org/obo/FOODON_03303384> .
+
+<http://orkg.org/orkg/resource/R1365055> a <http://purl.obolibrary.org/obo/FOODON_03310154> .
+
+<http://orkg.org/orkg/resource/R1365081> a <http://purl.obolibrary.org/obo/FOODON_03308036> .
+
+<http://orkg.org/orkg/resource/R1371085> a <http://purl.obolibrary.org/obo/FOODON_03310046> .
+
+<http://orkg.org/orkg/resource/R1371404> a <http://purl.obolibrary.org/obo/FOODON_03305263> .
+
+<http://orkg.org/orkg/resource/R1371862> a <http://purl.obolibrary.org/obo/FOODON_03305803> .
+
+<http://orkg.org/orkg/resource/R1372058> a <http://purl.obolibrary.org/obo/FOODON_03309215> .
+
+<http://orkg.org/orkg/resource/R1372158> a <http://purl.obolibrary.org/obo/FOODON_02020152> .
+
+<http://orkg.org/orkg/resource/R1372216> a <http://purl.obolibrary.org/obo/FOODON_00002461> .
+
+<http://orkg.org/orkg/resource/R1373085> a <http://purl.obolibrary.org/obo/FOODON_03301901> .
+
+<http://orkg.org/orkg/resource/R1373190> a <http://purl.obolibrary.org/obo/FOODON_03308228> .
+
+<http://orkg.org/orkg/resource/R1698054> a <http://purl.obolibrary.org/obo/FOODON_03307541> .
+
+<http://orkg.org/orkg/resource/R1698077> a <http://purl.obolibrary.org/obo/FOODON_03000257> .
+
+<http://orkg.org/orkg/resource/R1698080> a <http://purl.obolibrary.org/obo/FOODON_03311121> .
+
+<http://orkg.org/orkg/resource/R1698092> a <http://purl.obolibrary.org/obo/FOODON_02020152> .
+
+<http://orkg.org/orkg/resource/R1698095> a <http://purl.obolibrary.org/obo/FOODON_02020117> .
+
+<http://orkg.org/orkg/resource/R1698099> a <http://purl.obolibrary.org/obo/FOODON_02020723> .
+
+<http://orkg.org/orkg/resource/R1698101> a <http://purl.obolibrary.org/obo/FOODON_02020407> .
+
+<http://orkg.org/orkg/resource/R1698156> a <http://purl.obolibrary.org/obo/FOODON_03301826> .
+
+<http://orkg.org/orkg/resource/R1698166> a <http://purl.obolibrary.org/obo/FOODON_03301554> .
+
+<http://orkg.org/orkg/resource/R1698167> a <http://purl.obolibrary.org/obo/FOODON_00003791> .
+
+<http://orkg.org/orkg/resource/R1698170> a <http://purl.obolibrary.org/obo/FOODON_03302554> .
+
+<http://orkg.org/orkg/resource/R1698171> a <http://purl.obolibrary.org/obo/FOODON_03301556> .
+
+<http://orkg.org/orkg/resource/R1698174> a <http://purl.obolibrary.org/obo/FOODON_00003396> .
+
+<http://orkg.org/orkg/resource/R1698176> a <http://purl.obolibrary.org/obo/FOODON_03301842> .
+
+<http://orkg.org/orkg/resource/R1698178> a <http://purl.obolibrary.org/obo/FOODON_03309767> .
+
+<http://orkg.org/orkg/resource/R1698181> a <http://purl.obolibrary.org/obo/FOODON_03301357> .
+
+<http://orkg.org/orkg/resource/R1698184> a <http://purl.obolibrary.org/obo/FOODON_03000286> .
+
+<http://orkg.org/orkg/resource/R1698186> a <http://purl.obolibrary.org/obo/FOODON_03306359> .
+
+<http://orkg.org/orkg/resource/R1698194> a <http://purl.obolibrary.org/obo/FOODON_03420157> .
+
+<http://orkg.org/orkg/resource/R1698198> a <http://purl.obolibrary.org/obo/FOODON_03302820> .
+
+<http://orkg.org/orkg/resource/R1698204> a <http://purl.obolibrary.org/obo/FOODON_03301705> .
+
+<http://orkg.org/orkg/resource/R1698254> a <http://purl.obolibrary.org/obo/FOODON_03301901> .
+
+<http://orkg.org/orkg/resource/R1698282> a <http://purl.obolibrary.org/obo/FOODON_03305578> .
+
+<http://orkg.org/orkg/resource/R1698299> a <http://purl.obolibrary.org/obo/FOODON_02021829> .
+
+<http://orkg.org/orkg/resource/R1698314> a <http://purl.obolibrary.org/obo/FOODON_03309012> .
+
+<http://orkg.org/orkg/resource/R1698321> a <http://purl.obolibrary.org/obo/FOODON_03308115> .
+
+<http://orkg.org/orkg/resource/R1698357> a <http://purl.obolibrary.org/obo/FOODON_03310590> .
+
+<http://orkg.org/orkg/resource/R1698361> a <http://purl.obolibrary.org/obo/FOODON_03302734> .
+
+<http://orkg.org/orkg/resource/R1698373> a <http://purl.obolibrary.org/obo/FOODON_03305358> .
+
+<http://orkg.org/orkg/resource/R1698381> a <http://purl.obolibrary.org/obo/FOODON_03301179> .
+
+<http://orkg.org/orkg/resource/R1698396> a <http://purl.obolibrary.org/obo/FOODON_03304093> .
+
+<http://orkg.org/orkg/resource/R1698439> a <http://purl.obolibrary.org/obo/FOODON_02021160> .
+
+<http://orkg.org/orkg/resource/R1698447> a <http://purl.obolibrary.org/obo/FOODON_02021161> .
+
+<http://orkg.org/orkg/resource/R1698475> a <http://purl.obolibrary.org/obo/FOODON_03304515> .
+
+<http://orkg.org/orkg/resource/R1698519> a <http://purl.obolibrary.org/obo/FOODON_03301449> .
+
+<http://orkg.org/orkg/resource/R677638> a <http://purl.obolibrary.org/obo/FOODON_03311146> .
+
+<http://orkg.org/orkg/resource/R677684> a <http://purl.obolibrary.org/obo/FOODON_03311146> .
+
+<http://orkg.org/orkg/resource/R677687> a <http://purl.obolibrary.org/obo/FOODON_00002207> .
+
+<http://orkg.org/orkg/resource/R677697> a <http://purl.obolibrary.org/obo/FOODON_03305428> .
+
+<http://orkg.org/orkg/resource/R677760> a <http://purl.obolibrary.org/obo/FOODON_03301453> .
+
+<http://orkg.org/orkg/resource/R677839> a <http://purl.obolibrary.org/obo/FOODON_00003520> .
+
+<http://orkg.org/orkg/resource/R677850> a <http://purl.obolibrary.org/obo/FOODON_03316347> .
+
+<http://orkg.org/orkg/resource/R677853> a <http://purl.obolibrary.org/obo/FOODON_03309909> .
+
+<http://orkg.org/orkg/resource/R677862> a <http://purl.obolibrary.org/obo/FOODON_03301453> .
+
+<http://orkg.org/orkg/resource/R678609> a <http://purl.obolibrary.org/obo/FOODON_03316347> .
+
+<http://orkg.org/orkg/resource/R678631> a <http://purl.obolibrary.org/obo/FOODON_03316347> .
+
+<http://orkg.org/orkg/resource/R684345> a <http://purl.obolibrary.org/obo/FOODON_03420108> .
+
+<http://orkg.org/orkg/resource/R684365> a <http://purl.obolibrary.org/obo/FOODON_03307455> .
+
+<http://orkg.org/orkg/resource/R684443> a <http://purl.obolibrary.org/obo/FOODON_00004183> .
+
+<http://orkg.org/orkg/resource/R684485> a <http://purl.obolibrary.org/obo/FOODON_03310232> .
+
+<http://orkg.org/orkg/resource/R684534> a <http://purl.obolibrary.org/obo/FOODON_00003784> .
+
+<http://orkg.org/orkg/resource/R684938> a <http://purl.obolibrary.org/obo/FOODON_00004327> .
+
+<http://orkg.org/orkg/resource/R684951> a <http://purl.obolibrary.org/obo/FOODON_03316042> .
+
+<http://orkg.org/orkg/resource/R684952> a <http://purl.obolibrary.org/obo/FOODON_03316042> .
+
+<http://orkg.org/orkg/resource/R708340> a <http://purl.obolibrary.org/obo/FOODON_03306052> .
+
+<http://orkg.org/orkg/resource/R708346> a <http://purl.obolibrary.org/obo/FOODON_00003744> .
+
+<http://orkg.org/orkg/resource/R708436> a <http://purl.obolibrary.org/obo/FOODON_00003544> .
+
+<http://orkg.org/orkg/resource/R708463> a <http://purl.obolibrary.org/obo/FOODON_00003618> .
+
+<http://orkg.org/orkg/resource/R708480> a <http://purl.obolibrary.org/obo/FOODON_00004183> .
+
+<http://orkg.org/orkg/resource/R708674> a <http://purl.obolibrary.org/obo/FOODON_03301055> .
+
+<http://orkg.org/orkg/resource/R708676> a <http://purl.obolibrary.org/obo/FOODON_03301585> .
+
+<http://orkg.org/orkg/resource/R710029> a <http://purl.obolibrary.org/obo/FOODON_00003206> .
+
+<http://orkg.org/orkg/resource/R710042> a <http://purl.obolibrary.org/obo/FOODON_00003816> .
+
+<http://orkg.org/orkg/resource/R710053> a <http://purl.obolibrary.org/obo/FOODON_00003899> .
+
+<http://orkg.org/orkg/resource/R710143> a <http://purl.obolibrary.org/obo/FOODON_03315354> .
+
+<http://orkg.org/orkg/resource/R710188> a <http://purl.obolibrary.org/obo/FOODON_03316347> .
+
+<http://orkg.org/orkg/resource/R710418> a <http://purl.obolibrary.org/obo/FOODON_03301055> .
+
+<http://orkg.org/orkg/resource/R710420> a <http://purl.obolibrary.org/obo/FOODON_03301585> .
+
+<http://orkg.org/orkg/resource/R710433> a <http://purl.obolibrary.org/obo/FOODON_00003409> .
+
+<http://orkg.org/orkg/resource/R710472> a <http://purl.obolibrary.org/obo/FOODON_03301415> .
+
+<http://orkg.org/orkg/resource/R710477> a <http://purl.obolibrary.org/obo/FOODON_00003445> .
+
+<http://orkg.org/orkg/resource/R711241> a <http://purl.obolibrary.org/obo/FOODON_00003597> .
+
+<http://orkg.org/orkg/resource/R711251> a <http://purl.obolibrary.org/obo/FOODON_00003618> .
+
+<http://orkg.org/orkg/resource/R711591> a <http://purl.obolibrary.org/obo/FOODON_00003784> .
+
+<http://orkg.org/orkg/resource/R711643> a <http://purl.obolibrary.org/obo/FOODON_00003445> .
+
+<http://orkg.org/orkg/resource/R712065> a <http://purl.obolibrary.org/obo/FOODON_03304495> .
+
+<http://orkg.org/orkg/resource/R712137> a <http://purl.obolibrary.org/obo/FOODON_03309857> .
+
+<http://orkg.org/orkg/resource/R712185> a <http://purl.obolibrary.org/obo/FOODON_03309857> .
+
+<http://orkg.org/orkg/resource/R712213> a <http://purl.obolibrary.org/obo/FOODON_03309857> .
+
+<http://orkg.org/orkg/resource/R712562> a <http://purl.obolibrary.org/obo/FOODON_03316347> .
+
+<http://orkg.org/orkg/resource/R713184> a <http://purl.obolibrary.org/obo/FOODON_03315258> .
+
+<http://orkg.org/orkg/resource/R713191> a <http://purl.obolibrary.org/obo/FOODON_00003056> .
+
+<http://orkg.org/orkg/resource/R713653> a <http://purl.obolibrary.org/obo/FOODON_03316042> .
+
+<http://orkg.org/orkg/resource/R713715> a <http://purl.obolibrary.org/obo/FOODON_03310232> .
+
+<http://orkg.org/orkg/resource/R713975> a <http://purl.obolibrary.org/obo/FOODON_03310232> .
+
+<http://orkg.org/orkg/resource/R714041> a <http://purl.obolibrary.org/obo/FOODON_03316042> .
+
+<http://orkg.org/orkg/resource/R714066> a <http://purl.obolibrary.org/obo/FOODON_00003056> .
+
+<http://orkg.org/orkg/resource/R714185> a <http://purl.obolibrary.org/obo/FOODON_03315258> .
+
+<http://orkg.org/orkg/resource/R717165> a <http://purl.obolibrary.org/obo/FOODON_00003206> .
+
+<http://orkg.org/orkg/resource/R717169> a <http://purl.obolibrary.org/obo/FOODON_03411222> .
+
+<http://orkg.org/orkg/resource/R717173> a <http://purl.obolibrary.org/obo/FOODON_00003784> .
+
+<http://orkg.org/orkg/resource/R717176> a <http://purl.obolibrary.org/obo/FOODON_03412114> .
+
+<http://orkg.org/orkg/resource/R717196> a <http://purl.obolibrary.org/obo/FOODON_03307879> .
+
+<http://orkg.org/orkg/resource/R717614> a <http://purl.obolibrary.org/obo/FOODON_00002354> .
+
+<http://orkg.org/orkg/resource/R719389> a <http://purl.obolibrary.org/obo/FOODON_03309857> .
+
+<http://orkg.org/orkg/resource/R720566> a <http://purl.obolibrary.org/obo/FOODON_00003650> .
+
+<http://orkg.org/orkg/resource/R721193> a <http://purl.obolibrary.org/obo/FOODON_03315446> .
+
+<http://orkg.org/orkg/resource/R721209> a <http://purl.obolibrary.org/obo/FOODON_03310387> .
+
+<http://orkg.org/orkg/resource/R721757> a <http://purl.obolibrary.org/obo/FOODON_00003414> .
+
+<http://orkg.org/orkg/resource/R721800> a <http://purl.obolibrary.org/obo/FOODON_00003448> .
+
+<http://orkg.org/orkg/resource/R721806> a <http://purl.obolibrary.org/obo/FOODON_03301453> .
+
+<http://orkg.org/orkg/resource/R721962> a <http://purl.obolibrary.org/obo/FOODON_00003650> .
+
+<http://orkg.org/orkg/resource/R723165> a <http://purl.obolibrary.org/obo/FOODON_03309857> .
+
+<http://orkg.org/orkg/resource/R723276> a <http://purl.obolibrary.org/obo/FOODON_03316347> .
+
+<http://orkg.org/orkg/resource/R723987> a <http://purl.obolibrary.org/obo/FOODON_03301318> .
+
+<http://orkg.org/orkg/resource/R727248> a <http://purl.obolibrary.org/obo/FOODON_03305285> .
+
+<http://orkg.org/orkg/resource/R727327> a <http://purl.obolibrary.org/obo/FOODON_03310355> .
+
+<http://orkg.org/orkg/resource/R727335> a <http://purl.obolibrary.org/obo/FOODON_03310355> .
+
+<http://orkg.org/orkg/resource/R727363> a <http://purl.obolibrary.org/obo/FOODON_03302304> .
+
+<http://orkg.org/orkg/resource/R727575> a <http://purl.obolibrary.org/obo/FOODON_03307043> .
+
+<http://orkg.org/orkg/resource/R727613> a <http://purl.obolibrary.org/obo/FOODON_03305285> .
+
+<http://orkg.org/orkg/resource/R727639> a <http://purl.obolibrary.org/obo/FOODON_03302304> .
+
+<http://orkg.org/orkg/resource/R728090> a <http://purl.obolibrary.org/obo/FOODON_00004327> .
+
+<http://orkg.org/orkg/resource/R728103> a <http://purl.obolibrary.org/obo/FOODON_00003202> .
+
+<http://orkg.org/orkg/resource/R728115> a <http://purl.obolibrary.org/obo/FOODON_03000288> .
+
+<http://orkg.org/orkg/resource/R728116> a <http://purl.obolibrary.org/obo/FOODON_03000288> .
+
+<http://orkg.org/orkg/resource/R728119> a <http://purl.obolibrary.org/obo/FOODON_00005215> .
+
+<http://orkg.org/orkg/resource/R728122> a <http://purl.obolibrary.org/obo/FOODON_03301005> .
+
+<http://orkg.org/orkg/resource/R728123> a <http://purl.obolibrary.org/obo/FOODON_03301005> .
+
+<http://orkg.org/orkg/resource/R728146> a <http://purl.obolibrary.org/obo/FOODON_00003445> .
+
+<http://orkg.org/orkg/resource/R728213> a <http://purl.obolibrary.org/obo/FOODON_00002752> .
+
+<http://orkg.org/orkg/resource/R728216> a <http://purl.obolibrary.org/obo/FOODON_00002752> .
+
+<http://orkg.org/orkg/resource/R728252> a <http://purl.obolibrary.org/obo/FOODON_00003540> .
+
+<http://orkg.org/orkg/resource/R728253> a <http://purl.obolibrary.org/obo/FOODON_00003540> .
+
+<http://orkg.org/orkg/resource/R728263> a <http://purl.obolibrary.org/obo/FOODON_00003459> .
+
+<http://orkg.org/orkg/resource/R728269> a <http://purl.obolibrary.org/obo/FOODON_00003459> .
+
+<http://orkg.org/orkg/resource/R728279> a <http://purl.obolibrary.org/obo/FOODON_03301581> .
+
+<http://orkg.org/orkg/resource/R728281> a <http://purl.obolibrary.org/obo/FOODON_03301581> .
+
+<http://orkg.org/orkg/resource/R728294> a <http://purl.obolibrary.org/obo/FOODON_03301672> .
+
+<http://orkg.org/orkg/resource/R728295> a <http://purl.obolibrary.org/obo/FOODON_03301672> .
+
+<http://orkg.org/orkg/resource/R728305> a <http://purl.obolibrary.org/obo/FOODON_00004298> .
+
+<http://orkg.org/orkg/resource/R728306> a <http://purl.obolibrary.org/obo/FOODON_00004298> .
+
+<http://orkg.org/orkg/resource/R728316> a <http://purl.obolibrary.org/obo/FOODON_03411043> .
+
+<http://orkg.org/orkg/resource/R728318> a <http://purl.obolibrary.org/obo/FOODON_03411043> .
+
+<http://orkg.org/orkg/resource/R728322> a <http://purl.obolibrary.org/obo/FOODON_03412180> .
+
+<http://orkg.org/orkg/resource/R728324> a <http://purl.obolibrary.org/obo/FOODON_03412180> .
+
+<http://orkg.org/orkg/resource/R728329> a <http://purl.obolibrary.org/obo/FOODON_03413361> .
+
+<http://orkg.org/orkg/resource/R728330> a <http://purl.obolibrary.org/obo/FOODON_03413361> .
+
+<http://orkg.org/orkg/resource/R728356> a <http://purl.obolibrary.org/obo/FOODON_00004500> .
+
+<http://orkg.org/orkg/resource/R728358> a <http://purl.obolibrary.org/obo/FOODON_00004500> .
+
+<http://orkg.org/orkg/resource/R728376> a <http://purl.obolibrary.org/obo/FOODON_03307311> .
+
+<http://orkg.org/orkg/resource/R728377> a <http://purl.obolibrary.org/obo/FOODON_03307311> .
+
+<http://orkg.org/orkg/resource/R728380> a <http://purl.obolibrary.org/obo/FOODON_03301630> .
+
+<http://orkg.org/orkg/resource/R728381> a <http://purl.obolibrary.org/obo/FOODON_03307043> .
+
+<http://orkg.org/orkg/resource/R728382> a <http://purl.obolibrary.org/obo/FOODON_03301328> .
+
+<http://orkg.org/orkg/resource/R728383> a <http://purl.obolibrary.org/obo/FOODON_03301328> .
+
+<http://orkg.org/orkg/resource/R728390> a <http://purl.obolibrary.org/obo/FOODON_03307345> .
+
+<http://orkg.org/orkg/resource/R728391> a <http://purl.obolibrary.org/obo/FOODON_03307345> .
+
+<http://orkg.org/orkg/resource/R730124> a <http://purl.obolibrary.org/obo/FOODON_03302219> .
+
+<http://orkg.org/orkg/resource/R734318> a <http://purl.obolibrary.org/obo/FOODON_03304598> .
+
+<http://orkg.org/orkg/resource/R734319> a <http://purl.obolibrary.org/obo/FOODON_03304598> .
+
+<http://orkg.org/orkg/resource/R734341> a <http://purl.obolibrary.org/obo/FOODON_03316066> .
+
+<http://orkg.org/orkg/resource/R734747> a <http://purl.obolibrary.org/obo/FOODON_02020913> .
+
+<http://orkg.org/orkg/resource/R734954> a <http://purl.obolibrary.org/obo/FOODON_02020912> .
+
+<http://orkg.org/orkg/resource/R735051> a <http://purl.obolibrary.org/obo/FOODON_00001282> .
+
+<http://orkg.org/orkg/resource/R735136> a <http://purl.obolibrary.org/obo/FOODON_00002956> .
+
+<http://orkg.org/orkg/resource/R735673> a <http://purl.obolibrary.org/obo/FOODON_00003791> .
+
+<http://orkg.org/orkg/resource/R735750> a <http://purl.obolibrary.org/obo/FOODON_00003802> .
+
+<http://orkg.org/orkg/resource/R735826> a <http://purl.obolibrary.org/obo/FOODON_03301175> .
+
+<http://orkg.org/orkg/resource/R735899> a <http://purl.obolibrary.org/obo/FOODON_00003396> .
+
+<http://orkg.org/orkg/resource/R735922> a <http://purl.obolibrary.org/obo/FOODON_03309840> .
+
+<http://orkg.org/orkg/resource/R735971> a <http://purl.obolibrary.org/obo/FOODON_03309767> .
+
+<http://orkg.org/orkg/resource/R737079> a <http://purl.obolibrary.org/obo/FOODON_03306359> .
+
+<http://orkg.org/orkg/resource/R737081> a <http://purl.obolibrary.org/obo/FOODON_03000286> .
+
+<http://orkg.org/orkg/resource/R737178> a <http://purl.obolibrary.org/obo/FOODON_03301705> .
+
+<http://orkg.org/orkg/resource/R739629> a <http://purl.obolibrary.org/obo/FOODON_00002705> .
+
+<http://orkg.org/orkg/resource/R739715> a <http://purl.obolibrary.org/obo/FOODON_03412441> .
+
+<http://orkg.org/orkg/resource/R742218> a <http://purl.obolibrary.org/obo/FOODON_02021149> .
+
+<http://orkg.org/orkg/resource/R742265> a <http://purl.obolibrary.org/obo/FOODON_02021151> .
+
+<http://orkg.org/orkg/resource/R742502> a <http://purl.obolibrary.org/obo/FOODON_00003415> .
+
+<http://orkg.org/orkg/resource/R742516> a <http://purl.obolibrary.org/obo/FOODON_00003618> .
+
+<http://orkg.org/orkg/resource/R742638> a <http://purl.obolibrary.org/obo/FOODON_00002958> .
+
+<http://orkg.org/orkg/resource/R742761> a <http://purl.obolibrary.org/obo/FOODON_00002729> .
+
+<http://orkg.org/orkg/resource/R743002> a <http://purl.obolibrary.org/obo/FOODON_03316061> .
+
+<http://orkg.org/orkg/resource/R743092> a <http://purl.obolibrary.org/obo/FOODON_00003252> .
+
+<http://orkg.org/orkg/resource/R743327> a <http://purl.obolibrary.org/obo/FOODON_00003628> .
+
+<http://orkg.org/orkg/resource/R743360> a <http://purl.obolibrary.org/obo/FOODON_00003656> .
+
+<http://orkg.org/orkg/resource/R743697> a <http://purl.obolibrary.org/obo/FOODON_00003615> .
+
+<http://orkg.org/orkg/resource/R746711> a <http://purl.obolibrary.org/obo/FOODON_00003744> .
+
+<http://orkg.org/orkg/resource/R746722> a <http://purl.obolibrary.org/obo/FOODON_03306726> .
+

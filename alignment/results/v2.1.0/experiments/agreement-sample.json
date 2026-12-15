@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "study": "TSOTSAGraph independent second-annotator agreement sample",
+  "sampling_unit": "source entity with every candidate target",
+  "tasks": [
+    {"name": "FoodOn foods", "slug": "foodon_food", "gold_file": "../data/reviewed/foodon/foodon_food_class_reviewed.csv", "quota": 50},
+    {"name": "FoodOn ingredients", "slug": "foodon_ingredient", "gold_file": "../data/reviewed/foodon/foodon_ingredient_class_reviewed.csv", "quota": 100},
+    {"name": "FoodKG foods", "slug": "foodkg_food", "gold_file": "../data/reviewed/foodkg/foodkg_food_recipe_reviewed.csv", "quota": 50},
+    {"name": "FoodKG ingredients", "slug": "foodkg_ingredient", "gold_file": "../data/reviewed/foodkg/foodkg_ingredient_reviewed.csv", "quota": 150},
+    {"name": "FDC components", "slug": "fdc_component", "gold_file": "../data/reviewed/fdc/fdc_component_reviewed.csv", "quota": 50},
+    {"name": "ChEBI components", "slug": "chebi_component", "gold_file": "../data/reviewed/chebi/chebi_component_reviewed.csv", "quota": 50},
+    {"name": "NCIT components", "slug": "ncit_component", "gold_file": "../data/reviewed/ncit/ncit_component_reviewed.csv", "quota": 50}
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "experiment": "TSOTSAGraph context-aware entity alignment benchmark",
+  "protocol": {
+    "evaluation_scope": "closed human-reviewed lexical candidate pool",
+    "annotation": "expert review, independent second-annotator sample, and adjudication",
+    "split": "normalized source-label groups, 30% development and 70% test",
+    "parameter_selection": "development partition only",
+    "test_usage": "held out for final reporting",
+    "limitations": [
+      "Recall is measured within the retrieved and reviewed candidate pool, not over every entity in each target knowledge graph.",
+      "Sixteen parser-affected sources were resolved by consensus and excluded from independent agreement metrics.",
+      "The context prompt was developed on the NCIT development partition and frozen before every held-out test evaluation.",
+      "FoodKG is excluded from the context-aware method because its target context endpoint returned HTTP 502 and no pinned target-context snapshot was available.",
+      "The FoodOn candidate pools are almost entirely singleton sets, leaving essentially no target-ranking headroom for contextual reranking."
+    ]
+  },
+  "models": {
+    "embedding": {
+      "model": "intfloat/multilingual-e5-large",
+      "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+      "scoring": "cosine similarity over labels and synonyms"
+    },
+    "llm-qwen3-8b": {
+      "model": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "serving_engine": "vLLM 0.8.5.post1",
+      "transformers": "4.51.3",
+      "pytorch": "2.6.0",
+      "dtype": "bfloat16",
+      "max_model_length": 4096,
+      "generation_config": "vllm",
+      "reasoning": false,
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 128,
+      "prompt_version": "label-alias-choice-v1"
+    },
+    "llm-context-qwen3-8b": {
+      "model": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "serving_engine": "vLLM 0.8.5.post1",
+      "transformers": "4.51.3",
+      "pytorch": "2.6.0",
+      "dtype": "bfloat16",
+      "max_model_length": 4096,
+      "generation_config": "vllm",
+      "reasoning": false,
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 256,
+      "prompt_version": "baseline-anchored-graph-context-v1",
+      "decision_policy": "baseline-anchored-action-v1"
+    },
+    "llm-falcon3-7b": {
+      "model": "tiiuae/Falcon3-7B-Instruct",
+      "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+      "serving_engine": "vLLM 0.8.5.post1",
+      "transformers": "4.51.3",
+      "pytorch": "2.6.0",
+      "dtype": "bfloat16",
+      "max_model_length": 4096,
+      "generation_config": "vllm",
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 128,
+      "prompt_version": "label-alias-choice-v1"
+    },
+    "llm-context-falcon3-7b": {
+      "model": "tiiuae/Falcon3-7B-Instruct",
+      "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+      "serving_engine": "vLLM 0.8.5.post1",
+      "transformers": "4.51.3",
+      "pytorch": "2.6.0",
+      "dtype": "bfloat16",
+      "max_model_length": 4096,
+      "generation_config": "vllm",
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 256,
+      "prompt_version": "baseline-anchored-graph-context-v1",
+      "decision_policy": "baseline-anchored-action-v1"
+    },
+    "llm-gpt-4o-mini": {
+      "provider": "OpenAI API",
+      "endpoint": "https://api.openai.com/v1/chat/completions",
+      "model": "gpt-4o-mini-2024-07-18",
+      "execution_date": "2026-09-24",
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 128,
+      "prompt_version": "label-alias-choice-v1"
+    },
+    "llm-context-gpt-4o-mini": {
+      "provider": "OpenAI API",
+      "endpoint": "https://api.openai.com/v1/chat/completions",
+      "model": "gpt-4o-mini-2024-07-18",
+      "execution_date": "2026-09-24",
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 256,
+      "prompt_version": "baseline-anchored-graph-context-v1",
+      "decision_policy": "baseline-anchored-action-v1"
+    }
+  },
+  "tasks": [
+    {
+      "name": "FoodOn foods",
+      "gold_file": "../data/gold/foodon/foodon_food_class_reviewed.csv",
+      "split_file": "../data/splits/foodon_food_split.json",
+      "partition": "test",
+      "baseline": "lexical",
+      "comparisons": [
+        {"baseline": "lexical"},
+        {"baseline": "llm-qwen3-8b", "methods": ["llm-context-qwen3-8b"]}
+      ],
+      "methods": [
+        {"name": "lexical", "ranked_file": "../data/context/foodon_food_lexical_test.jsonl"},
+        {"name": "rule-contextual", "ranked_file": "../data/context/foodon_food_contextual_test.jsonl"},
+        {"name": "embedding", "ranked_file": "../data/context/foodon_food_embedding_test.jsonl"},
+        {"name": "llm-qwen3-8b", "ranked_file": "../data/context/foodon_food_llm_qwen3_8b.jsonl"},
+        {"name": "llm-context-qwen3-8b", "ranked_file": "../data/context/foodon_food_llm_context_qwen3_8b_test.jsonl"},
+        {"name": "llm-falcon3-7b", "ranked_file": "../data/context/foodon_food_class_llm_falcon3_7b.jsonl"}
+      ]
+    },
+    {
+      "name": "FoodOn ingredients",
+      "gold_file": "../data/gold/foodon/foodon_ingredient_class_reviewed.csv",
+      "split_file": "../data/splits/foodon_ingredient_split.json",
+      "partition": "test",
+      "baseline": "lexical",
+      "comparisons": [
+        {"baseline": "lexical"},
+        {"baseline": "llm-qwen3-8b", "methods": ["llm-context-qwen3-8b"]}
+      ],
+      "methods": [
+        {"name": "lexical", "ranked_file": "../data/context/foodon_ingredient_lexical_test.jsonl"},
+        {"name": "rule-contextual", "ranked_file": "../data/context/foodon_ingredient_contextual_test.jsonl"},
+        {"name": "embedding", "ranked_file": "../data/context/foodon_ingredient_embedding_test.jsonl"},
+        {"name": "llm-qwen3-8b", "ranked_file": "../data/context/foodon_ingredient_llm_qwen3_8b.jsonl"},
+        {"name": "llm-context-qwen3-8b", "ranked_file": "../data/context/foodon_ingredient_llm_context_qwen3_8b_test.jsonl"},
+        {"name": "llm-falcon3-7b", "ranked_file": "../data/context/foodon_ingredient_class_llm_falcon3_7b.jsonl"}
+      ]
+    },
+    {
+      "name": "FoodKG foods",
+      "gold_file": "../data/gold/foodkg/foodkg_food_recipe_reviewed.csv",
+      "split_file": "../data/splits/foodkg_food_recipe_split.json",
+      "partition": "test",
+      "baseline": "lexical",
+      "methods": [
+        {"name": "lexical", "ranked_file": "../data/context/foodkg_food_recipe_lexical_test.jsonl"},
+        {"name": "embedding", "ranked_file": "../data/context/foodkg_food_recipe_embedding_test.jsonl"},
+        {"name": "llm-qwen3-8b", "ranked_file": "../data/context/foodkg_food_recipe_llm_qwen3_8b.jsonl"},
+        {"name": "llm-falcon3-7b", "ranked_file": "../data/context/foodkg_food_recipe_llm_falcon3_7b.jsonl"}
+      ]
+    },
+    {
+      "name": "FoodKG ingredients",
+      "gold_file": "../data/gold/foodkg/foodkg_ingredient_reviewed.csv",
+      "split_file": "../data/splits/foodkg_ingredient_split.json",
+      "partition": "test",
+      "baseline": "lexical",
+      "methods": [
+        {"name": "lexical", "ranked_file": "../data/context/foodkg_ingredient_lexical_test.jsonl"},
+        {"name": "embedding", "ranked_file": "../data/context/foodkg_ingredient_embedding_test.jsonl"},
+        {"name": "llm-qwen3-8b", "ranked_file": "../data/context/foodkg_ingredient_llm_qwen3_8b.jsonl"},
+        {"name": "llm-falcon3-7b", "ranked_file": "../data/context/foodkg_ingredient_llm_falcon3_7b.jsonl"}
+      ]
+    },
+    {
+      "name": "FDC components",
+      "gold_file": "../data/gold/fdc/fdc_component_reviewed.csv",
+      "split_file": "../data/splits/fdc_component_split.json",
+      "partition": "test",
+      "baseline": "lexical",
+      "comparisons": [
+        {"baseline": "lexical"},
+        {"baseline": "llm-qwen3-8b", "methods": ["llm-context-qwen3-8b"]},
+        {"baseline": "llm-falcon3-7b", "methods": ["llm-context-falcon3-7b"]},
+        {"baseline": "llm-gpt-4o-mini", "methods": ["llm-context-gpt-4o-mini"]}
+      ],
+      "methods": [
+        {"name": "lexical", "ranked_file": "../data/context/fdc_component_lexical_test.jsonl"},
+        {"name": "rule-contextual", "ranked_file": "../data/context/fdc_component_contextual_test.jsonl"},
+        {"name": "embedding", "ranked_file": "../data/context/fdc_component_embedding_test.jsonl"},
+        {"name": "llm-qwen3-8b", "ranked_file": "../data/context/fdc_component_llm_qwen3_8b.jsonl"},
+        {"name": "llm-context-qwen3-8b", "ranked_file": "../data/context/fdc_component_llm_context_qwen3_8b_test.jsonl"},
+        {"name": "llm-falcon3-7b", "ranked_file": "../data/context/fdc_component_llm_falcon3_7b.jsonl"},
+        {"name": "llm-context-falcon3-7b", "ranked_file": "../data/context/fdc_component_llm_context_falcon3_7b_test.jsonl"},
+        {"name": "llm-gpt-4o-mini", "ranked_file": "../data/context/fdc_component_llm_gpt4o_mini.jsonl"},
+        {"name": "llm-context-gpt-4o-mini", "ranked_file": "../data/context/fdc_component_llm_context_gpt4o_mini_test.jsonl"}
+      ]
+    },
+    {
+      "name": "ChEBI components",
+      "gold_file": "../data/gold/chebi/chebi_component_reviewed.csv",
+      "split_file": "../data/splits/chebi_component_split.json",
+      "partition": "test",
+      "baseline": "lexical",
+      "comparisons": [
+        {"baseline": "lexical"},
+        {"baseline": "llm-qwen3-8b", "methods": ["llm-context-qwen3-8b"]},
+        {"baseline": "llm-falcon3-7b", "methods": ["llm-context-falcon3-7b"]},
+        {"baseline": "llm-gpt-4o-mini", "methods": ["llm-context-gpt-4o-mini"]}
+      ],
+      "methods": [
+        {"name": "lexical", "ranked_file": "../data/context/chebi_component_lexical_test.jsonl"},
+        {"name": "rule-contextual", "ranked_file": "../data/context/chebi_component_contextual_test.jsonl"},
+        {"name": "embedding", "ranked_file": "../data/context/chebi_component_embedding_test.jsonl"},
+        {"name": "llm-qwen3-8b", "ranked_file": "../data/context/chebi_component_llm_qwen3_8b.jsonl"},
+        {"name": "llm-context-qwen3-8b", "ranked_file": "../data/context/chebi_component_llm_context_qwen3_8b_test.jsonl"},
+        {"name": "llm-falcon3-7b", "ranked_file": "../data/context/chebi_component_llm_falcon3_7b.jsonl"},
+        {"name": "llm-context-falcon3-7b", "ranked_file": "../data/context/chebi_component_llm_context_falcon3_7b_test.jsonl"},
+        {"name": "llm-gpt-4o-mini", "ranked_file": "../data/context/chebi_component_llm_gpt4o_mini.jsonl"},
+        {"name": "llm-context-gpt-4o-mini", "ranked_file": "../data/context/chebi_component_llm_context_gpt4o_mini_test.jsonl"}
+      ]
+    },
+    {
+      "name": "NCIT components",
+      "gold_file": "../data/gold/ncit/ncit_component_reviewed.csv",
+      "split_file": "../data/splits/ncit_component_split.json",
+      "partition": "test",
+      "baseline": "lexical",
+      "comparisons": [
+        {"baseline": "lexical"},
+        {"baseline": "llm-qwen3-8b", "methods": ["llm-context-qwen3-8b"]},
+        {"baseline": "llm-falcon3-7b", "methods": ["llm-context-falcon3-7b"]},
+        {"baseline": "llm-gpt-4o-mini", "methods": ["llm-context-gpt-4o-mini"]},
+        {
+          "baseline": "llm-context-qwen3-8b",
+          "methods": [
+            "ablation-no-type",
+            "ablation-no-unit",
+            "ablation-no-definition",
+            "ablation-no-hierarchy",
+            "ablation-source-only",
+            "ablation-target-only",
+            "ablation-no-graph-context"
+          ]
+        }
+      ],
+      "methods": [
+        {"name": "lexical", "ranked_file": "../data/context/ncit_component_lexical_test.jsonl"},
+        {"name": "rule-contextual", "ranked_file": "../data/context/ncit_component_contextual_test.jsonl"},
+        {"name": "embedding", "ranked_file": "../data/context/ncit_component_embedding_test.jsonl"},
+        {"name": "llm-qwen3-8b", "ranked_file": "../data/context/ncit_component_llm_qwen3_8b.jsonl"},
+        {"name": "llm-context-qwen3-8b", "ranked_file": "../data/context/ncit_component_llm_context_qwen3_8b_test.jsonl"},
+        {"name": "llm-falcon3-7b", "ranked_file": "../data/context/ncit_component_llm_falcon3_7b.jsonl"},
+        {"name": "llm-context-falcon3-7b", "ranked_file": "../data/context/ncit_component_llm_context_falcon3_7b_test.jsonl"},
+        {"name": "llm-gpt-4o-mini", "ranked_file": "../data/context/ncit_component_llm_gpt4o_mini.jsonl"},
+        {"name": "llm-context-gpt-4o-mini", "ranked_file": "../data/context/ncit_component_llm_context_gpt4o_mini_test.jsonl"},
+        {"name": "ablation-no-type", "ranked_file": "../data/context/ncit_component_ablation_no_type_test.jsonl"},
+        {"name": "ablation-no-unit", "ranked_file": "../data/context/ncit_component_ablation_no_unit_test.jsonl"},
+        {"name": "ablation-no-definition", "ranked_file": "../data/context/ncit_component_ablation_no_definition_test.jsonl"},
+        {"name": "ablation-no-hierarchy", "ranked_file": "../data/context/ncit_component_ablation_no_hierarchy_test.jsonl"},
+        {"name": "ablation-source-only", "ranked_file": "../data/context/ncit_component_ablation_source_only_test.jsonl"},
+        {"name": "ablation-target-only", "ranked_file": "../data/context/ncit_component_ablation_target_only_test.jsonl"},
+        {"name": "ablation-no-graph-context", "ranked_file": "../data/context/ncit_component_ablation_no_graph_context_test.jsonl"}
+      ]
+    }
+  ]
+}

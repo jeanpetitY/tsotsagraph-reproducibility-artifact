@@ -1,0 +1,83 @@
+{
+  "ambiguity_definition": {
+    "default_interpretation": "exact lexical tie",
+    "feature": "top-two frozen lexical candidate score margin",
+    "requires_at_least_two_candidates": true,
+    "threshold": 0.0,
+    "uses_gold": false
+  },
+  "bootstrap_samples": 10000,
+  "interaction": null,
+  "partition": "test",
+  "provenance": {
+    "baseline": {
+      "path": "data/context/foodon_food_llm_qwen3_8b.jsonl",
+      "sha256": "a1b3ca4d981b2be370971c50d00965c71cc51fce8b5e242f387464efd7f85bcb",
+      "size_bytes": 137720
+    },
+    "candidates": {
+      "path": "data/candidates/foodon_food_class_candidates.jsonl",
+      "sha256": "007691620f25f8179a4462259a7d700ce306f720e9c3a7335abe596923194084",
+      "size_bytes": 59057
+    },
+    "gold": {
+      "path": "data/gold/foodon/foodon_food_class_reviewed.csv",
+      "sha256": "9b1b78154c0f8bfee2000748f3bd82a5dbdca16131645ffd5c056623577e6b7b",
+      "size_bytes": 34986
+    },
+    "method": {
+      "path": "data/context/foodon_food_llm_context_qwen3_8b_test.jsonl",
+      "sha256": "fa6547344d0d94368d8007d7d0322b7f80c4b4b11cce67c552ce1f27eba12cc7",
+      "size_bytes": 233866
+    },
+    "split": {
+      "path": "data/splits/foodon_food_split.json",
+      "sha256": "16eb76767773fe6de84c3a175b83ca5d55ad93d4c71f5ab22c23b906c5958907",
+      "size_bytes": 9560
+    }
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "strata": {
+    "ambiguous": {
+      "accuracy_delta": null,
+      "accuracy_delta_ci_95": null,
+      "baseline": null,
+      "mcnemar_exact_p": null,
+      "method": null,
+      "subject_count": 0,
+      "transitions": {}
+    },
+    "non_ambiguous": {
+      "accuracy_delta": 0.0,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "baseline": {
+        "accuracy": 0.9926470588235294,
+        "coverage": 1.0,
+        "f1": 0.9963,
+        "precision": 0.9926,
+        "recall": 1.0
+      },
+      "mcnemar_exact_p": 1.0,
+      "method": {
+        "accuracy": 0.9926470588235294,
+        "coverage": 1.0,
+        "f1": 0.9963,
+        "precision": 0.9926,
+        "recall": 1.0
+      },
+      "subject_count": 136,
+      "transitions": {
+        "correction": 0,
+        "regression": 0,
+        "stable_correct": 135,
+        "stable_error": 1
+      }
+    }
+  },
+  "subject_count": 136,
+  "task": "foodon-food"
+}

@@ -1,0 +1,17 @@
+{
+  "baseline_ranking_file": "data/context/ncit_component_llm_qwen3_8b.jsonl",
+  "baseline_ranking_sha256": "1a4a22b1133c90a6419d229210c8c0400bffc1647df2909952781f72c4468c65",
+  "endpoint": "http://127.0.0.1:8765/v1/chat/completions",
+  "excluded_facets": [
+    "type"
+  ],
+  "input_sha256": "e725e0db6aafb467e32e72f739d04b736ed27cf0e60238270bc8f90b14c3fa9c",
+  "max_tokens": 256,
+  "max_value_chars": 240,
+  "max_values_per_facet": 12,
+  "model": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+  "prompt_version": "baseline-anchored-graph-context-v1",
+  "schema_version": 1,
+  "seed": 42,
+  "temperature": 0.0
+}

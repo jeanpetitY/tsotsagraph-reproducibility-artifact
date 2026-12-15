@@ -1,0 +1,251 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "index": {
+    "url": "http://127.0.0.1:6333",
+    "collection": "tsotsa-food-kg-v2-1-0",
+    "status": "green",
+    "points_count": 10610,
+    "indexed_vectors_count": 11387,
+    "dimension": 1024,
+    "release": "v2.1.0"
+  },
+  "benchmark": {
+    "file": "benchmark.test.jsonl",
+    "sha256": "c8f4c7d0ea461205793a29266d3928f18c254c6cc0bda82f33838fc87f0eafc1",
+    "question_count": 384
+  },
+  "embedding": {
+    "model": "intfloat/multilingual-e5-large",
+    "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+    "dimension": 1024,
+    "device": "cpu"
+  },
+  "condition": "semantic_retrieval",
+  "gold_sparql_exposed_to_system": false,
+  "gold_entities_exposed_to_retriever": false,
+  "question_count": 384,
+  "top_ks": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "overall": {
+    "1": {
+      "food_recall": 0.815104,
+      "all_foods_retrieved": 0.734375,
+      "section_food_recall": 0.669271,
+      "evidence_recall": 0.554591,
+      "mrr": 0.690104,
+      "ndcg": 0.690104
+    },
+    "3": {
+      "food_recall": 0.894531,
+      "all_foods_retrieved": 0.830729,
+      "section_food_recall": 0.80599,
+      "evidence_recall": 0.718961,
+      "mrr": 0.762153,
+      "ndcg": 0.759586
+    },
+    "5": {
+      "food_recall": 0.921875,
+      "all_foods_retrieved": 0.864583,
+      "section_food_recall": 0.854167,
+      "evidence_recall": 0.775055,
+      "mrr": 0.774913,
+      "ndcg": 0.781888
+    },
+    "10": {
+      "food_recall": 0.951823,
+      "all_foods_retrieved": 0.916667,
+      "section_food_recall": 0.901042,
+      "evidence_recall": 0.848561,
+      "mrr": 0.782422,
+      "ndcg": 0.799881
+    }
+  },
+  "by_category": {
+    "food_composition": {
+      "1": {
+        "food_recall": 0.8875,
+        "all_foods_retrieved": 0.8875,
+        "section_food_recall": 0.7,
+        "evidence_recall": 0.374535,
+        "mrr": 0.7,
+        "ndcg": 0.7
+      },
+      "3": {
+        "food_recall": 0.95,
+        "all_foods_retrieved": 0.95,
+        "section_food_recall": 0.9,
+        "evidence_recall": 0.588512,
+        "mrr": 0.7875,
+        "ndcg": 0.816366
+      },
+      "5": {
+        "food_recall": 0.95,
+        "all_foods_retrieved": 0.95,
+        "section_food_recall": 0.9375,
+        "evidence_recall": 0.720262,
+        "mrr": 0.79625,
+        "ndcg": 0.831969
+      },
+      "10": {
+        "food_recall": 0.9625,
+        "all_foods_retrieved": 0.9625,
+        "section_food_recall": 0.9625,
+        "evidence_recall": 0.798093,
+        "mrr": 0.800119,
+        "ndcg": 0.840588
+      }
+    },
+    "geographic_provenance": {
+      "1": {
+        "food_recall": 0.975,
+        "all_foods_retrieved": 0.975,
+        "section_food_recall": 0.7625,
+        "evidence_recall": 0.7875,
+        "mrr": 0.7625,
+        "ndcg": 0.7625
+      },
+      "3": {
+        "food_recall": 1.0,
+        "all_foods_retrieved": 1.0,
+        "section_food_recall": 0.975,
+        "evidence_recall": 0.9875,
+        "mrr": 0.858333,
+        "ndcg": 0.888389
+      },
+      "5": {
+        "food_recall": 1.0,
+        "all_foods_retrieved": 1.0,
+        "section_food_recall": 0.9875,
+        "evidence_recall": 0.9875,
+        "mrr": 0.861458,
+        "ndcg": 0.893773
+      },
+      "10": {
+        "food_recall": 1.0,
+        "all_foods_retrieved": 1.0,
+        "section_food_recall": 1.0,
+        "evidence_recall": 1.0,
+        "mrr": 0.863021,
+        "ndcg": 0.897716
+      }
+    },
+    "ingredient_relation": {
+      "1": {
+        "food_recall": 1.0,
+        "all_foods_retrieved": 1.0,
+        "section_food_recall": 1.0,
+        "evidence_recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "food_recall": 1.0,
+        "all_foods_retrieved": 1.0,
+        "section_food_recall": 1.0,
+        "evidence_recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "food_recall": 1.0,
+        "all_foods_retrieved": 1.0,
+        "section_food_recall": 1.0,
+        "evidence_recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "10": {
+        "food_recall": 1.0,
+        "all_foods_retrieved": 1.0,
+        "section_food_recall": 1.0,
+        "evidence_recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    },
+    "nutrient_comparison": {
+      "1": {
+        "food_recall": 0.3875,
+        "all_foods_retrieved": 0.0,
+        "section_food_recall": 0.1,
+        "evidence_recall": 0.0875,
+        "mrr": 0.2,
+        "ndcg": 0.2
+      },
+      "3": {
+        "food_recall": 0.61875,
+        "all_foods_retrieved": 0.3125,
+        "section_food_recall": 0.28125,
+        "evidence_recall": 0.2875,
+        "mrr": 0.33125,
+        "ndcg": 0.251825
+      },
+      "5": {
+        "food_recall": 0.7,
+        "all_foods_retrieved": 0.425,
+        "section_food_recall": 0.4,
+        "evidence_recall": 0.4,
+        "mrr": 0.365625,
+        "ndcg": 0.311518
+      },
+      "10": {
+        "food_recall": 0.83125,
+        "all_foods_retrieved": 0.6625,
+        "section_food_recall": 0.5875,
+        "evidence_recall": 0.55,
+        "mrr": 0.396235,
+        "ndcg": 0.38532
+      }
+    },
+    "nutrient_lookup": {
+      "1": {
+        "food_recall": 0.8625,
+        "all_foods_retrieved": 0.8625,
+        "section_food_recall": 0.85,
+        "evidence_recall": 0.6125,
+        "mrr": 0.85,
+        "ndcg": 0.85
+      },
+      "3": {
+        "food_recall": 0.925,
+        "all_foods_retrieved": 0.925,
+        "section_food_recall": 0.9125,
+        "evidence_recall": 0.7875,
+        "mrr": 0.88125,
+        "ndcg": 0.889433
+      },
+      "5": {
+        "food_recall": 0.975,
+        "all_foods_retrieved": 0.975,
+        "section_food_recall": 0.975,
+        "evidence_recall": 0.8125,
+        "mrr": 0.89625,
+        "ndcg": 0.915803
+      },
+      "10": {
+        "food_recall": 0.975,
+        "all_foods_retrieved": 0.975,
+        "section_food_recall": 0.975,
+        "evidence_recall": 0.925,
+        "mrr": 0.89625,
+        "ndcg": 0.915803
+      }
+    }
+  },
+  "files": {
+    "predictions": "data/runs/semantic-retrieval/test.predictions.jsonl",
+    "summary": "data/runs/semantic-retrieval/test.summary.json",
+    "predictions_sha256": "45c52a72b5a1e9ca787bbebf428799dbceff3f4e84f4d78fcd53dc79b08bcd30"
+  }
+}

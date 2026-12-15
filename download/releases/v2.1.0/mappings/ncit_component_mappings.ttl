@@ -1,0 +1,1684 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tsotsa: <https://tsotsa.org/vocab/> .
+@prefix tsotsa-align: <https://tsotsa.org/alignment/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tsotsa-align:R203158-NCIT_C48058 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203158>,
+        <http://purl.obolibrary.org/obo/NCIT_C48058> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203159-NCIT_C65147 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203159>,
+        <http://purl.obolibrary.org/obo/NCIT_C65147> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203160-NCIT_C17021 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203160>,
+        <http://purl.obolibrary.org/obo/NCIT_C17021> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203162-NCIT_C616 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203162>,
+        <http://purl.obolibrary.org/obo/NCIT_C616> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203164-NCIT_C344 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203164>,
+        <http://purl.obolibrary.org/obo/NCIT_C344> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203167-NCIT_C68287 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203167>,
+        <http://purl.obolibrary.org/obo/NCIT_C68287> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203168-NCIT_C68279 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203168>,
+        <http://purl.obolibrary.org/obo/NCIT_C68279> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203169-NCIT_C68241 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203169>,
+        <http://purl.obolibrary.org/obo/NCIT_C68241> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203170-NCIT_C68264 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203170>,
+        <http://purl.obolibrary.org/obo/NCIT_C68264> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203171-NCIT_C68256 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203171>,
+        <http://purl.obolibrary.org/obo/NCIT_C68256> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203172-NCIT_C68277 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203172>,
+        <http://purl.obolibrary.org/obo/NCIT_C68277> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203173-NCIT_C68295 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203173>,
+        <http://purl.obolibrary.org/obo/NCIT_C68295> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203174-NCIT_C68249 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203174>,
+        <http://purl.obolibrary.org/obo/NCIT_C68249> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203176-NCIT_C68266 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203176>,
+        <http://purl.obolibrary.org/obo/NCIT_C68266> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203177-NCIT_C938 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203177>,
+        <http://purl.obolibrary.org/obo/NCIT_C938> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203178-NCIT_C68302 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203178>,
+        <http://purl.obolibrary.org/obo/NCIT_C68302> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203184-NCIT_C941 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203184>,
+        <http://purl.obolibrary.org/obo/NCIT_C941> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203185-NCIT_C942 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203185>,
+        <http://purl.obolibrary.org/obo/NCIT_C942> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203186-NCIT_C943 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203186>,
+        <http://purl.obolibrary.org/obo/NCIT_C943> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203190-NCIT_C1334 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203190>,
+        <http://purl.obolibrary.org/obo/NCIT_C1334> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203194-NCIT_C68507 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203194>,
+        <http://purl.obolibrary.org/obo/NCIT_C68507> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203197-NCIT_C369 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203197>,
+        <http://purl.obolibrary.org/obo/NCIT_C369> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203200-NCIT_C68492 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203200>,
+        <http://purl.obolibrary.org/obo/NCIT_C68492> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203611-NCIT_C68281 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203611>,
+        <http://purl.obolibrary.org/obo/NCIT_C68281> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203613-NCIT_C1016 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203613>,
+        <http://purl.obolibrary.org/obo/NCIT_C1016> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203615-NCIT_C874 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203615>,
+        <http://purl.obolibrary.org/obo/NCIT_C874> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203616-NCIT_C808 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203616>,
+        <http://purl.obolibrary.org/obo/NCIT_C808> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203617-NCIT_C1334 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203617>,
+        <http://purl.obolibrary.org/obo/NCIT_C1334> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203619-NCIT_C939 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203619>,
+        <http://purl.obolibrary.org/obo/NCIT_C939> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204339-NCIT_C29603 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204339>,
+        <http://purl.obolibrary.org/obo/NCIT_C29603> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204340-NCIT_C29602 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204340>,
+        <http://purl.obolibrary.org/obo/NCIT_C29602> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204341-NCIT_C29598 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204341>,
+        <http://purl.obolibrary.org/obo/NCIT_C29598> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204342-NCIT_C29599 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204342>,
+        <http://purl.obolibrary.org/obo/NCIT_C29599> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204343-NCIT_C29171 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204343>,
+        <http://purl.obolibrary.org/obo/NCIT_C29171> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204344-NCIT_C29610 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204344>,
+        <http://purl.obolibrary.org/obo/NCIT_C29610> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204345-NCIT_C29597 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204345>,
+        <http://purl.obolibrary.org/obo/NCIT_C29597> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204346-NCIT_C29612 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204346>,
+        <http://purl.obolibrary.org/obo/NCIT_C29612> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204348-NCIT_C1115 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204348>,
+        <http://purl.obolibrary.org/obo/NCIT_C1115> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204349-NCIT_C29604 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204349>,
+        <http://purl.obolibrary.org/obo/NCIT_C29604> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204350-NCIT_C29601 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204350>,
+        <http://purl.obolibrary.org/obo/NCIT_C29601> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204351-NCIT_C29600 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204351>,
+        <http://purl.obolibrary.org/obo/NCIT_C29600> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204352-NCIT_C29608 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204352>,
+        <http://purl.obolibrary.org/obo/NCIT_C29608> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204354-NCIT_C915 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204354>,
+        <http://purl.obolibrary.org/obo/NCIT_C915> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204355-NCIT_C62008 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204355>,
+        <http://purl.obolibrary.org/obo/NCIT_C62008> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204356-NCIT_C29605 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204356>,
+        <http://purl.obolibrary.org/obo/NCIT_C29605> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204357-NCIT_C29613 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204357>,
+        <http://purl.obolibrary.org/obo/NCIT_C29613> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204358-NCIT_C524 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204358>,
+        <http://purl.obolibrary.org/obo/NCIT_C524> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R691541-NCIT_C68295 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R691541>,
+        <http://purl.obolibrary.org/obo/NCIT_C68295> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693130-NCIT_C68249 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693130>,
+        <http://purl.obolibrary.org/obo/NCIT_C68249> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693137-NCIT_C68264 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693137>,
+        <http://purl.obolibrary.org/obo/NCIT_C68264> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693140-NCIT_C87652 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693140>,
+        <http://purl.obolibrary.org/obo/NCIT_C87652> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693143-NCIT_C68256 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693143>,
+        <http://purl.obolibrary.org/obo/NCIT_C68256> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707906-NCIT_C210204 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707906>,
+        <http://purl.obolibrary.org/obo/NCIT_C210204> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707923-NCIT_C17021 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707923>,
+        <http://purl.obolibrary.org/obo/NCIT_C17021> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707938-NCIT_C616 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707938>,
+        <http://purl.obolibrary.org/obo/NCIT_C616> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707946-NCIT_C344 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707946>,
+        <http://purl.obolibrary.org/obo/NCIT_C344> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R708208-NCIT_C17021 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708208>,
+        <http://purl.obolibrary.org/obo/NCIT_C17021> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R708712-NCIT_C48058 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708712>,
+        <http://purl.obolibrary.org/obo/NCIT_C48058> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710065-NCIT_C68421 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "The TSOTSA saturated-fat component is classified by the NCIT saturated-fatty-acid concept." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710065>,
+        <http://purl.obolibrary.org/obo/NCIT_C68421> ;
+    tsotsa:confidence 96.3 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710075-NCIT_C369 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710075>,
+        <http://purl.obolibrary.org/obo/NCIT_C369> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710081-NCIT_C68492 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710081>,
+        <http://purl.obolibrary.org/obo/NCIT_C68492> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710088-NCIT_C68477 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710088>,
+        <http://purl.obolibrary.org/obo/NCIT_C68477> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710091-NCIT_C87652 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "The TSOTSA component denotes the NCIT phytic-acid concept." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710091>,
+        <http://purl.obolibrary.org/obo/NCIT_C87652> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R711393-NCIT_C616 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R711393>,
+        <http://purl.obolibrary.org/obo/NCIT_C616> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713212-NCIT_C68241 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713212>,
+        <http://purl.obolibrary.org/obo/NCIT_C68241> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713215-NCIT_C344 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713215>,
+        <http://purl.obolibrary.org/obo/NCIT_C344> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713218-NCIT_C369 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713218>,
+        <http://purl.obolibrary.org/obo/NCIT_C369> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713221-NCIT_C48058 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713221>,
+        <http://purl.obolibrary.org/obo/NCIT_C48058> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713224-NCIT_C48058 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713224>,
+        <http://purl.obolibrary.org/obo/NCIT_C48058> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713231-NCIT_C68256 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713231>,
+        <http://purl.obolibrary.org/obo/NCIT_C68256> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713234-NCIT_C68264 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713234>,
+        <http://purl.obolibrary.org/obo/NCIT_C68264> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713237-NCIT_C68266 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713237>,
+        <http://purl.obolibrary.org/obo/NCIT_C68266> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713240-NCIT_C689 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713240>,
+        <http://purl.obolibrary.org/obo/NCIT_C689> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713247-NCIT_C493 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713247>,
+        <http://purl.obolibrary.org/obo/NCIT_C493> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713255-NCIT_C2563 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713255>,
+        <http://purl.obolibrary.org/obo/NCIT_C2563> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713258-NCIT_C68277 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713258>,
+        <http://purl.obolibrary.org/obo/NCIT_C68277> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713267-NCIT_C68279 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713267>,
+        <http://purl.obolibrary.org/obo/NCIT_C68279> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713279-NCIT_C17021 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713279>,
+        <http://purl.obolibrary.org/obo/NCIT_C17021> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713290-NCIT_C808 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713290>,
+        <http://purl.obolibrary.org/obo/NCIT_C808> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713292-NCIT_C68421 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713292>,
+        <http://purl.obolibrary.org/obo/NCIT_C68421> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713297-NCIT_C68281 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713297>,
+        <http://purl.obolibrary.org/obo/NCIT_C68281> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713306-NCIT_C68287 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713306>,
+        <http://purl.obolibrary.org/obo/NCIT_C68287> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713316-NCIT_C874 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713316>,
+        <http://purl.obolibrary.org/obo/NCIT_C874> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713337-NCIT_C938 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713337>,
+        <http://purl.obolibrary.org/obo/NCIT_C938> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713340-NCIT_C1334 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713340>,
+        <http://purl.obolibrary.org/obo/NCIT_C1334> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713343-NCIT_C68507 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713343>,
+        <http://purl.obolibrary.org/obo/NCIT_C68507> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713347-NCIT_C943 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713347>,
+        <http://purl.obolibrary.org/obo/NCIT_C943> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713351-NCIT_C65147 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713351>,
+        <http://purl.obolibrary.org/obo/NCIT_C65147> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713356-NCIT_C68295 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713356>,
+        <http://purl.obolibrary.org/obo/NCIT_C68295> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715443-NCIT_C938 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715443>,
+        <http://purl.obolibrary.org/obo/NCIT_C938> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715448-NCIT_C941 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715448>,
+        <http://purl.obolibrary.org/obo/NCIT_C941> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715451-NCIT_C942 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715451>,
+        <http://purl.obolibrary.org/obo/NCIT_C942> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715454-NCIT_C68507 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715454>,
+        <http://purl.obolibrary.org/obo/NCIT_C68507> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715457-NCIT_C808 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715457>,
+        <http://purl.obolibrary.org/obo/NCIT_C808> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715462-NCIT_C689 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715462>,
+        <http://purl.obolibrary.org/obo/NCIT_C689> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715465-NCIT_C1334 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715465>,
+        <http://purl.obolibrary.org/obo/NCIT_C1334> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715467-NCIT_C1444 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715467>,
+        <http://purl.obolibrary.org/obo/NCIT_C1444> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715469-NCIT_C939 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715469>,
+        <http://purl.obolibrary.org/obo/NCIT_C939> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715471-NCIT_C47783 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "The TSOTSA component denotes the NCIT pantothenic-acid concept." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715471>,
+        <http://purl.obolibrary.org/obo/NCIT_C47783> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R716986-NCIT_C17021 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R716986>,
+        <http://purl.obolibrary.org/obo/NCIT_C17021> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717119-NCIT_C874 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717119>,
+        <http://purl.obolibrary.org/obo/NCIT_C874> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717489-NCIT_C68277 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717489>,
+        <http://purl.obolibrary.org/obo/NCIT_C68277> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717513-NCIT_C68279 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717513>,
+        <http://purl.obolibrary.org/obo/NCIT_C68279> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722452-NCIT_C331 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722452>,
+        <http://purl.obolibrary.org/obo/NCIT_C331> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722921-NCIT_C17021 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722921>,
+        <http://purl.obolibrary.org/obo/NCIT_C17021> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722955-NCIT_C938 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722955>,
+        <http://purl.obolibrary.org/obo/NCIT_C938> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723144-NCIT_C68277 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723144>,
+        <http://purl.obolibrary.org/obo/NCIT_C68277> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723781-NCIT_C68256 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723781>,
+        <http://purl.obolibrary.org/obo/NCIT_C68256> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723784-NCIT_C68295 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723784>,
+        <http://purl.obolibrary.org/obo/NCIT_C68295> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723787-NCIT_C391 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723787>,
+        <http://purl.obolibrary.org/obo/NCIT_C391> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R724278-NCIT_C68277 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R724278>,
+        <http://purl.obolibrary.org/obo/NCIT_C68277> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R725498-NCIT_C29609 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R725498>,
+        <http://purl.obolibrary.org/obo/NCIT_C29609> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R725762-NCIT_C1965 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R725762>,
+        <http://purl.obolibrary.org/obo/NCIT_C1965> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R726284-NCIT_C29608 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R726284>,
+        <http://purl.obolibrary.org/obo/NCIT_C29608> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728430-NCIT_C382 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728430>,
+        <http://purl.obolibrary.org/obo/NCIT_C382> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728435-NCIT_C95186 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728435>,
+        <http://purl.obolibrary.org/obo/NCIT_C95186> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728441-NCIT_C68275 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728441>,
+        <http://purl.obolibrary.org/obo/NCIT_C68275> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729256-NCIT_C68247 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729256>,
+        <http://purl.obolibrary.org/obo/NCIT_C68247> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729258-NCIT_C68245 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729258>,
+        <http://purl.obolibrary.org/obo/NCIT_C68245> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729263-NCIT_C68272 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729263>,
+        <http://purl.obolibrary.org/obo/NCIT_C68272> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729277-NCIT_C95186 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729277>,
+        <http://purl.obolibrary.org/obo/NCIT_C95186> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729287-NCIT_C68275 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729287>,
+        <http://purl.obolibrary.org/obo/NCIT_C68275> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729363-NCIT_C68292 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729363>,
+        <http://purl.obolibrary.org/obo/NCIT_C68292> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R730262-NCIT_C68275 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R730262>,
+        <http://purl.obolibrary.org/obo/NCIT_C68275> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R734351-NCIT_C68256 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734351>,
+        <http://purl.obolibrary.org/obo/NCIT_C68256> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R734517-NCIT_C344 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734517>,
+        <http://purl.obolibrary.org/obo/NCIT_C344> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R734526-NCIT_C68277 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the NCIT dietary concept is the most specific class for this nutritional component." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734526>,
+        <http://purl.obolibrary.org/obo/NCIT_C68277> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R735319-NCIT_C1334 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735319>,
+        <http://purl.obolibrary.org/obo/NCIT_C1334> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R735342-NCIT_C941 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review: the active NCIT class denotes the same nutritional component or chemical entity." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735342>,
+        <http://purl.obolibrary.org/obo/NCIT_C941> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:ncit" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+<http://orkg.org/orkg/resource/R203158> a <http://purl.obolibrary.org/obo/NCIT_C48058> .
+
+<http://orkg.org/orkg/resource/R203159> a <http://purl.obolibrary.org/obo/NCIT_C65147> .
+
+<http://orkg.org/orkg/resource/R203160> a <http://purl.obolibrary.org/obo/NCIT_C17021> .
+
+<http://orkg.org/orkg/resource/R203162> a <http://purl.obolibrary.org/obo/NCIT_C616> .
+
+<http://orkg.org/orkg/resource/R203164> a <http://purl.obolibrary.org/obo/NCIT_C344> .
+
+<http://orkg.org/orkg/resource/R203167> a <http://purl.obolibrary.org/obo/NCIT_C68287> .
+
+<http://orkg.org/orkg/resource/R203168> a <http://purl.obolibrary.org/obo/NCIT_C68279> .
+
+<http://orkg.org/orkg/resource/R203169> a <http://purl.obolibrary.org/obo/NCIT_C68241> .
+
+<http://orkg.org/orkg/resource/R203170> a <http://purl.obolibrary.org/obo/NCIT_C68264> .
+
+<http://orkg.org/orkg/resource/R203171> a <http://purl.obolibrary.org/obo/NCIT_C68256> .
+
+<http://orkg.org/orkg/resource/R203172> a <http://purl.obolibrary.org/obo/NCIT_C68277> .
+
+<http://orkg.org/orkg/resource/R203173> a <http://purl.obolibrary.org/obo/NCIT_C68295> .
+
+<http://orkg.org/orkg/resource/R203174> a <http://purl.obolibrary.org/obo/NCIT_C68249> .
+
+<http://orkg.org/orkg/resource/R203176> a <http://purl.obolibrary.org/obo/NCIT_C68266> .
+
+<http://orkg.org/orkg/resource/R203177> a <http://purl.obolibrary.org/obo/NCIT_C938> .
+
+<http://orkg.org/orkg/resource/R203178> a <http://purl.obolibrary.org/obo/NCIT_C68302> .
+
+<http://orkg.org/orkg/resource/R203184> a <http://purl.obolibrary.org/obo/NCIT_C941> .
+
+<http://orkg.org/orkg/resource/R203185> a <http://purl.obolibrary.org/obo/NCIT_C942> .
+
+<http://orkg.org/orkg/resource/R203186> a <http://purl.obolibrary.org/obo/NCIT_C943> .
+
+<http://orkg.org/orkg/resource/R203190> a <http://purl.obolibrary.org/obo/NCIT_C1334> .
+
+<http://orkg.org/orkg/resource/R203194> a <http://purl.obolibrary.org/obo/NCIT_C68507> .
+
+<http://orkg.org/orkg/resource/R203197> a <http://purl.obolibrary.org/obo/NCIT_C369> .
+
+<http://orkg.org/orkg/resource/R203200> a <http://purl.obolibrary.org/obo/NCIT_C68492> .
+
+<http://orkg.org/orkg/resource/R203611> a <http://purl.obolibrary.org/obo/NCIT_C68281> .
+
+<http://orkg.org/orkg/resource/R203613> a <http://purl.obolibrary.org/obo/NCIT_C1016> .
+
+<http://orkg.org/orkg/resource/R203615> a <http://purl.obolibrary.org/obo/NCIT_C874> .
+
+<http://orkg.org/orkg/resource/R203616> a <http://purl.obolibrary.org/obo/NCIT_C808> .
+
+<http://orkg.org/orkg/resource/R203617> a <http://purl.obolibrary.org/obo/NCIT_C1334> .
+
+<http://orkg.org/orkg/resource/R203619> a <http://purl.obolibrary.org/obo/NCIT_C939> .
+
+<http://orkg.org/orkg/resource/R204339> a <http://purl.obolibrary.org/obo/NCIT_C29603> .
+
+<http://orkg.org/orkg/resource/R204340> a <http://purl.obolibrary.org/obo/NCIT_C29602> .
+
+<http://orkg.org/orkg/resource/R204341> a <http://purl.obolibrary.org/obo/NCIT_C29598> .
+
+<http://orkg.org/orkg/resource/R204342> a <http://purl.obolibrary.org/obo/NCIT_C29599> .
+
+<http://orkg.org/orkg/resource/R204343> a <http://purl.obolibrary.org/obo/NCIT_C29171> .
+
+<http://orkg.org/orkg/resource/R204344> a <http://purl.obolibrary.org/obo/NCIT_C29610> .
+
+<http://orkg.org/orkg/resource/R204345> a <http://purl.obolibrary.org/obo/NCIT_C29597> .
+
+<http://orkg.org/orkg/resource/R204346> a <http://purl.obolibrary.org/obo/NCIT_C29612> .
+
+<http://orkg.org/orkg/resource/R204348> a <http://purl.obolibrary.org/obo/NCIT_C1115> .
+
+<http://orkg.org/orkg/resource/R204349> a <http://purl.obolibrary.org/obo/NCIT_C29604> .
+
+<http://orkg.org/orkg/resource/R204350> a <http://purl.obolibrary.org/obo/NCIT_C29601> .
+
+<http://orkg.org/orkg/resource/R204351> a <http://purl.obolibrary.org/obo/NCIT_C29600> .
+
+<http://orkg.org/orkg/resource/R204352> a <http://purl.obolibrary.org/obo/NCIT_C29608> .
+
+<http://orkg.org/orkg/resource/R204354> a <http://purl.obolibrary.org/obo/NCIT_C915> .
+
+<http://orkg.org/orkg/resource/R204355> a <http://purl.obolibrary.org/obo/NCIT_C62008> .
+
+<http://orkg.org/orkg/resource/R204356> a <http://purl.obolibrary.org/obo/NCIT_C29605> .
+
+<http://orkg.org/orkg/resource/R204357> a <http://purl.obolibrary.org/obo/NCIT_C29613> .
+
+<http://orkg.org/orkg/resource/R204358> a <http://purl.obolibrary.org/obo/NCIT_C524> .
+
+<http://orkg.org/orkg/resource/R691541> a <http://purl.obolibrary.org/obo/NCIT_C68295> .
+
+<http://orkg.org/orkg/resource/R693130> a <http://purl.obolibrary.org/obo/NCIT_C68249> .
+
+<http://orkg.org/orkg/resource/R693137> a <http://purl.obolibrary.org/obo/NCIT_C68264> .
+
+<http://orkg.org/orkg/resource/R693140> a <http://purl.obolibrary.org/obo/NCIT_C87652> .
+
+<http://orkg.org/orkg/resource/R693143> a <http://purl.obolibrary.org/obo/NCIT_C68256> .
+
+<http://orkg.org/orkg/resource/R707906> a <http://purl.obolibrary.org/obo/NCIT_C210204> .
+
+<http://orkg.org/orkg/resource/R707923> a <http://purl.obolibrary.org/obo/NCIT_C17021> .
+
+<http://orkg.org/orkg/resource/R707938> a <http://purl.obolibrary.org/obo/NCIT_C616> .
+
+<http://orkg.org/orkg/resource/R707946> a <http://purl.obolibrary.org/obo/NCIT_C344> .
+
+<http://orkg.org/orkg/resource/R708208> a <http://purl.obolibrary.org/obo/NCIT_C17021> .
+
+<http://orkg.org/orkg/resource/R708712> a <http://purl.obolibrary.org/obo/NCIT_C48058> .
+
+<http://orkg.org/orkg/resource/R710065> a <http://purl.obolibrary.org/obo/NCIT_C68421> .
+
+<http://orkg.org/orkg/resource/R710075> a <http://purl.obolibrary.org/obo/NCIT_C369> .
+
+<http://orkg.org/orkg/resource/R710081> a <http://purl.obolibrary.org/obo/NCIT_C68492> .
+
+<http://orkg.org/orkg/resource/R710088> a <http://purl.obolibrary.org/obo/NCIT_C68477> .
+
+<http://orkg.org/orkg/resource/R710091> a <http://purl.obolibrary.org/obo/NCIT_C87652> .
+
+<http://orkg.org/orkg/resource/R711393> a <http://purl.obolibrary.org/obo/NCIT_C616> .
+
+<http://orkg.org/orkg/resource/R713212> a <http://purl.obolibrary.org/obo/NCIT_C68241> .
+
+<http://orkg.org/orkg/resource/R713215> a <http://purl.obolibrary.org/obo/NCIT_C344> .
+
+<http://orkg.org/orkg/resource/R713218> a <http://purl.obolibrary.org/obo/NCIT_C369> .
+
+<http://orkg.org/orkg/resource/R713221> a <http://purl.obolibrary.org/obo/NCIT_C48058> .
+
+<http://orkg.org/orkg/resource/R713224> a <http://purl.obolibrary.org/obo/NCIT_C48058> .
+
+<http://orkg.org/orkg/resource/R713231> a <http://purl.obolibrary.org/obo/NCIT_C68256> .
+
+<http://orkg.org/orkg/resource/R713234> a <http://purl.obolibrary.org/obo/NCIT_C68264> .
+
+<http://orkg.org/orkg/resource/R713237> a <http://purl.obolibrary.org/obo/NCIT_C68266> .
+
+<http://orkg.org/orkg/resource/R713240> a <http://purl.obolibrary.org/obo/NCIT_C689> .
+
+<http://orkg.org/orkg/resource/R713247> a <http://purl.obolibrary.org/obo/NCIT_C493> .
+
+<http://orkg.org/orkg/resource/R713255> a <http://purl.obolibrary.org/obo/NCIT_C2563> .
+
+<http://orkg.org/orkg/resource/R713258> a <http://purl.obolibrary.org/obo/NCIT_C68277> .
+
+<http://orkg.org/orkg/resource/R713267> a <http://purl.obolibrary.org/obo/NCIT_C68279> .
+
+<http://orkg.org/orkg/resource/R713279> a <http://purl.obolibrary.org/obo/NCIT_C17021> .
+
+<http://orkg.org/orkg/resource/R713290> a <http://purl.obolibrary.org/obo/NCIT_C808> .
+
+<http://orkg.org/orkg/resource/R713292> a <http://purl.obolibrary.org/obo/NCIT_C68421> .
+
+<http://orkg.org/orkg/resource/R713297> a <http://purl.obolibrary.org/obo/NCIT_C68281> .
+
+<http://orkg.org/orkg/resource/R713306> a <http://purl.obolibrary.org/obo/NCIT_C68287> .
+
+<http://orkg.org/orkg/resource/R713316> a <http://purl.obolibrary.org/obo/NCIT_C874> .
+
+<http://orkg.org/orkg/resource/R713337> a <http://purl.obolibrary.org/obo/NCIT_C938> .
+
+<http://orkg.org/orkg/resource/R713340> a <http://purl.obolibrary.org/obo/NCIT_C1334> .
+
+<http://orkg.org/orkg/resource/R713343> a <http://purl.obolibrary.org/obo/NCIT_C68507> .
+
+<http://orkg.org/orkg/resource/R713347> a <http://purl.obolibrary.org/obo/NCIT_C943> .
+
+<http://orkg.org/orkg/resource/R713351> a <http://purl.obolibrary.org/obo/NCIT_C65147> .
+
+<http://orkg.org/orkg/resource/R713356> a <http://purl.obolibrary.org/obo/NCIT_C68295> .
+
+<http://orkg.org/orkg/resource/R715443> a <http://purl.obolibrary.org/obo/NCIT_C938> .
+
+<http://orkg.org/orkg/resource/R715448> a <http://purl.obolibrary.org/obo/NCIT_C941> .
+
+<http://orkg.org/orkg/resource/R715451> a <http://purl.obolibrary.org/obo/NCIT_C942> .
+
+<http://orkg.org/orkg/resource/R715454> a <http://purl.obolibrary.org/obo/NCIT_C68507> .
+
+<http://orkg.org/orkg/resource/R715457> a <http://purl.obolibrary.org/obo/NCIT_C808> .
+
+<http://orkg.org/orkg/resource/R715462> a <http://purl.obolibrary.org/obo/NCIT_C689> .
+
+<http://orkg.org/orkg/resource/R715465> a <http://purl.obolibrary.org/obo/NCIT_C1334> .
+
+<http://orkg.org/orkg/resource/R715467> a <http://purl.obolibrary.org/obo/NCIT_C1444> .
+
+<http://orkg.org/orkg/resource/R715469> a <http://purl.obolibrary.org/obo/NCIT_C939> .
+
+<http://orkg.org/orkg/resource/R715471> a <http://purl.obolibrary.org/obo/NCIT_C47783> .
+
+<http://orkg.org/orkg/resource/R716986> a <http://purl.obolibrary.org/obo/NCIT_C17021> .
+
+<http://orkg.org/orkg/resource/R717119> a <http://purl.obolibrary.org/obo/NCIT_C874> .
+
+<http://orkg.org/orkg/resource/R717489> a <http://purl.obolibrary.org/obo/NCIT_C68277> .
+
+<http://orkg.org/orkg/resource/R717513> a <http://purl.obolibrary.org/obo/NCIT_C68279> .
+
+<http://orkg.org/orkg/resource/R722452> a <http://purl.obolibrary.org/obo/NCIT_C331> .
+
+<http://orkg.org/orkg/resource/R722921> a <http://purl.obolibrary.org/obo/NCIT_C17021> .
+
+<http://orkg.org/orkg/resource/R722955> a <http://purl.obolibrary.org/obo/NCIT_C938> .
+
+<http://orkg.org/orkg/resource/R723144> a <http://purl.obolibrary.org/obo/NCIT_C68277> .
+
+<http://orkg.org/orkg/resource/R723781> a <http://purl.obolibrary.org/obo/NCIT_C68256> .
+
+<http://orkg.org/orkg/resource/R723784> a <http://purl.obolibrary.org/obo/NCIT_C68295> .
+
+<http://orkg.org/orkg/resource/R723787> a <http://purl.obolibrary.org/obo/NCIT_C391> .
+
+<http://orkg.org/orkg/resource/R724278> a <http://purl.obolibrary.org/obo/NCIT_C68277> .
+
+<http://orkg.org/orkg/resource/R725498> a <http://purl.obolibrary.org/obo/NCIT_C29609> .
+
+<http://orkg.org/orkg/resource/R725762> a <http://purl.obolibrary.org/obo/NCIT_C1965> .
+
+<http://orkg.org/orkg/resource/R726284> a <http://purl.obolibrary.org/obo/NCIT_C29608> .
+
+<http://orkg.org/orkg/resource/R728430> a <http://purl.obolibrary.org/obo/NCIT_C382> .
+
+<http://orkg.org/orkg/resource/R728435> a <http://purl.obolibrary.org/obo/NCIT_C95186> .
+
+<http://orkg.org/orkg/resource/R728441> a <http://purl.obolibrary.org/obo/NCIT_C68275> .
+
+<http://orkg.org/orkg/resource/R729256> a <http://purl.obolibrary.org/obo/NCIT_C68247> .
+
+<http://orkg.org/orkg/resource/R729258> a <http://purl.obolibrary.org/obo/NCIT_C68245> .
+
+<http://orkg.org/orkg/resource/R729263> a <http://purl.obolibrary.org/obo/NCIT_C68272> .
+
+<http://orkg.org/orkg/resource/R729277> a <http://purl.obolibrary.org/obo/NCIT_C95186> .
+
+<http://orkg.org/orkg/resource/R729287> a <http://purl.obolibrary.org/obo/NCIT_C68275> .
+
+<http://orkg.org/orkg/resource/R729363> a <http://purl.obolibrary.org/obo/NCIT_C68292> .
+
+<http://orkg.org/orkg/resource/R730262> a <http://purl.obolibrary.org/obo/NCIT_C68275> .
+
+<http://orkg.org/orkg/resource/R734351> a <http://purl.obolibrary.org/obo/NCIT_C68256> .
+
+<http://orkg.org/orkg/resource/R734517> a <http://purl.obolibrary.org/obo/NCIT_C344> .
+
+<http://orkg.org/orkg/resource/R734526> a <http://purl.obolibrary.org/obo/NCIT_C68277> .
+
+<http://orkg.org/orkg/resource/R735319> a <http://purl.obolibrary.org/obo/NCIT_C1334> .
+
+<http://orkg.org/orkg/resource/R735342> a <http://purl.obolibrary.org/obo/NCIT_C941> .
+

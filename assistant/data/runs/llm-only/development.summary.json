@@ -1,0 +1,187 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "benchmark": {
+    "file": "benchmark.development.jsonl",
+    "sha256": "4b98220421a3fb9657780edce1996f4be682c1d1eff0253b9ee9f07c66e70307",
+    "question_count": 96
+  },
+  "model": {
+    "endpoint": "http://127.0.0.1:8765/v1/chat/completions",
+    "name": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 1024,
+    "workers": 4,
+    "thinking": false,
+    "system_prompt_sha256": "b8e38b70431b37176fdcb213d508e8b0556cc12599fb53e4a9bf537b424b2a7f"
+  },
+  "protocol": {
+    "condition": "llm_only_closed_book",
+    "prediction_input": [
+      "natural_language_question"
+    ],
+    "retrieval_used": false,
+    "knowledge_graph_used": false,
+    "gold_sparql_exposed_to_system": false,
+    "gold_metadata_used_only_for_scoring": true,
+    "system_prompt": "Answer the food or nutrition question using only your internal knowledge.\nYou receive no knowledge-graph evidence and must not claim that TSOTSAGraph supports your answer.\nReturn one JSON object and no prose outside it, with these keys:\nanswer: always a JSON list of strings, or an empty list when abstaining;\nunit: a string or null;\nfood_iris: always an empty list;\nanswer_entity_iris: always an empty list;\nevidence_point_ids: always an empty list;\nabstained: a boolean;\nabstention_reason: a short string or null.\nFor a numeric answer, put only its number as one string in answer and preserve the separate unit. If you cannot answer reliably, abstain instead of inventing a value."
+  },
+  "overall": {
+    "question_count": 96,
+    "answered_count": 69,
+    "coverage": 0.71875,
+    "answer_accuracy": 0.125,
+    "conditional_answer_accuracy": 0.173913,
+    "macro_answer_precision": 0.212779,
+    "macro_answer_recall": 0.149399,
+    "macro_answer_f1": 0.160641,
+    "citation_coverage": 0.0,
+    "citation_validity": 0.0,
+    "retrieval_provenance_completeness": 0.0,
+    "abstention_reasons": {
+      "Alcohol is not typically reported in pork meat, lean, ca. 10% fat, stewed (as part of a recipe) on a 100g basis, as it is not a standard nutritional component of such a food item.": 1,
+      "Insufficient data to determine the amount of PUFA 18:4 in deep fried chicken wings on a 100 g basis.": 1,
+      "Insufficient information provided to determine the ingredients of Yellow soup.": 1,
+      "Insufficient information to determine the Beta-carotene content of foutou of cassava and unripe plantain on a 100g basis.": 1,
+      "Insufficient information to determine the PUFA 20:5 n-3 (EPA) content in ceviche versus sushi on a 100 g basis.": 1,
+      "Insufficient information to determine the Vitamin B12 content of Rice with fish and vegetable curry on a 100g basis.": 1,
+      "Insufficient information to determine the country of consumption for Pearl millet, IKMP 4 variety, whole grains, raw, n=1.": 1,
+      "Insufficient information to determine the country of consumption for fresh leaves of black nightshade sauce.": 1,
+      "Insufficient information to determine the country where Ekwang is consumed.": 1,
+      "Insufficient information to determine the country where Sog sojà is consumed.": 1,
+      "Insufficient information to determine the ingredients of Koki dried plantain.": 1,
+      "Insufficient information to determine the nutritional components of Keleng keleng.": 1,
+      "Lalo is not a widely recognized food item in global culinary contexts, and there is insufficient information to determine its country of consumption.": 1,
+      "No information is available about the ingredients of Sélikya.": 1,
+      "The food item 'Woulouhada' is not recognized or documented in standard food databases or nutritional resources.": 1,
+      "The product 'Koki macabo' is not recognized or available in standard food databases, making it impossible to determine its ingredients.": 1,
+      "The question refers to a specific product, 'Dried leaves of Kenaf sauce,' which is not recognized or documented in the available knowledge.": 1,
+      "The specific ingredients for Keleng keleng are not known or reported in the available knowledge.": 1,
+      "The term 'Doubaho' does not refer to a known food or ingredient in standard nutritional databases or common culinary contexts.": 1,
+      "The term 'Guli Gandja' does not correspond to a known food or ingredient in standard culinary or nutritional databases.": 1,
+      "The term 'Lalo' is not clearly defined as a specific food or product in the provided context, making it impossible to determine the ingredients reliably.": 1,
+      "The term 'Mpoub' does not correspond to a known food or beverage in any widely recognized culinary tradition or database.": 1,
+      "The term 'Na' kan se' does not correspond to a known food or recipe in my knowledge base.": 1,
+      "The term 'Na'nou'ne' does not correspond to a known food or ingredient in standard databases or culinary references.": 1,
+      "The term 'Poumseing kodok mtom' does not correspond to any known food or cultural dish in any country based on available knowledge.": 1,
+      "The term 'Zom non salé' does not correspond to a known food item or cuisine in any recognized country.": 1,
+      "The term 'Zom non salé' does not correspond to a known food item or ingredient in standard culinary or nutritional databases.": 1
+    }
+  },
+  "by_category": {
+    "food_composition": {
+      "question_count": 20,
+      "answered_count": 19,
+      "coverage": 0.95,
+      "answer_accuracy": 0.0,
+      "conditional_answer_accuracy": 0.0,
+      "macro_answer_precision": 0.392173,
+      "macro_answer_recall": 0.090867,
+      "macro_answer_f1": 0.144562,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "abstention_reasons": {
+        "Insufficient information to determine the nutritional components of Keleng keleng.": 1
+      }
+    },
+    "geographic_provenance": {
+      "question_count": 20,
+      "answered_count": 12,
+      "coverage": 0.6,
+      "answer_accuracy": 0.1,
+      "conditional_answer_accuracy": 0.166667,
+      "macro_answer_precision": 0.1,
+      "macro_answer_recall": 0.1,
+      "macro_answer_f1": 0.1,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "abstention_reasons": {
+        "Insufficient information to determine the country of consumption for Pearl millet, IKMP 4 variety, whole grains, raw, n=1.": 1,
+        "Insufficient information to determine the country of consumption for fresh leaves of black nightshade sauce.": 1,
+        "Insufficient information to determine the country where Ekwang is consumed.": 1,
+        "Insufficient information to determine the country where Sog sojà is consumed.": 1,
+        "Lalo is not a widely recognized food item in global culinary contexts, and there is insufficient information to determine its country of consumption.": 1,
+        "The term 'Mpoub' does not correspond to a known food or beverage in any widely recognized culinary tradition or database.": 1,
+        "The term 'Poumseing kodok mtom' does not correspond to any known food or cultural dish in any country based on available knowledge.": 1,
+        "The term 'Zom non salé' does not correspond to a known food item or cuisine in any recognized country.": 1
+      }
+    },
+    "ingredient_relation": {
+      "question_count": 16,
+      "answered_count": 3,
+      "coverage": 0.1875,
+      "answer_accuracy": 0.0,
+      "conditional_answer_accuracy": 0.0,
+      "macro_answer_precision": 0.036458,
+      "macro_answer_recall": 0.032813,
+      "macro_answer_f1": 0.033144,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "abstention_reasons": {
+        "Insufficient information provided to determine the ingredients of Yellow soup.": 1,
+        "Insufficient information to determine the ingredients of Koki dried plantain.": 1,
+        "No information is available about the ingredients of Sélikya.": 1,
+        "The food item 'Woulouhada' is not recognized or documented in standard food databases or nutritional resources.": 1,
+        "The product 'Koki macabo' is not recognized or available in standard food databases, making it impossible to determine its ingredients.": 1,
+        "The question refers to a specific product, 'Dried leaves of Kenaf sauce,' which is not recognized or documented in the available knowledge.": 1,
+        "The specific ingredients for Keleng keleng are not known or reported in the available knowledge.": 1,
+        "The term 'Doubaho' does not refer to a known food or ingredient in standard nutritional databases or common culinary contexts.": 1,
+        "The term 'Guli Gandja' does not correspond to a known food or ingredient in standard culinary or nutritional databases.": 1,
+        "The term 'Lalo' is not clearly defined as a specific food or product in the provided context, making it impossible to determine the ingredients reliably.": 1,
+        "The term 'Na' kan se' does not correspond to a known food or recipe in my knowledge base.": 1,
+        "The term 'Na'nou'ne' does not correspond to a known food or ingredient in standard databases or culinary references.": 1,
+        "The term 'Zom non salé' does not correspond to a known food item or ingredient in standard culinary or nutritional databases.": 1
+      }
+    },
+    "nutrient_comparison": {
+      "question_count": 20,
+      "answered_count": 19,
+      "coverage": 0.95,
+      "answer_accuracy": 0.45,
+      "conditional_answer_accuracy": 0.473684,
+      "macro_answer_precision": 0.45,
+      "macro_answer_recall": 0.45,
+      "macro_answer_f1": 0.45,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "abstention_reasons": {
+        "Insufficient information to determine the PUFA 20:5 n-3 (EPA) content in ceviche versus sushi on a 100 g basis.": 1
+      }
+    },
+    "nutrient_lookup": {
+      "question_count": 20,
+      "answered_count": 16,
+      "coverage": 0.8,
+      "answer_accuracy": 0.05,
+      "conditional_answer_accuracy": 0.0625,
+      "macro_answer_precision": 0.05,
+      "macro_answer_recall": 0.05,
+      "macro_answer_f1": 0.05,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "abstention_reasons": {
+        "Alcohol is not typically reported in pork meat, lean, ca. 10% fat, stewed (as part of a recipe) on a 100g basis, as it is not a standard nutritional component of such a food item.": 1,
+        "Insufficient data to determine the amount of PUFA 18:4 in deep fried chicken wings on a 100 g basis.": 1,
+        "Insufficient information to determine the Beta-carotene content of foutou of cassava and unripe plantain on a 100g basis.": 1,
+        "Insufficient information to determine the Vitamin B12 content of Rice with fish and vegetable curry on a 100g basis.": 1
+      }
+    }
+  },
+  "files": {
+    "predictions": "data/runs/llm-only/development.predictions.jsonl",
+    "summary": "data/runs/llm-only/development.summary.json",
+    "predictions_sha256": "48dec92ee6b157e6fe8a9976bbc88e149d71e23d458fb84ba1457fea969eb964"
+  }
+}

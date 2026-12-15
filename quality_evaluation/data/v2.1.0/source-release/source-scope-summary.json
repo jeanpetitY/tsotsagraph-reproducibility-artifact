@@ -1,0 +1,125 @@
+{
+  "schema_version": 2,
+  "unit": "contribution_to_food_link",
+  "interpretation": "Counts summarize labeled ORKG contribution-to-food links, not unique foods; foods may occur in more than one contribution.",
+  "input": {
+    "path": "quality_evaluation/data/v2.1.0/source-release/source-contributions.csv",
+    "sha256": "477f7034aea6392b78cd1608d64c4fea08c7e78be110d405bdc41da156ed399c"
+  },
+  "totals": {
+    "contribution_count": 16,
+    "food_link_count": 1675
+  },
+  "groups": {
+    "cameroon_scholarly": {
+      "contribution_count": 12,
+      "food_link_count": 1352,
+      "sources": [
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R266270",
+          "label": "Nutritional composition of commonly consumed composite dishes from the Central Province of Cameroon",
+          "food_link_count": 31
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R677109",
+          "label": "Amino acids, major carotenoids and vitamin A activity of some traditional sauces consumed in the Far North Region of Cameroon",
+          "food_link_count": 263
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R677190",
+          "label": "Concentration data for 25 elements in foodstuffs in Yaound\u00e9: The Cameroonian Total Diet Study",
+          "food_link_count": 65
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R677409",
+          "label": "Nutritional Composition of Five Varieties of Pap Commonly Consumed in Maroua (Far- North, Cameroon)",
+          "food_link_count": 40
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R678678",
+          "label": "Recipes and Proximate Composition of Some Traditional African Nightshade Dishes Consumed in the North West Region of Cameroon",
+          "food_link_count": 145
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R684425",
+          "label": "Composition of dishes consumed in Cameroon",
+          "food_link_count": 101
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R693070",
+          "label": "Recipes, proximate and mineral compositions of some traditional sauces consumed in the Far North Region of Cameroon.",
+          "food_link_count": 265
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R693088",
+          "label": "Methods of Preparation and Nutritive Value of Some Dishes Consumed in the West Region of Cameroon",
+          "food_link_count": 80
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R693096",
+          "label": "Mineral content in some Cameroonian household foods eaten in Douala",
+          "food_link_count": 121
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R693101",
+          "label": "Nutrient content of some Cameroonian traditional dishes and their potential contribution to dietary reference intakes",
+          "food_link_count": 33
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R693105",
+          "label": "Methods of preparation and nutritional evaluation of dishes consumed in a malaria endemic zone in Cameroon (Ngali II)",
+          "food_link_count": 100
+        },
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R707890",
+          "label": "Macronutrient Values of Local Meals of Some Cameroonian Traditional Communities Living in Yaounde",
+          "food_link_count": 108
+        }
+      ]
+    },
+    "historical_west_africa_table": {
+      "contribution_count": 1,
+      "food_link_count": 238,
+      "sources": [
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R708567",
+          "label": "West African food composition table / Table de composition des aliments d\u2019Afrique de l\u2019Ouest",
+          "food_link_count": 238
+        }
+      ]
+    },
+    "mali_scholarly": {
+      "contribution_count": 1,
+      "food_link_count": 1,
+      "sources": [
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R713083",
+          "label": "Nutritional Composition of Four Underexploited Wild Fruits in Mali",
+          "food_link_count": 1
+        }
+      ]
+    },
+    "other_scholarly": {
+      "contribution_count": 1,
+      "food_link_count": 1,
+      "sources": [
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R1910417",
+          "label": "Nutritional composition of wild sour plum (Ximenia caffra subs caffra) fruit harvested in varying geographical regions and its potential role in human nutrition",
+          "food_link_count": 1
+        }
+      ]
+    },
+    "tanzania_table": {
+      "contribution_count": 1,
+      "food_link_count": 83,
+      "sources": [
+        {
+          "source_iri": "http://orkg.org/orkg/resource/R708562",
+          "label": "Tanzania Food Composition Tables ",
+          "food_link_count": 83
+        }
+      ]
+    }
+  }
+}

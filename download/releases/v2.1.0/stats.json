@@ -1,0 +1,145 @@
+{
+  "version": "v2.1.0",
+  "created_at": "2026-09-15T16:54:55.027862+00:00",
+  "layers": {
+    "orkg_source_triples": 476099,
+    "generated_triples": 578698,
+    "removed_or_rewritten_source_triples": 59832,
+    "final_triples": 994965,
+    "metadata_triples": 4,
+    "property_schema_triples": 32,
+    "orkg_template_constraint_triples": 110,
+    "tsotsa_local_constraint_triples": 10,
+    "normalization_triples": 477103,
+    "entity_provenance_triples": 78455,
+    "provenance_metadata_triples": 6,
+    "mapping_triples": 22886,
+    "other_generated_triples": 92,
+    "prior_generated_triples_removed_from_input": 29
+  },
+  "normalization": {
+    "replaced_literal_names": 1792,
+    "added_food_type_assertions": 1,
+    "normalized_quantity_literals": 58040,
+    "parsed_quantity_literals": 57698,
+    "unparsed_quantity_literals": 0,
+    "estimated_quantity_literals": 2023,
+    "trace_quantity_literals": 342,
+    "food_provenance_links": 3089,
+    "child_provenance_links": 76040,
+    "fao_west_africa_foods": 1026,
+    "image_dataset_foods": {
+      "fruitveg81": 53,
+      "food101": 79,
+      "uecfood256": 62
+    },
+    "unclassified_image_dataset_foods": 0,
+    "refreshed_generated_triples": 0
+  },
+  "source": {
+    "food_stats": {
+      "food_entities": {
+        "food_resources": 1834,
+        "ingredient_resources": 2236,
+        "unique_ingredient_labels": 846,
+        "all_rdf_resources": 78275,
+        "categories": {
+          "beverage": 24,
+          "fruit": 82,
+          "vegetable": 293,
+          "ingredient_resources": 2236,
+          "unique_ingredient_labels": 846,
+          "processed_and_prepared_food": 1435
+        },
+        "source": {
+          "usda_food": 194,
+          "fao_west_africa_food": 1026,
+          "with_geographical_area": 1635,
+          "without_explicit_source_or_region": 4
+        }
+      },
+      "food_components": {
+        "total": 273
+      },
+      "food_ingredients": {
+        "total": 846
+      }
+    },
+    "graph_stats": {
+      "rdf_triples": 476099,
+      "triple_origin": {
+        "source_assertions": 397855,
+        "generated_owl_declarations": 0,
+        "generated_labels": 78244,
+        "generated_domain_range_axioms": 0,
+        "generated_template_constraints": 0,
+        "generated_local_constraints": 0,
+        "generated_metadata": 0,
+        "total_exported_triples": 476099
+      },
+      "rdf_subjects": 78244,
+      "rdf_predicates": 44,
+      "rdf_objects": 161361,
+      "declared_classes": 29,
+      "declared_object_properties": 0,
+      "declared_data_properties": 0,
+      "declared_named_individuals": 0,
+      "typed_resources": 78215,
+      "rdf_type_assertions": 163087,
+      "rdfs_subclass_assertions": 27
+    }
+  },
+  "final": {
+    "food_stats": {
+      "food_entities": {
+        "food_resources": 1834,
+        "ingredient_resources": 2236,
+        "unique_ingredient_labels": 846,
+        "all_rdf_resources": 140989,
+        "categories": {
+          "beverage": 24,
+          "fruit": 82,
+          "vegetable": 293,
+          "ingredient_resources": 2236,
+          "unique_ingredient_labels": 846,
+          "processed_and_prepared_food": 1435
+        },
+        "source": {
+          "usda_food": 194,
+          "fao_west_africa_food": 1026,
+          "with_geographical_area": 1635,
+          "without_explicit_source_or_region": 4
+        }
+      },
+      "food_components": {
+        "total": 273
+      },
+      "food_ingredients": {
+        "total": 846
+      }
+    },
+    "graph_stats": {
+      "rdf_triples": 994965,
+      "triple_origin": {
+        "source_assertions": 711855,
+        "generated_owl_declarations": 59893,
+        "generated_labels": 138114,
+        "generated_domain_range_axioms": 32,
+        "generated_template_constraints": 110,
+        "generated_local_constraints": 10,
+        "generated_metadata": 84951,
+        "total_exported_triples": 994965
+      },
+      "rdf_subjects": 140319,
+      "rdf_predicates": 66,
+      "rdf_objects": 233509,
+      "declared_classes": 38,
+      "declared_object_properties": 26,
+      "declared_data_properties": 14,
+      "declared_named_individuals": 59834,
+      "typed_resources": 140293,
+      "rdf_type_assertions": 345869,
+      "rdfs_subclass_assertions": 27
+    }
+  }
+}

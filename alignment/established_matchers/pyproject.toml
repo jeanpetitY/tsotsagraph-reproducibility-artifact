@@ -1,0 +1,12 @@
+[project]
+name = "tsotsa-established-matchers"
+version = "0.1.0"
+description = "Isolated established ontology-matcher baselines for TSOTSAGraph"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ontoaligner==1.9.3",
+]
+
+[tool.uv]
+package = false

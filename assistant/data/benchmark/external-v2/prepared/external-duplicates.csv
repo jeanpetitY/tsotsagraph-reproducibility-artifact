@@ -1,0 +1,18 @@
+kind,question_id_a,question_id_b,similarity,question_a,question_b,duplicate_author_code,duplicate_source_row
+exact_normalized,external.a202c6c3b92a5ad8,,1.0000,Which has more fibre per 100 g: whole-grain millet porridge or refined maize porridge?,"Which has more fibre per 100 g, whole-grain millet porridge or refined maize porridge?",author-b,128
+exact_normalized,external.907911ef56e838a7,,1.0000,Which has more calcium per 100 g: small dried fish eaten with their bones or boneless fish?,"Which has more calcium per 100 g, small dried fish eaten with their bones or boneless fish?",author-b,129
+exact_normalized,external.86b54ca20d2bcb5e,,1.0000,Which has more carbohydrate per 100 g: boiled plantain or boiled cassava?,"Which has more carbohydrate per 100 g, boiled plantain or boiled cassava?",author-b,130
+exact_normalized,external.be3e0075069c131e,,1.0000,Which has more fat per 100 g: roasted plantain or boiled plantain?,"Which has more fat per 100 g, roasted plantain or boiled plantain?",author-b,131
+near_duplicate,external.a25459e16326a849,external.b996cd62dc27a50a,0.9385,What is the scientific name of the main plant ingredient in Makande?,What is the scientific name of the main plant ingredient in Eru?,,
+near_duplicate,external.a25459e16326a849,external.fc692e6974b4698c,0.9474,What is the scientific name of the main plant ingredient in Makande?,What is the scientific name of the main plant ingredient in Waakye?,,
+near_duplicate,external.461bbd4277e30a60,external.0c6caf5af07b09a7,0.9219,"What is the scientific name of the main plant ingredient in Cassava, boiled, and is it the same as the one used in Pancake (Chapati maji)?","What is the scientific name of the main plant ingredient in Cassava, dried, and is it the same as the one used in Chapati dry?",,
+near_duplicate,external.3c086d124e05b8da,external.563038a63026a1c3,0.9231,"What is the protein content per 100 g of Eggplant, raw?","What is the fibre content per 100 g of Eggplant, raw?",,
+near_duplicate,external.11f825873936eb69,external.556451d5db03a474,0.9296,"What is the scientific name associated with Eggplant, boiled (without salt)?","What is the scientific name associated with Cowpea, boiled (without salt)?",,
+near_duplicate,external.ea64e7c94afdfb55,external.df579d91cb1b72ab,0.9351,What are the main ingredients in Ndolé?,What are the main ingredients in Kondré?,,
+near_duplicate,external.bfac966edff4d8c0,external.0802e9dfdef7f4cf,0.9211,What are the main ingredients in Sanga?,What are the main ingredients in Banku?,,
+near_duplicate,external.b996cd62dc27a50a,external.6ce5d0f17bc727cc,0.9323,What is the scientific name of the main plant ingredient in Eru?,What is the scientific name of the main plant ingredient in Egusi soup?,,
+near_duplicate,external.b996cd62dc27a50a,external.fc692e6974b4698c,0.9457,What is the scientific name of the main plant ingredient in Eru?,What is the scientific name of the main plant ingredient in Waakye?,,
+near_duplicate,external.11f696b545df0a3d,external.1b2ef4603c0c1977,0.9231,What is the carbohydrate content per 100 g of boiled yam?,What is the carbohydrate content per 100 g of boiled plantain?,,
+near_duplicate,external.e95aeaa57fc96cb7,external.e14ac94d2314c79d,0.9231,What is the energy content per 100 g of boiled cassava?,What is the energy content per 100 g of boiled yam?,,
+near_duplicate,external.20a098ee3f2a1d70,external.35ac77b7109513ae,0.9219,Which has more protein per 100 g: cooked cowpeas or cooked maize?,Which has more protein per 100 g: cooked cowpeas or cooked lentils?,,
+near_duplicate,external.40a0d34c5471a8d4,external.f0e21dcfd7e5cd6f,0.9265,Which has more carotenoids per 100 g: red palm oil or refined soybean oil?,Which has more fat per 100 g: red palm oil or refined soybean oil?,,

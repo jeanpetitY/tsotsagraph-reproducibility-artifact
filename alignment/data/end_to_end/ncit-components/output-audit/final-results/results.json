@@ -1,0 +1,191 @@
+{
+  "evaluation_scope": "complete pinned NCIT vocabulary",
+  "gold_positive_source_count": 105,
+  "paired_against_proposed_on_gold_positive_sources": [
+    {
+      "accuracy_delta": 0.5142857142857142,
+      "baseline": "bertmaplt",
+      "baseline_correct": 31,
+      "mcnemar_exact_two_sided_p": 1.1879386363489175e-14,
+      "n": 105,
+      "proposed_correct": 85,
+      "proposed_corrections": 56,
+      "proposed_regressions": 2
+    },
+    {
+      "accuracy_delta": 0.5142857142857142,
+      "baseline": "logmap",
+      "baseline_correct": 31,
+      "mcnemar_exact_two_sided_p": 6.253851603243987e-14,
+      "n": 105,
+      "proposed_correct": 85,
+      "proposed_corrections": 57,
+      "proposed_regressions": 3
+    },
+    {
+      "accuracy_delta": 0.2857142857142857,
+      "baseline": "olala-qwen3",
+      "baseline_correct": 55,
+      "mcnemar_exact_two_sided_p": 1.5366822481155396e-08,
+      "n": 105,
+      "proposed_correct": 85,
+      "proposed_corrections": 31,
+      "proposed_regressions": 1
+    },
+    {
+      "accuracy_delta": 0.3333333333333333,
+      "baseline": "ontoaligner-fuzzy",
+      "baseline_correct": 50,
+      "mcnemar_exact_two_sided_p": 5.820766091346741e-11,
+      "n": 105,
+      "proposed_correct": 85,
+      "proposed_corrections": 35,
+      "proposed_regressions": 0
+    },
+    {
+      "accuracy_delta": 0.2,
+      "baseline": "ontoaligner-sbert",
+      "baseline_correct": 64,
+      "mcnemar_exact_two_sided_p": 0.0005082604475319386,
+      "n": 105,
+      "proposed_correct": 85,
+      "proposed_corrections": 28,
+      "proposed_regressions": 7
+    },
+    {
+      "accuracy_delta": 0.3523809523809524,
+      "baseline": "ontoaligner-tfidf",
+      "baseline_correct": 48,
+      "mcnemar_exact_two_sided_p": 5.7277652842913085e-08,
+      "n": 105,
+      "proposed_correct": 85,
+      "proposed_corrections": 43,
+      "proposed_regressions": 6
+    }
+  ],
+  "proposed_system": "proposed-context",
+  "provenance": {
+    "extended_gold": {
+      "path": "data/end_to_end/ncit-components/output-audit/evaluation/ncit_component_extended_gold.csv",
+      "sha256": "33141d9dd8712c096f429778d424bad2bdcaf52a63dd513306bd0ac05726f319",
+      "size_bytes": 159549
+    },
+    "manifest": {
+      "path": "data/end_to_end/ncit-components/output-audit/manifest.json",
+      "sha256": "7d8fa7bfcd7b946fb57bad861bb8655c9122fd3a5277e51177dee7e22c1f3c2a",
+      "size_bytes": 4024
+    },
+    "predictions": {
+      "bertmaplt": {
+        "path": "data/established_matchers/results/ncit-components/bertmaplt-0.9.3/predictions.jsonl",
+        "sha256": "14e02259e5331dc7537df8cd0ae85495db4b24c22d353efb58c2d5eb98c34e17",
+        "size_bytes": 20637
+      },
+      "logmap": {
+        "path": "data/established_matchers/results/ncit-components/logmap-4.0/predictions.jsonl",
+        "sha256": "99ac4ba1529d117328062a3a41e6d890e10a254d6c6a603955a1cc57fb1fca0f",
+        "size_bytes": 17373
+      },
+      "olala-qwen3": {
+        "path": "data/established_matchers/results/ncit-components/ontoaligner-olala-qwen3-8b/predictions.jsonl",
+        "sha256": "ff198def7c24586b0dbfdebf465d00a6c27bb30aedf511952622b7c78b87573f",
+        "size_bytes": 102577
+      },
+      "ontoaligner-fuzzy": {
+        "path": "data/established_matchers/results/ncit-components/ontoaligner-fuzzy/predictions.jsonl",
+        "sha256": "19d0f26a43dc56209631e2959700ad0e7cfe4a6a8f13083c76ee857584ed74a4",
+        "size_bytes": 18523
+      },
+      "ontoaligner-sbert": {
+        "path": "data/established_matchers/results/ncit-components/ontoaligner-sbert-minilm/predictions.jsonl",
+        "sha256": "5c958f3dee5bd7aa189c02f7f4c5a16706309412e25476101e51e34171e0cea7",
+        "size_bytes": 99239
+      },
+      "ontoaligner-tfidf": {
+        "path": "data/established_matchers/results/ncit-components/ontoaligner-tfidf/predictions.jsonl",
+        "sha256": "a0d7528609ff99b43c821787c200063de63eb84662989c96bb6cd2417d3dcfc4",
+        "size_bytes": 95942
+      },
+      "proposed-context": {
+        "path": "data/end_to_end/ncit-components/ncit_context_qwen3_8b_test.jsonl",
+        "sha256": "4afd92ff5d44c2465ae3521209fda1e6902da503b0c49b2108221583b4235215",
+        "size_bytes": 3511658
+      }
+    }
+  },
+  "schema_version": 1,
+  "source_count": 110,
+  "study": "method-blind incremental matcher-output audit",
+  "systems": [
+    {
+      "correct_prediction_count": 31,
+      "coverage": 0.6636363636363637,
+      "f1": 0.348314606741573,
+      "precision": 0.4246575342465753,
+      "prediction_count": 73,
+      "recall": 0.29523809523809524,
+      "system": "bertmaplt",
+      "top1_accuracy": 0.29523809523809524
+    },
+    {
+      "correct_prediction_count": 31,
+      "coverage": 0.6818181818181818,
+      "f1": 0.34444444444444444,
+      "precision": 0.41333333333333333,
+      "prediction_count": 75,
+      "recall": 0.29523809523809524,
+      "system": "logmap",
+      "top1_accuracy": 0.29523809523809524
+    },
+    {
+      "correct_prediction_count": 55,
+      "coverage": 1.0,
+      "f1": 0.5116279069767442,
+      "precision": 0.5,
+      "prediction_count": 110,
+      "recall": 0.5238095238095238,
+      "system": "olala-qwen3",
+      "top1_accuracy": 0.5238095238095238
+    },
+    {
+      "correct_prediction_count": 50,
+      "coverage": 1.0,
+      "f1": 0.46511627906976744,
+      "precision": 0.45454545454545453,
+      "prediction_count": 110,
+      "recall": 0.47619047619047616,
+      "system": "ontoaligner-fuzzy",
+      "top1_accuracy": 0.47619047619047616
+    },
+    {
+      "correct_prediction_count": 64,
+      "coverage": 1.0,
+      "f1": 0.5953488372093023,
+      "precision": 0.5818181818181818,
+      "prediction_count": 110,
+      "recall": 0.6095238095238096,
+      "system": "ontoaligner-sbert",
+      "top1_accuracy": 0.6095238095238096
+    },
+    {
+      "correct_prediction_count": 48,
+      "coverage": 1.0,
+      "f1": 0.4465116279069767,
+      "precision": 0.43636363636363634,
+      "prediction_count": 110,
+      "recall": 0.45714285714285713,
+      "system": "ontoaligner-tfidf",
+      "top1_accuracy": 0.45714285714285713
+    },
+    {
+      "correct_prediction_count": 85,
+      "coverage": 0.9545454545454546,
+      "f1": 0.8095238095238095,
+      "precision": 0.8095238095238095,
+      "prediction_count": 105,
+      "recall": 0.8095238095238095,
+      "system": "proposed-context",
+      "top1_accuracy": 0.8095238095238095
+    }
+  ]
+}

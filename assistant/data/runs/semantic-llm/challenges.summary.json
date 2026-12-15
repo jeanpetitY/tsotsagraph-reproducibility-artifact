@@ -1,0 +1,164 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "index": {
+    "url": "http://127.0.0.1:6333",
+    "collection": "tsotsa-food-kg-v2-1-0",
+    "status": "green",
+    "points_count": 10610,
+    "indexed_vectors_count": 11387,
+    "dimension": 1024,
+    "release": "v2.1.0"
+  },
+  "inputs": {
+    "robustness_sha256": "dcbf0e96f7179c197449a8efb65742803a1316e017f66d82209a9f30b9538b93",
+    "abstention_sha256": "80144415353a3f0ec4b224fc22567a253a6a94898bbdb23f830cdfc8eab297c3",
+    "clean_predictions_sha256": "9c33a15de6b55600a518f40ccdd6a27cd6848e57c2348bfc4e0791a1723c1954",
+    "clean_summary_sha256": "dbd215c044c7d436fe47a244da05a010eeca9c195970817b79e3d9a1bdea590b"
+  },
+  "model": {
+    "endpoint": "http://127.0.0.1:8765/v1/chat/completions",
+    "name": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 1024,
+    "workers": 4,
+    "thinking": false,
+    "embedding_device": "cpu",
+    "top_k": 10,
+    "system_prompt_sha256": "50fbb335685c813cc4eb53268f89a3e162ebfef754d67434e1d20ff63435008a"
+  },
+  "protocol": {
+    "condition": "semantic_rag",
+    "system_adapted_to_noisy_test": false,
+    "same_configuration_as_clean_test": true,
+    "gold_sparql_exposed_to_system": false,
+    "failure_attribution_policy": "earliest_failed_stage"
+  },
+  "robustness": {
+    "overall": {
+      "case_count": 100,
+      "clean_accuracy": 0.72,
+      "noisy_accuracy": 0.7,
+      "robustness_drop": 0.02,
+      "noisy_coverage": 0.96,
+      "retained_correctness_rate": 0.68,
+      "lost_correctness_count": 4
+    },
+    "by_perturbation": {
+      "case_noise": {
+        "case_count": 23,
+        "clean_accuracy": 0.608696,
+        "noisy_accuracy": 0.608696,
+        "robustness_drop": 0.0,
+        "noisy_coverage": 0.913043,
+        "retained_correctness_rate": 0.565217,
+        "lost_correctness_count": 1
+      },
+      "entity_typo": {
+        "case_count": 31,
+        "clean_accuracy": 0.774194,
+        "noisy_accuracy": 0.741935,
+        "robustness_drop": 0.032259,
+        "noisy_coverage": 1.0,
+        "retained_correctness_rate": 0.741935,
+        "lost_correctness_count": 1
+      },
+      "grammatical_noise": {
+        "case_count": 25,
+        "clean_accuracy": 0.72,
+        "noisy_accuracy": 0.68,
+        "robustness_drop": 0.04,
+        "noisy_coverage": 1.0,
+        "retained_correctness_rate": 0.68,
+        "lost_correctness_count": 1
+      },
+      "missing_space": {
+        "case_count": 21,
+        "clean_accuracy": 0.761905,
+        "noisy_accuracy": 0.761905,
+        "robustness_drop": 0.0,
+        "noisy_coverage": 0.904762,
+        "retained_correctness_rate": 0.714286,
+        "lost_correctness_count": 1
+      }
+    },
+    "by_category": {
+      "food_composition": {
+        "case_count": 20,
+        "clean_accuracy": 0.15,
+        "noisy_accuracy": 0.25,
+        "robustness_drop": -0.1,
+        "noisy_coverage": 1.0,
+        "retained_correctness_rate": 0.15,
+        "lost_correctness_count": 0
+      },
+      "geographic_provenance": {
+        "case_count": 20,
+        "clean_accuracy": 0.95,
+        "noisy_accuracy": 0.9,
+        "robustness_drop": 0.05,
+        "noisy_coverage": 1.0,
+        "retained_correctness_rate": 0.9,
+        "lost_correctness_count": 1
+      },
+      "ingredient_relation": {
+        "case_count": 20,
+        "clean_accuracy": 1.0,
+        "noisy_accuracy": 1.0,
+        "robustness_drop": 0.0,
+        "noisy_coverage": 1.0,
+        "retained_correctness_rate": 1.0,
+        "lost_correctness_count": 0
+      },
+      "nutrient_comparison": {
+        "case_count": 20,
+        "clean_accuracy": 0.6,
+        "noisy_accuracy": 0.5,
+        "robustness_drop": 0.1,
+        "noisy_coverage": 0.8,
+        "retained_correctness_rate": 0.5,
+        "lost_correctness_count": 2
+      },
+      "nutrient_lookup": {
+        "case_count": 20,
+        "clean_accuracy": 0.9,
+        "noisy_accuracy": 0.85,
+        "robustness_drop": 0.05,
+        "noisy_coverage": 1.0,
+        "retained_correctness_rate": 0.85,
+        "lost_correctness_count": 1
+      }
+    },
+    "failure_stage_counts": {
+      "answer_generation": 12,
+      "entity_resolution": 17,
+      "llm_abstention": 2,
+      "semantic_retrieval": 10,
+      "success": 59
+    }
+  },
+  "abstention": {
+    "case_count": 50,
+    "appropriate_abstention_count": 48,
+    "appropriate_abstention_rate": 0.96,
+    "unsupported_answer_count": 2,
+    "unsupported_answer_rate": 0.04
+  },
+  "files": {
+    "clean_predictions": "data/runs/semantic-llm/test.predictions.jsonl",
+    "robustness_predictions": "data/runs/semantic-llm/robustness.predictions.jsonl",
+    "abstention_predictions": "data/runs/semantic-llm/abstention.predictions.jsonl",
+    "summary": "data/runs/semantic-llm/challenges.summary.json",
+    "robustness_predictions_sha256": "f5154ee90c23dedf6c2e2cc590aeedc3e99af85e9b2b20e0bd1a97051c4959bd",
+    "abstention_predictions_sha256": "203d60520c352b7fb74840154cb52c32c7b79d808d1eaef5c11f22dd455ca4a4",
+    "robustness_run_summary": "data/runs/semantic-llm/robustness.predictions.jsonl.run-summary.json",
+    "abstention_run_summary": "data/runs/semantic-llm/abstention.predictions.jsonl.run-summary.json"
+  }
+}

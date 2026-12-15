@@ -1,0 +1,28 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "input_file": "benchmark.jsonl",
+  "input_sha256": "5fc4d03a292384ea3c8a40c732ec0227892edbb8863da4c13d44f261986d5221",
+  "question_count": 480,
+  "category_counts": {
+    "food_composition": 100,
+    "geographic_provenance": 100,
+    "ingredient_relation": 80,
+    "nutrient_comparison": 100,
+    "nutrient_lookup": 100
+  },
+  "split_counts": {
+    "development": 96,
+    "test": 384
+  },
+  "unique_food_count": 480,
+  "issue_count": 0,
+  "valid": true,
+  "issues": []
+}

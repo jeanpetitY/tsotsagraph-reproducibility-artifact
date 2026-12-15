@@ -1,0 +1,32 @@
+{
+  "questions_file": "external-questions.jsonl",
+  "questions_sha256": "748994dd1e3874df8a7a50dc44d75438b8ebcf3f51e61e4a271dab059a414da6",
+  "annotations_file": "external-gold-annotation.csv",
+  "annotations_sha256": "35d714c1a59a18959e45ceec368b9243c04a569be453edb577cc2e190441cc19",
+  "submitted_question_count": 300,
+  "retained_question_count": 300,
+  "excluded_question_count": 0,
+  "status_counts": {
+    "ambiguous": 11,
+    "answerable": 12,
+    "partially_answerable": 44,
+    "unsupported": 233
+  },
+  "category_counts": {
+    "cultural_context": 4,
+    "definition_taxonomy": 39,
+    "dietary_advice": 7,
+    "food_knowledge": 19,
+    "geographic_provenance": 24,
+    "ingredient_composition": 69,
+    "nutrient_comparison": 19,
+    "nutrient_composition": 52,
+    "nutrient_synonym": 4,
+    "nutrition_health": 18,
+    "preparation_processing": 37,
+    "recipe_nutrition_calculation": 8
+  },
+  "issue_count": 0,
+  "valid": true,
+  "issues": []
+}

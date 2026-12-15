@@ -1,0 +1,27 @@
+[project]
+name = "tsotsa-plot-curve"
+version = "0.1.0"
+description = "Reproducible publication figures for TSOTSAGraph experiments"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.10,<4",
+    "pandas>=2.3,<4",
+    "seaborn>=0.13,<1",
+]
+
+[project.scripts]
+tsotsa-plot = "tsotsa_plot_curve.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9,<10",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.1,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+

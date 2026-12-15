@@ -1,0 +1,1205 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tsotsa: <https://tsotsa.org/vocab/> .
+@prefix tsotsa-align: <https://tsotsa.org/alignment/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+skos:closeMatch a owl:ObjectProperty .
+
+tsotsa-align:R1697941-2c57e888-Vegetable%20Spaghetti%20Sauce a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/2c57e888-Vegetable%20Spaghetti%20Sauce>,
+        <http://orkg.org/orkg/resource/R1697941> ;
+    tsotsa:confidence 94.34 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698010-f44817a4-Fish%20With%20Vegetables%20%26%20Rice a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/f44817a4-Fish%20With%20Vegetables%20%26%20Rice>,
+        <http://orkg.org/orkg/resource/R1698010> ;
+    tsotsa:confidence 92.59 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698176-03216029-Curry%20Powder a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/03216029-Curry%20Powder>,
+        <http://orkg.org/orkg/resource/R1698176> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698184-5fa2caf3-Prepared%20Yellow%20Mustard a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/5fa2caf3-Prepared%20Yellow%20Mustard>,
+        <http://orkg.org/orkg/resource/R1698184> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R1698437-519491a7-Winter%20Vegetable%20Chicken%20Stew a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/519491a7-Winter%20Vegetable%20Chicken%20Stew>,
+        <http://orkg.org/orkg/resource/R1698437> ;
+    tsotsa:confidence 91.23 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677447-e4906594-Pap a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/e4906594-Pap>,
+        <http://orkg.org/orkg/resource/R677447> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677638-cc156bcb-%23SAUCE a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/cc156bcb-%23SAUCE>,
+        <http://orkg.org/orkg/resource/R677638> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677684-cc156bcb-%23SAUCE a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/cc156bcb-%23SAUCE>,
+        <http://orkg.org/orkg/resource/R677684> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677700-93da7303-Water a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/93da7303-Water>,
+        <http://orkg.org/orkg/resource/R677700> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677760-b89500a7-Tomato a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/b89500a7-Tomato>,
+        <http://orkg.org/orkg/resource/R677760> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677847-dabe38ba-Garlic a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/dabe38ba-Garlic>,
+        <http://orkg.org/orkg/resource/R677847> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R677862-b89500a7-Tomato a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/b89500a7-Tomato>,
+        <http://orkg.org/orkg/resource/R677862> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R679398-326fb67c-Tomatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/326fb67c-Tomatoes>,
+        <http://orkg.org/orkg/resource/R679398> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684539-c9c314de-Beans a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/c9c314de-Beans>,
+        <http://orkg.org/orkg/resource/R684539> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684938-0019d912-Rice a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0019d912-Rice>,
+        <http://orkg.org/orkg/resource/R684938> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684951-0cf4ac0e-Salad a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the best FoodKG candidate. TSOTSA models this dish as Food, while FoodKG models it as a recipe resource; skos:closeMatch records the cross-model correspondence." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0cf4ac0e-Salad>,
+        <http://orkg.org/orkg/resource/R684951> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R684952-0cf4ac0e-Salad a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0cf4ac0e-Salad>,
+        <http://orkg.org/orkg/resource/R684952> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708340-b13b810e-Spice a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/b13b810e-Spice>,
+        <http://orkg.org/orkg/resource/R708340> ;
+    tsotsa:confidence 90.91 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708463-55c92334-Eggplant a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/55c92334-Eggplant>,
+        <http://orkg.org/orkg/resource/R708463> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708564-03783fbf-Biscuits a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/03783fbf-Biscuits>,
+        <http://orkg.org/orkg/resource/R708564> ;
+    tsotsa:confidence 93.33 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708673-09690cf2-Bread%20Rolls a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/09690cf2-Bread%20Rolls>,
+        <http://orkg.org/orkg/resource/R708673> ;
+    tsotsa:confidence 95.24 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708674-13032486-White%20Bread a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/13032486-White%20Bread>,
+        <http://orkg.org/orkg/resource/R708674> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708675-0c211311-Cake a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0c211311-Cake>,
+        <http://orkg.org/orkg/resource/R708675> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708676-06d44469-Cookies a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/06d44469-Cookies>,
+        <http://orkg.org/orkg/resource/R708676> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R708677-9de7d79d-Donuts a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/9de7d79d-Donuts>,
+        <http://orkg.org/orkg/resource/R708677> ;
+    tsotsa:confidence 90.91 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710029-3ac9921a-Peanuts a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/3ac9921a-Peanuts>,
+        <http://orkg.org/orkg/resource/R710029> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710130-0d5dc23d-Irish%20Potatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0d5dc23d-Irish%20Potatoes>,
+        <http://orkg.org/orkg/resource/R710130> ;
+    tsotsa:confidence 92.86 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710165-c9c314de-Beans a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/c9c314de-Beans>,
+        <http://orkg.org/orkg/resource/R710165> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710416-03783fbf-Biscuits a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/03783fbf-Biscuits>,
+        <http://orkg.org/orkg/resource/R710416> ;
+    tsotsa:confidence 93.33 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710417-09690cf2-Bread%20Rolls a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/09690cf2-Bread%20Rolls>,
+        <http://orkg.org/orkg/resource/R710417> ;
+    tsotsa:confidence 95.24 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710418-13032486-White%20Bread a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/13032486-White%20Bread>,
+        <http://orkg.org/orkg/resource/R710418> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710419-0c211311-Cake a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0c211311-Cake>,
+        <http://orkg.org/orkg/resource/R710419> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710420-06d44469-Cookies a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/06d44469-Cookies>,
+        <http://orkg.org/orkg/resource/R710420> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710421-9de7d79d-Donuts a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/9de7d79d-Donuts>,
+        <http://orkg.org/orkg/resource/R710421> ;
+    tsotsa:confidence 90.91 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710433-0222f234-Cassava a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0222f234-Cassava>,
+        <http://orkg.org/orkg/resource/R710433> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R710477-077d7d5d-Sweet%20Potatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/077d7d5d-Sweet%20Potatoes>,
+        <http://orkg.org/orkg/resource/R710477> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711147-326fb67c-Tomatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/326fb67c-Tomatoes>,
+        <http://orkg.org/orkg/resource/R711147> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711241-19070d03-Melon a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/19070d03-Melon>,
+        <http://orkg.org/orkg/resource/R711241> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711251-55c92334-Eggplant a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/55c92334-Eggplant>,
+        <http://orkg.org/orkg/resource/R711251> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711477-913b0e12-Eggplant%20Puree a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/913b0e12-Eggplant%20Puree>,
+        <http://orkg.org/orkg/resource/R711477> ;
+    tsotsa:confidence 96.55 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711542-966852fd-Corn a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/966852fd-Corn>,
+        <http://orkg.org/orkg/resource/R711542> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711614-966852fd-Corn a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/966852fd-Corn>,
+        <http://orkg.org/orkg/resource/R711614> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711643-077d7d5d-Sweet%20Potatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/077d7d5d-Sweet%20Potatoes>,
+        <http://orkg.org/orkg/resource/R711643> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R711691-1f8d4e0b-%22green%22%20Soup a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/1f8d4e0b-%22green%22%20Soup>,
+        <http://orkg.org/orkg/resource/R711691> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R712062-71ca2d51-Semolina a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/71ca2d51-Semolina>,
+        <http://orkg.org/orkg/resource/R712062> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R712080-71ca2d51-Semolina a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/71ca2d51-Semolina>,
+        <http://orkg.org/orkg/resource/R712080> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R712300-0d5dc23d-Irish%20Potatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0d5dc23d-Irish%20Potatoes>,
+        <http://orkg.org/orkg/resource/R712300> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R712940-54d7afa4-Pepper%20Corn a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/54d7afa4-Pepper%20Corn>,
+        <http://orkg.org/orkg/resource/R712940> ;
+    tsotsa:confidence 95.65 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R713173-4446bf75-African%20Donuts a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/4446bf75-African%20Donuts>,
+        <http://orkg.org/orkg/resource/R713173> ;
+    tsotsa:confidence 96.3 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R713184-e74bf126-pancake a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/e74bf126-pancake>,
+        <http://orkg.org/orkg/resource/R713184> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R713191-75e400e2-Rice%20Bread a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/75e400e2-Rice%20Bread>,
+        <http://orkg.org/orkg/resource/R713191> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R713653-0cf4ac0e-Salad a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0cf4ac0e-Salad>,
+        <http://orkg.org/orkg/resource/R713653> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R714041-0cf4ac0e-Salad a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0cf4ac0e-Salad>,
+        <http://orkg.org/orkg/resource/R714041> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R714066-75e400e2-Rice%20Bread a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/75e400e2-Rice%20Bread>,
+        <http://orkg.org/orkg/resource/R714066> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R714185-e74bf126-pancake a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/e74bf126-pancake>,
+        <http://orkg.org/orkg/resource/R714185> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R715089-0d5dc23d-Irish%20Potatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0d5dc23d-Irish%20Potatoes>,
+        <http://orkg.org/orkg/resource/R715089> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R717165-3ac9921a-Peanuts a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/3ac9921a-Peanuts>,
+        <http://orkg.org/orkg/resource/R717165> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R719906-326fb67c-Tomatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/326fb67c-Tomatoes>,
+        <http://orkg.org/orkg/resource/R719906> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R721148-c0ce4f2f-Rice%20Jollof a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/c0ce4f2f-Rice%20Jollof>,
+        <http://orkg.org/orkg/resource/R721148> ;
+    tsotsa:confidence 90.91 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R721806-b89500a7-Tomato a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/b89500a7-Tomato>,
+        <http://orkg.org/orkg/resource/R721806> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R722017-4ffb1a56-Red%20Beans a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/4ffb1a56-Red%20Beans>,
+        <http://orkg.org/orkg/resource/R722017> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R722901-17797026-Fish%20Stew a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/17797026-Fish%20Stew>,
+        <http://orkg.org/orkg/resource/R722901> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R723383-4446bf75-African%20Donuts a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/4446bf75-African%20Donuts>,
+        <http://orkg.org/orkg/resource/R723383> ;
+    tsotsa:confidence 96.3 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R723987-55cb3321-Smoked%20Fish a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/55cb3321-Smoked%20Fish>,
+        <http://orkg.org/orkg/resource/R723987> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R727555-acbd11ab-Orange%20Sweet%20Potatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/acbd11ab-Orange%20Sweet%20Potatoes>,
+        <http://orkg.org/orkg/resource/R727555> ;
+    tsotsa:confidence 95.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728089-424e75a5-cereal a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/424e75a5-cereal>,
+        <http://orkg.org/orkg/resource/R728089> ;
+    tsotsa:confidence 92.31 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728090-0019d912-Rice a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0019d912-Rice>,
+        <http://orkg.org/orkg/resource/R728090> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728142-cbddfeb1-Ripe%20Plantains a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/cbddfeb1-Ripe%20Plantains>,
+        <http://orkg.org/orkg/resource/R728142> ;
+    tsotsa:confidence 96.3 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728143-cbddfeb1-Ripe%20Plantains a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/cbddfeb1-Ripe%20Plantains>,
+        <http://orkg.org/orkg/resource/R728143> ;
+    tsotsa:confidence 96.3 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728164-75d91f0d-Taro a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/75d91f0d-Taro>,
+        <http://orkg.org/orkg/resource/R728164> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728166-75d91f0d-Taro a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/75d91f0d-Taro>,
+        <http://orkg.org/orkg/resource/R728166> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728263-2528e87b-Pineapple a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/2528e87b-Pineapple>,
+        <http://orkg.org/orkg/resource/R728263> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728269-2528e87b-Pineapple a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/2528e87b-Pineapple>,
+        <http://orkg.org/orkg/resource/R728269> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728322-5048718f-Sea%20Bass a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/5048718f-Sea%20Bass>,
+        <http://orkg.org/orkg/resource/R728322> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728324-5048718f-Sea%20Bass a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/5048718f-Sea%20Bass>,
+        <http://orkg.org/orkg/resource/R728324> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728336-acbd11ab-Orange%20Sweet%20Potatoes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/acbd11ab-Orange%20Sweet%20Potatoes>,
+        <http://orkg.org/orkg/resource/R728336> ;
+    tsotsa:confidence 95.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728356-116e414c-Ice%20Cream a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/116e414c-Ice%20Cream>,
+        <http://orkg.org/orkg/resource/R728356> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728358-116e414c-Ice%20Cream a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/116e414c-Ice%20Cream>,
+        <http://orkg.org/orkg/resource/R728358> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728360-b1db5e7e-Tap%20Water a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/b1db5e7e-Tap%20Water>,
+        <http://orkg.org/orkg/resource/R728360> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728362-b1db5e7e-Tap%20Water a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/b1db5e7e-Tap%20Water>,
+        <http://orkg.org/orkg/resource/R728362> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R728380-06eb8f1e-Lemonade a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/06eb8f1e-Lemonade>,
+        <http://orkg.org/orkg/resource/R728380> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R730124-0a0c76ff-Orangeade a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0a0c76ff-Orangeade>,
+        <http://orkg.org/orkg/resource/R730124> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R734343-b1db5e7e-Tap%20Water a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/b1db5e7e-Tap%20Water>,
+        <http://orkg.org/orkg/resource/R734343> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R737081-5fa2caf3-Prepared%20Yellow%20Mustard a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/5fa2caf3-Prepared%20Yellow%20Mustard>,
+        <http://orkg.org/orkg/resource/R737081> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R739629-f30d1ab3-Chicken%20Livers a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/f30d1ab3-Chicken%20Livers>,
+        <http://orkg.org/orkg/resource/R739629> ;
+    tsotsa:confidence 96.3 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742502-8fb0bfa5-Cucumbers a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/8fb0bfa5-Cucumbers>,
+        <http://orkg.org/orkg/resource/R742502> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742516-55c92334-Eggplant a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/55c92334-Eggplant>,
+        <http://orkg.org/orkg/resource/R742516> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742638-dc84fac0-Beef%20Sausage a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/dc84fac0-Beef%20Sausage>,
+        <http://orkg.org/orkg/resource/R742638> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742761-90f71ac4-Pork%20Sausage a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/90f71ac4-Pork%20Sausage>,
+        <http://orkg.org/orkg/resource/R742761> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R742823-0c01064e-Chicken%20Sausage a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/0c01064e-Chicken%20Sausage>,
+        <http://orkg.org/orkg/resource/R742823> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R743092-9835a195-Omelettes a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/9835a195-Omelettes>,
+        <http://orkg.org/orkg/resource/R743092> ;
+    tsotsa:confidence 94.12 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+tsotsa-align:R743360-c82fac50-Clementine a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic label review as the best FoodKG candidate for this TSOTSA food; closeMatch is used because the target is a recipe instance." ;
+    prov:wasDerivedFrom <http://idea.rpi.edu/heals/kb/recipe/c82fac50-Clementine>,
+        <http://orkg.org/orkg/resource/R743360> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:foodkg" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "food" .
+
+<http://orkg.org/orkg/resource/R1697941> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/2c57e888-Vegetable%20Spaghetti%20Sauce> .
+
+<http://orkg.org/orkg/resource/R1698010> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/f44817a4-Fish%20With%20Vegetables%20%26%20Rice> .
+
+<http://orkg.org/orkg/resource/R1698176> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/03216029-Curry%20Powder> .
+
+<http://orkg.org/orkg/resource/R1698184> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/5fa2caf3-Prepared%20Yellow%20Mustard> .
+
+<http://orkg.org/orkg/resource/R1698437> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/519491a7-Winter%20Vegetable%20Chicken%20Stew> .
+
+<http://orkg.org/orkg/resource/R677447> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/e4906594-Pap> .
+
+<http://orkg.org/orkg/resource/R677638> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/cc156bcb-%23SAUCE> .
+
+<http://orkg.org/orkg/resource/R677684> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/cc156bcb-%23SAUCE> .
+
+<http://orkg.org/orkg/resource/R677700> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/93da7303-Water> .
+
+<http://orkg.org/orkg/resource/R677760> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/b89500a7-Tomato> .
+
+<http://orkg.org/orkg/resource/R677847> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/dabe38ba-Garlic> .
+
+<http://orkg.org/orkg/resource/R677862> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/b89500a7-Tomato> .
+
+<http://orkg.org/orkg/resource/R679398> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/326fb67c-Tomatoes> .
+
+<http://orkg.org/orkg/resource/R684539> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/c9c314de-Beans> .
+
+<http://orkg.org/orkg/resource/R684938> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0019d912-Rice> .
+
+<http://orkg.org/orkg/resource/R684951> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0cf4ac0e-Salad> .
+
+<http://orkg.org/orkg/resource/R684952> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0cf4ac0e-Salad> .
+
+<http://orkg.org/orkg/resource/R708340> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/b13b810e-Spice> .
+
+<http://orkg.org/orkg/resource/R708463> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/55c92334-Eggplant> .
+
+<http://orkg.org/orkg/resource/R708564> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/03783fbf-Biscuits> .
+
+<http://orkg.org/orkg/resource/R708673> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/09690cf2-Bread%20Rolls> .
+
+<http://orkg.org/orkg/resource/R708674> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/13032486-White%20Bread> .
+
+<http://orkg.org/orkg/resource/R708675> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0c211311-Cake> .
+
+<http://orkg.org/orkg/resource/R708676> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/06d44469-Cookies> .
+
+<http://orkg.org/orkg/resource/R708677> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/9de7d79d-Donuts> .
+
+<http://orkg.org/orkg/resource/R710029> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/3ac9921a-Peanuts> .
+
+<http://orkg.org/orkg/resource/R710130> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0d5dc23d-Irish%20Potatoes> .
+
+<http://orkg.org/orkg/resource/R710165> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/c9c314de-Beans> .
+
+<http://orkg.org/orkg/resource/R710416> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/03783fbf-Biscuits> .
+
+<http://orkg.org/orkg/resource/R710417> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/09690cf2-Bread%20Rolls> .
+
+<http://orkg.org/orkg/resource/R710418> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/13032486-White%20Bread> .
+
+<http://orkg.org/orkg/resource/R710419> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0c211311-Cake> .
+
+<http://orkg.org/orkg/resource/R710420> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/06d44469-Cookies> .
+
+<http://orkg.org/orkg/resource/R710421> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/9de7d79d-Donuts> .
+
+<http://orkg.org/orkg/resource/R710433> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0222f234-Cassava> .
+
+<http://orkg.org/orkg/resource/R710477> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/077d7d5d-Sweet%20Potatoes> .
+
+<http://orkg.org/orkg/resource/R711147> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/326fb67c-Tomatoes> .
+
+<http://orkg.org/orkg/resource/R711241> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/19070d03-Melon> .
+
+<http://orkg.org/orkg/resource/R711251> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/55c92334-Eggplant> .
+
+<http://orkg.org/orkg/resource/R711477> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/913b0e12-Eggplant%20Puree> .
+
+<http://orkg.org/orkg/resource/R711542> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/966852fd-Corn> .
+
+<http://orkg.org/orkg/resource/R711614> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/966852fd-Corn> .
+
+<http://orkg.org/orkg/resource/R711643> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/077d7d5d-Sweet%20Potatoes> .
+
+<http://orkg.org/orkg/resource/R711691> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/1f8d4e0b-%22green%22%20Soup> .
+
+<http://orkg.org/orkg/resource/R712062> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/71ca2d51-Semolina> .
+
+<http://orkg.org/orkg/resource/R712080> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/71ca2d51-Semolina> .
+
+<http://orkg.org/orkg/resource/R712300> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0d5dc23d-Irish%20Potatoes> .
+
+<http://orkg.org/orkg/resource/R712940> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/54d7afa4-Pepper%20Corn> .
+
+<http://orkg.org/orkg/resource/R713173> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/4446bf75-African%20Donuts> .
+
+<http://orkg.org/orkg/resource/R713184> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/e74bf126-pancake> .
+
+<http://orkg.org/orkg/resource/R713191> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/75e400e2-Rice%20Bread> .
+
+<http://orkg.org/orkg/resource/R713653> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0cf4ac0e-Salad> .
+
+<http://orkg.org/orkg/resource/R714041> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0cf4ac0e-Salad> .
+
+<http://orkg.org/orkg/resource/R714066> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/75e400e2-Rice%20Bread> .
+
+<http://orkg.org/orkg/resource/R714185> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/e74bf126-pancake> .
+
+<http://orkg.org/orkg/resource/R715089> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0d5dc23d-Irish%20Potatoes> .
+
+<http://orkg.org/orkg/resource/R717165> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/3ac9921a-Peanuts> .
+
+<http://orkg.org/orkg/resource/R719906> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/326fb67c-Tomatoes> .
+
+<http://orkg.org/orkg/resource/R721148> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/c0ce4f2f-Rice%20Jollof> .
+
+<http://orkg.org/orkg/resource/R721806> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/b89500a7-Tomato> .
+
+<http://orkg.org/orkg/resource/R722017> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/4ffb1a56-Red%20Beans> .
+
+<http://orkg.org/orkg/resource/R722901> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/17797026-Fish%20Stew> .
+
+<http://orkg.org/orkg/resource/R723383> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/4446bf75-African%20Donuts> .
+
+<http://orkg.org/orkg/resource/R723987> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/55cb3321-Smoked%20Fish> .
+
+<http://orkg.org/orkg/resource/R727555> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/acbd11ab-Orange%20Sweet%20Potatoes> .
+
+<http://orkg.org/orkg/resource/R728089> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/424e75a5-cereal> .
+
+<http://orkg.org/orkg/resource/R728090> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0019d912-Rice> .
+
+<http://orkg.org/orkg/resource/R728142> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/cbddfeb1-Ripe%20Plantains> .
+
+<http://orkg.org/orkg/resource/R728143> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/cbddfeb1-Ripe%20Plantains> .
+
+<http://orkg.org/orkg/resource/R728164> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/75d91f0d-Taro> .
+
+<http://orkg.org/orkg/resource/R728166> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/75d91f0d-Taro> .
+
+<http://orkg.org/orkg/resource/R728263> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/2528e87b-Pineapple> .
+
+<http://orkg.org/orkg/resource/R728269> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/2528e87b-Pineapple> .
+
+<http://orkg.org/orkg/resource/R728322> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/5048718f-Sea%20Bass> .
+
+<http://orkg.org/orkg/resource/R728324> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/5048718f-Sea%20Bass> .
+
+<http://orkg.org/orkg/resource/R728336> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/acbd11ab-Orange%20Sweet%20Potatoes> .
+
+<http://orkg.org/orkg/resource/R728356> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/116e414c-Ice%20Cream> .
+
+<http://orkg.org/orkg/resource/R728358> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/116e414c-Ice%20Cream> .
+
+<http://orkg.org/orkg/resource/R728360> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/b1db5e7e-Tap%20Water> .
+
+<http://orkg.org/orkg/resource/R728362> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/b1db5e7e-Tap%20Water> .
+
+<http://orkg.org/orkg/resource/R728380> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/06eb8f1e-Lemonade> .
+
+<http://orkg.org/orkg/resource/R730124> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0a0c76ff-Orangeade> .
+
+<http://orkg.org/orkg/resource/R734343> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/b1db5e7e-Tap%20Water> .
+
+<http://orkg.org/orkg/resource/R737081> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/5fa2caf3-Prepared%20Yellow%20Mustard> .
+
+<http://orkg.org/orkg/resource/R739629> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/f30d1ab3-Chicken%20Livers> .
+
+<http://orkg.org/orkg/resource/R742502> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/8fb0bfa5-Cucumbers> .
+
+<http://orkg.org/orkg/resource/R742516> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/55c92334-Eggplant> .
+
+<http://orkg.org/orkg/resource/R742638> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/dc84fac0-Beef%20Sausage> .
+
+<http://orkg.org/orkg/resource/R742761> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/90f71ac4-Pork%20Sausage> .
+
+<http://orkg.org/orkg/resource/R742823> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/0c01064e-Chicken%20Sausage> .
+
+<http://orkg.org/orkg/resource/R743092> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/9835a195-Omelettes> .
+
+<http://orkg.org/orkg/resource/R743360> skos:closeMatch <http://idea.rpi.edu/heals/kb/recipe/c82fac50-Clementine> .

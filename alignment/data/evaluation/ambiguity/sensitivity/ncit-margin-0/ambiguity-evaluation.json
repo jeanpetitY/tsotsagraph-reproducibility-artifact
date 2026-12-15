@@ -1,0 +1,109 @@
+{
+  "ambiguity_definition": {
+    "default_interpretation": "exact lexical tie",
+    "feature": "top-two frozen lexical candidate score margin",
+    "requires_at_least_two_candidates": true,
+    "threshold": 0.0,
+    "uses_gold": false
+  },
+  "bootstrap_samples": 10000,
+  "interaction": {
+    "accuracy_delta_difference": 0.14606741573033707,
+    "confidence_interval_95": {
+      "lower": 0.0449438202247191,
+      "upper": 0.24719101123595505
+    }
+  },
+  "partition": "test",
+  "provenance": {
+    "baseline": {
+      "path": "data/context/ncit_component_llm_qwen3_8b.jsonl",
+      "sha256": "1a4a22b1133c90a6419d229210c8c0400bffc1647df2909952781f72c4468c65",
+      "size_bytes": 334953
+    },
+    "candidates": {
+      "path": "data/candidates/ncit_component_candidates.jsonl",
+      "sha256": "e725e0db6aafb467e32e72f739d04b736ed27cf0e60238270bc8f90b14c3fa9c",
+      "size_bytes": 124798
+    },
+    "gold": {
+      "path": "data/gold/ncit/ncit_component_reviewed.csv",
+      "sha256": "d6c9c41e043b20f038dcfcb678ebca37ea5361f312b35db0bda9de2adf5da74b",
+      "size_bytes": 121326
+    },
+    "method": {
+      "path": "data/context/ncit_component_llm_context_qwen3_8b_test.jsonl",
+      "sha256": "52494241369baf7bbcafe7465655262f9ab1abb3b2a88540c7b3117d96400d2e",
+      "size_bytes": 511935
+    },
+    "split": {
+      "path": "data/splits/ncit_component_split.json",
+      "sha256": "4f229bc8ad62a72dc430b8e29771ba59cff5b8ca41ab6f99153ebba38276b7e1",
+      "size_bytes": 7580
+    }
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "strata": {
+    "ambiguous": {
+      "accuracy_delta": 0.14606741573033707,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0449438202247191,
+        "upper": 0.24719101123595505
+      },
+      "baseline": {
+        "accuracy": 0.6292134831460674,
+        "coverage": 0.8539,
+        "f1": 0.5921,
+        "precision": 0.5921,
+        "recall": 0.5921
+      },
+      "mcnemar_exact_p": 0.010622024536132812,
+      "method": {
+        "accuracy": 0.7752808988764045,
+        "coverage": 0.9213,
+        "f1": 0.7848,
+        "precision": 0.7561,
+        "recall": 0.8158
+      },
+      "subject_count": 89,
+      "transitions": {
+        "correction": 18,
+        "regression": 5,
+        "stable_correct": 51,
+        "stable_error": 15
+      }
+    },
+    "non_ambiguous": {
+      "accuracy_delta": 0.0,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "baseline": {
+        "accuracy": 0.9523809523809523,
+        "coverage": 0.8571,
+        "f1": 0.9714,
+        "precision": 0.9444,
+        "recall": 1.0
+      },
+      "mcnemar_exact_p": 1.0,
+      "method": {
+        "accuracy": 0.9523809523809523,
+        "coverage": 0.8571,
+        "f1": 0.9714,
+        "precision": 0.9444,
+        "recall": 1.0
+      },
+      "subject_count": 21,
+      "transitions": {
+        "correction": 0,
+        "regression": 0,
+        "stable_correct": 20,
+        "stable_error": 1
+      }
+    }
+  },
+  "subject_count": 110,
+  "task": "ncit-components-margin-0"
+}

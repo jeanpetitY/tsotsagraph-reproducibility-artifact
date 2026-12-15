@@ -1,0 +1,26 @@
+{
+  "annotator": "A",
+  "decision_counts": {
+    "accepted": 35,
+    "rejected": 99
+  },
+  "manifest": {
+    "path": "data/end_to_end/ncit-components/output-audit/manifest.json",
+    "sha256": "7d8fa7bfcd7b946fb57bad861bb8655c9122fd3a5277e51177dee7e22c1f3c2a",
+    "size_bytes": 4024
+  },
+  "pair_count": 134,
+  "pool": {
+    "path": "data/end_to_end/ncit-components/output-audit/novel-output-pool.jsonl",
+    "sha256": "7c7a3087b29eb316618b0d17562042af68b8b930ad4824f72f48fbe5d4d1f2c8",
+    "size_bytes": 109304
+  },
+  "review": {
+    "path": "data/end_to_end/ncit-components/output-audit/novel-output-review-annotator-a.csv",
+    "sha256": "c89d000ec9e30f83dec49bb1f3edbc89ef84accf2b370f34de2e07f222c2838d",
+    "size_bytes": 33128
+  },
+  "schema_version": 1,
+  "source_count": 61,
+  "study": "method-blind incremental matcher-output audit"
+}

@@ -1,0 +1,9 @@
+item_id,task,subject_iri,subject_label,subject_kind,target_iri,target_label,annotator_status,annotator_relation,annotator_note
+052513137a08a6c8,FDC components,http://orkg.org/orkg/resource/R203185,vitamin E,component,https://tsotsa.org/usda/fdc/nutrient/1109,Vitamin E (alpha-tocopherol),,,
+f347166737663f42,FDC components,http://orkg.org/orkg/resource/R203185,vitamin E,component,https://tsotsa.org/usda/fdc/nutrient/1124,Vitamin E (label entry primarily),,,
+f629b0642627c36d,FDC components,http://orkg.org/orkg/resource/R203185,vitamin E,component,https://tsotsa.org/usda/fdc/nutrient/1158,Vitamin E,,,
+a0857cd132790e2b,FDC components,http://orkg.org/orkg/resource/R203185,vitamin E,component,https://tsotsa.org/usda/fdc/nutrient/1242,"Vitamin E, added",,,
+c724db5f926c9525,FDC components,http://orkg.org/orkg/resource/R203185,vitamin E,component,https://tsotsa.org/usda/fdc/nutrient/1248,"Vitamin E, intrinsic",,,
+6ce57da05ef9941a,FDC components,http://orkg.org/orkg/resource/R734517,Carbohydrate,component,https://tsotsa.org/usda/fdc/nutrient/1005,"Carbohydrate, by difference",,,
+102823d06e3bc607,FDC components,http://orkg.org/orkg/resource/R734517,Carbohydrate,component,https://tsotsa.org/usda/fdc/nutrient/1050,"Carbohydrate, by summation",,,
+f16d9700d09d85f0,FDC components,http://orkg.org/orkg/resource/R734517,Carbohydrate,component,https://tsotsa.org/usda/fdc/nutrient/1072,"Carbohydrate, other",,,

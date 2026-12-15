@@ -1,0 +1,72 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "benchmark_file": "benchmark.jsonl",
+  "benchmark_file_sha256": "5fc4d03a292384ea3c8a40c732ec0227892edbb8863da4c13d44f261986d5221",
+  "question_count": 480,
+  "partitions": {
+    "development": {
+      "file": "benchmark.development.jsonl",
+      "sha256": "4b98220421a3fb9657780edce1996f4be682c1d1eff0253b9ee9f07c66e70307",
+      "question_count": 96
+    },
+    "test": {
+      "file": "benchmark.test.jsonl",
+      "sha256": "c8f4c7d0ea461205793a29266d3928f18c254c6cc0bda82f33838fc87f0eafc1",
+      "question_count": 384
+    }
+  },
+  "generation": {
+    "seed": 42,
+    "development_ratio": 0.2,
+    "per_category": 100,
+    "selected_foods": 1834,
+    "foods_with_unambiguous_labels": 1736,
+    "ambiguous_or_missing_food_labels": 98,
+    "cultural_focus_foods": [
+      "http://orkg.org/orkg/resource/R266272",
+      "http://orkg.org/orkg/resource/R715068"
+    ],
+    "eligible_numeric_facts_with_explicit_basis": 54781,
+    "foods_eligible_for_numeric_lookup": 1210,
+    "available_candidates": {
+      "nutrient_lookup": 1210,
+      "nutrient_comparison": 13942,
+      "geographic_provenance": 525,
+      "food_composition": 1539,
+      "ingredient_relation": 80
+    },
+    "selected_candidates": {
+      "food_composition": 100,
+      "geographic_provenance": 100,
+      "ingredient_relation": 80,
+      "nutrient_comparison": 100,
+      "nutrient_lookup": 100
+    },
+    "split_counts": {
+      "development": 96,
+      "test": 384
+    },
+    "unique_foods_in_selected_candidates": 480,
+    "automatic_categories": [
+      "nutrient_lookup",
+      "nutrient_comparison",
+      "food_composition",
+      "ingredient_relation",
+      "geographic_provenance"
+    ],
+    "automatic_quality_policy": {
+      "ingredient_relation": "Keep only complete ingredient sets with two or more typed ingredient resources, one clean common name each, and no preparation descriptors.",
+      "geographic_provenance": "Keep only explicit country links whose labels match the pinned African country vocabulary.",
+      "food_composition": "Keep only named component resources with explicit source provenance."
+    },
+    "question_wording_policy": "Primary benchmark questions are system-neutral and do not name TSOTSAGraph or any evaluated method.",
+    "food_label_policy": "Display labels prefer ORKG common names; known dataset suffixes and terminal curation indices are removed only from displayed fallback labels. Food IRIs and provenance remain unchanged."
+  }
+}

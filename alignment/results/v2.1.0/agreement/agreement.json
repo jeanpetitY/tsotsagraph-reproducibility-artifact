@@ -1,0 +1,466 @@
+{
+  "annotations_dir": "data/splits/annotated/annotated_blind_reviewed_annotation",
+  "bootstrap_samples": 2000,
+  "config_file": "experiments/agreement-sample.json",
+  "config_sha256": "6987cd56e8bb8bb2f77a20a37de0fcac18b7b76874cc7a5f9d45f5eb1bdf416d",
+  "disagreements_file": "data/agreement/evaluation/disagreements.csv",
+  "disagreements_sha256": "c0181cc0766d20abc258ec57a011600cb0cd5efee6f01d6a6d6763e0c5cf14c2",
+  "excluded_consensus_sources": 16,
+  "overall": {
+    "confidence_intervals_95": {
+      "binary_cohen_kappa": [
+        0.5575322059863871,
+        0.7055560174037128
+      ],
+      "binary_gwet_ac1": [
+        0.9200710378026012,
+        0.9578066224930554
+      ],
+      "binary_match_agreement": [
+        0.9321446586053492,
+        0.963069880582244
+      ],
+      "exact_target_agreement": [
+        0.7851345577596092,
+        0.81680750677154
+      ],
+      "relation_agreement_on_same_target": [
+        0.697709555380669,
+        0.7383550213692442
+      ],
+      "relation_cohen_kappa_on_same_target": [
+        0.5130187435318073,
+        0.5687179127328927
+      ]
+    },
+    "first_match_sources": 454,
+    "metrics": {
+      "binary_cohen_kappa": 0.6275175947531711,
+      "binary_gwet_ac1": 0.9400864640556587,
+      "binary_match_agreement": 0.9483192631607641,
+      "exact_target_agreement": 0.8017252267888743,
+      "first_match_prevalence": 0.951627088830255,
+      "relation_agreement_on_same_target": 0.7169075889986017,
+      "relation_cohen_kappa_on_same_target": 0.5391598023939901,
+      "second_match_prevalence": 0.8999463519910191
+    },
+    "represented_population_sources": 2274.0,
+    "sampled_sources": 484,
+    "scope": "Overall (post-stratified)",
+    "second_match_sources": 417,
+    "target_disagreements": 91
+  },
+  "provenance": [
+    {
+      "annotations_file": "data/splits/annotated/annotated_blind_reviewed_annotation/foodon_food.csv",
+      "annotations_sha256": "fc44583ca790de530b5c83318c5abf09bd7fa43c8a9dd0100d1b24e79f85b90a",
+      "excluded_consensus_sources": 0,
+      "excluded_consensus_subjects": [],
+      "gold_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/foodon/foodon_food_class_reviewed.csv",
+      "gold_sha256": "9bc05c2189f4d61780c96477d5a3c0e02f5a845d4ed850f6464c5a8f07723774",
+      "population_sources": 193,
+      "sample_file": "data/agreement/blind/foodon_food.csv",
+      "sample_sha256": "d0760cf169cb3c5137ce39ef939ba938df5851f706110d42697834a1b8be66b4",
+      "sampled_sources": 50,
+      "task": "FoodOn foods"
+    },
+    {
+      "annotations_file": "data/splits/annotated/annotated_blind_reviewed_annotation/foodon_ingredient.csv",
+      "annotations_sha256": "d5eaf41b040022498455448f715e4e48135fb4c9602662644fbfef564013e9d2",
+      "excluded_consensus_sources": 0,
+      "excluded_consensus_subjects": [],
+      "gold_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/foodon/foodon_ingredient_class_reviewed.csv",
+      "gold_sha256": "2f5e31c7426b04c6fc40fa9e54bd078b81b30da8b005939a03664d3b8e5085f5",
+      "population_sources": 603,
+      "sample_file": "data/agreement/blind/foodon_ingredient.csv",
+      "sample_sha256": "c2220609959014b224d0715b91821c7e23d66bf3fba1bfc1e30768af35dca63f",
+      "sampled_sources": 100,
+      "task": "FoodOn ingredients"
+    },
+    {
+      "annotations_file": "data/splits/annotated/annotated_blind_reviewed_annotation/foodkg_food.csv",
+      "annotations_sha256": "b40aec0fc93774ac079f9efbb3ee8bdddf0f0de01311925d327cad5239c5c375",
+      "excluded_consensus_sources": 0,
+      "excluded_consensus_subjects": [],
+      "gold_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/foodkg/foodkg_food_recipe_reviewed.csv",
+      "gold_sha256": "68df326f8c662694ccdc8d81ec688c8b6c71518913f9022a26c13a3fe7b2d55c",
+      "population_sources": 102,
+      "sample_file": "data/agreement/blind/foodkg_food.csv",
+      "sample_sha256": "d5afcce51bd57854962e5df844c845fbefa2a0ff15d40263976eb96d096a57cb",
+      "sampled_sources": 50,
+      "task": "FoodKG foods"
+    },
+    {
+      "annotations_file": "data/splits/annotated/annotated_blind_reviewed_annotation/foodkg_ingredient.csv",
+      "annotations_sha256": "92a938235c650f653db47a64dec6ff7b3fde8e829e03314b872187aa4812fbaa",
+      "excluded_consensus_sources": 0,
+      "excluded_consensus_subjects": [],
+      "gold_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/foodkg/foodkg_ingredient_reviewed.csv",
+      "gold_sha256": "f2311802b79e36d354aa1c04e454bc6702c40ee8b14ff944971ace704627c535",
+      "population_sources": 921,
+      "sample_file": "data/agreement/blind/foodkg_ingredient.csv",
+      "sample_sha256": "18377c3560ba55b201950f61c8e109d3925737c1cbd147c723a963a0abd208d2",
+      "sampled_sources": 150,
+      "task": "FoodKG ingredients"
+    },
+    {
+      "annotations_file": "data/splits/annotated/annotated_blind_reviewed_annotation/fdc_component.csv",
+      "annotations_sha256": "86990e015e10edaa0c378e7d989d23ba783d4917ad3eb1012e4007ec18dac49c",
+      "excluded_consensus_sources": 6,
+      "excluded_consensus_subjects": [
+        "http://orkg.org/orkg/resource/R715469",
+        "http://orkg.org/orkg/resource/R710072",
+        "http://orkg.org/orkg/resource/R715451",
+        "http://orkg.org/orkg/resource/R715443",
+        "http://orkg.org/orkg/resource/R713224",
+        "http://orkg.org/orkg/resource/R710091"
+      ],
+      "gold_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/fdc/fdc_component_reviewed.csv",
+      "gold_sha256": "9b4850d203ef4af3fab9b37efc6f0b416d711348906ccf92f21aa855d853ccee",
+      "population_sources": 171,
+      "sample_file": "data/agreement/blind/fdc_component.csv",
+      "sample_sha256": "fc0e6524a9a7c4ed87adaa0add843ec90c1b8179cb9757cc351785a9c24c32cb",
+      "sampled_sources": 44,
+      "task": "FDC components"
+    },
+    {
+      "annotations_file": "data/splits/annotated/annotated_blind_reviewed_annotation/chebi_component.csv",
+      "annotations_sha256": "35cd9b719f86455994ae3ef76b318cf0c589469964b5ea3f3d8a8ae2001e0a71",
+      "excluded_consensus_sources": 5,
+      "excluded_consensus_subjects": [
+        "http://orkg.org/orkg/resource/R715465",
+        "http://orkg.org/orkg/resource/R715443",
+        "http://orkg.org/orkg/resource/R710091",
+        "http://orkg.org/orkg/resource/R723767",
+        "http://orkg.org/orkg/resource/R708708"
+      ],
+      "gold_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/chebi/chebi_component_reviewed.csv",
+      "gold_sha256": "261e63ad13d1cdc396b96b2067c026afd173a6723f233677575a77cca60cf61e",
+      "population_sources": 141,
+      "sample_file": "data/agreement/blind/chebi_component.csv",
+      "sample_sha256": "900d30ad709b1437495e691d751eb9af9d212ed492a1ba3fd9c91a90d7365545",
+      "sampled_sources": 45,
+      "task": "ChEBI components"
+    },
+    {
+      "annotations_file": "data/splits/annotated/annotated_blind_reviewed_annotation/ncit_component.csv",
+      "annotations_sha256": "f6e5fc819aadc7f65bb4ff1188efe3d6f61dfda94dda2fa23f08bc7774ba7dc2",
+      "excluded_consensus_sources": 5,
+      "excluded_consensus_subjects": [
+        "http://orkg.org/orkg/resource/R715443",
+        "http://orkg.org/orkg/resource/R710091",
+        "http://orkg.org/orkg/resource/R708708",
+        "http://orkg.org/orkg/resource/R708711",
+        "http://orkg.org/orkg/resource/R710065"
+      ],
+      "gold_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/ncit/ncit_component_reviewed.csv",
+      "gold_sha256": "3d200f989be3b1250cf1175f9720ff7edca258cc9078e854687bf5fba0671869",
+      "population_sources": 152,
+      "sample_file": "data/agreement/blind/ncit_component.csv",
+      "sample_sha256": "7e5c745eb4111632ae021955d637f49b38dfe1de1908d8b4b51cf7456e3219b4",
+      "sampled_sources": 45,
+      "task": "NCIT components"
+    }
+  ],
+  "sample_dir": "data/agreement/blind",
+  "sample_manifest": "data/agreement/manifest.json",
+  "sample_manifest_sha256": "3e0b8580585d77ddb1bc03a24138d0c9bc96a3e199a58f00a7c228078d42b6c8",
+  "schema_version": 2,
+  "seed": 42,
+  "tasks": [
+    {
+      "confidence_intervals_95": {
+        "binary_cohen_kappa": [
+          0.05208120627209882,
+          0.3696930111038556
+        ],
+        "binary_gwet_ac1": [
+          0.8133903132898512,
+          0.9822449824443048
+        ],
+        "binary_match_agreement": [
+          0.8421416234887737,
+          0.9827288428324699
+        ],
+        "exact_target_agreement": [
+          0.8421416234887737,
+          0.9827288428324699
+        ],
+        "relation_agreement_on_same_target": [
+          1.0,
+          1.0
+        ],
+        "relation_cohen_kappa_on_same_target": null
+      },
+      "first_match_sources": 49,
+      "metrics": {
+        "binary_cohen_kappa": 0.1073405730363231,
+        "binary_gwet_ac1": 0.9137097944909222,
+        "binary_match_agreement": 0.921070811744387,
+        "exact_target_agreement": 0.921070811744387,
+        "first_match_prevalence": 0.9948186528497409,
+        "relation_agreement_on_same_target": 1.0,
+        "relation_cohen_kappa_on_same_target": null,
+        "second_match_prevalence": 0.9158894645941279
+      },
+      "represented_population_sources": 193.0,
+      "sampled_sources": 50,
+      "scope": "FoodOn foods",
+      "second_match_sources": 45,
+      "target_disagreements": 4
+    },
+    {
+      "confidence_intervals_95": {
+        "binary_cohen_kappa": [
+          0.08640258619985917,
+          0.2985993587835593
+        ],
+        "binary_gwet_ac1": [
+          0.8601267064318537,
+          0.968650854912941
+        ],
+        "binary_match_agreement": [
+          0.877792410496537,
+          0.9699785386791532
+        ],
+        "exact_target_agreement": [
+          0.877792410496537,
+          0.9699785386791532
+        ],
+        "relation_agreement_on_same_target": [
+          1.0,
+          1.0
+        ],
+        "relation_cohen_kappa_on_same_target": null
+      },
+      "first_match_sources": 99,
+      "metrics": {
+        "binary_cohen_kappa": 0.14702748091380385,
+        "binary_gwet_ac1": 0.9227740009165345,
+        "binary_match_agreement": 0.9290069261535461,
+        "exact_target_agreement": 0.9290069261535461,
+        "first_match_prevalence": 0.9933665008291874,
+        "relation_agreement_on_same_target": 1.0,
+        "relation_cohen_kappa_on_same_target": null,
+        "second_match_prevalence": 0.9223734269827335
+      },
+      "represented_population_sources": 603.0,
+      "sampled_sources": 100,
+      "scope": "FoodOn ingredients",
+      "second_match_sources": 92,
+      "target_disagreements": 7
+    },
+    {
+      "confidence_intervals_95": {
+        "binary_cohen_kappa": [
+          0.13106159895150715,
+          0.13106159895150715
+        ],
+        "binary_gwet_ac1": [
+          0.06157112526539274,
+          0.06157112526539274
+        ],
+        "binary_match_agreement": [
+          0.49019607843137253,
+          0.49019607843137253
+        ],
+        "exact_target_agreement": [
+          0.49019607843137253,
+          0.49019607843137253
+        ],
+        "relation_agreement_on_same_target": [
+          1.0,
+          1.0
+        ],
+        "relation_cohen_kappa_on_same_target": null
+      },
+      "first_match_sources": 44,
+      "metrics": {
+        "binary_cohen_kappa": 0.13106159895150715,
+        "binary_gwet_ac1": 0.06157112526539274,
+        "binary_match_agreement": 0.49019607843137253,
+        "exact_target_agreement": 0.49019607843137253,
+        "first_match_prevalence": 0.9019607843137255,
+        "relation_agreement_on_same_target": 1.0,
+        "relation_cohen_kappa_on_same_target": null,
+        "second_match_prevalence": 0.39215686274509803
+      },
+      "represented_population_sources": 102.0,
+      "sampled_sources": 50,
+      "scope": "FoodKG foods",
+      "second_match_sources": 20,
+      "target_disagreements": 24
+    },
+    {
+      "confidence_intervals_95": {
+        "binary_cohen_kappa": [
+          1.0,
+          1.0
+        ],
+        "binary_gwet_ac1": [
+          1.0,
+          1.0
+        ],
+        "binary_match_agreement": [
+          1.0,
+          1.0
+        ],
+        "exact_target_agreement": [
+          0.6416938110749185,
+          0.6416938110749185
+        ],
+        "relation_agreement_on_same_target": [
+          0.03589871730801266,
+          0.16752734743739242
+        ],
+        "relation_cohen_kappa_on_same_target": [
+          3.598633270423766e-17,
+          1.6670563009000168e-16
+        ]
+      },
+      "first_match_sources": 137,
+      "metrics": {
+        "binary_cohen_kappa": 1.0,
+        "binary_gwet_ac1": 1.0,
+        "binary_match_agreement": 1.0,
+        "exact_target_agreement": 0.6416938110749185,
+        "first_match_prevalence": 0.9250814332247557,
+        "relation_agreement_on_same_target": 0.0957299128213671,
+        "relation_cohen_kappa_on_same_target": 1.3812254993419556e-16,
+        "second_match_prevalence": 0.9250814332247557
+      },
+      "represented_population_sources": 921.0,
+      "sampled_sources": 150,
+      "scope": "FoodKG ingredients",
+      "second_match_sources": 137,
+      "target_disagreements": 53
+    },
+    {
+      "confidence_intervals_95": {
+        "binary_cohen_kappa": [
+          0.0,
+          0.0
+        ],
+        "binary_gwet_ac1": [
+          0.920714130571771,
+          1.0
+        ],
+        "binary_match_agreement": [
+          0.9263392857142857,
+          1.0
+        ],
+        "exact_target_agreement": [
+          0.9263392857142857,
+          1.0
+        ],
+        "relation_agreement_on_same_target": [
+          0.8491530384961282,
+          0.9702380952380952
+        ],
+        "relation_cohen_kappa_on_same_target": [
+          0.39250182777005976,
+          0.8965636770021483
+        ]
+      },
+      "first_match_sources": 44,
+      "metrics": {
+        "binary_cohen_kappa": 0.0,
+        "binary_gwet_ac1": 0.974836151585634,
+        "binary_match_agreement": 0.9754464285714286,
+        "exact_target_agreement": 0.9754464285714286,
+        "first_match_prevalence": 1.0,
+        "relation_agreement_on_same_target": 0.9210179599195618,
+        "relation_cohen_kappa_on_same_target": 0.7022304815528784,
+        "second_match_prevalence": 0.9754464285714286
+      },
+      "represented_population_sources": 168.0,
+      "sampled_sources": 44,
+      "scope": "FDC components",
+      "second_match_sources": 43,
+      "target_disagreements": 1
+    },
+    {
+      "confidence_intervals_95": {
+        "binary_cohen_kappa": [
+          1.0,
+          1.0
+        ],
+        "binary_gwet_ac1": [
+          1.0,
+          1.0
+        ],
+        "binary_match_agreement": [
+          1.0,
+          1.0
+        ],
+        "exact_target_agreement": [
+          1.0,
+          1.0
+        ],
+        "relation_agreement_on_same_target": [
+          1.0,
+          1.0
+        ],
+        "relation_cohen_kappa_on_same_target": null
+      },
+      "first_match_sources": 43,
+      "metrics": {
+        "binary_cohen_kappa": 1.0,
+        "binary_gwet_ac1": 1.0,
+        "binary_match_agreement": 1.0,
+        "exact_target_agreement": 1.0,
+        "first_match_prevalence": 0.9568345323741008,
+        "relation_agreement_on_same_target": 1.0,
+        "relation_cohen_kappa_on_same_target": null,
+        "second_match_prevalence": 0.9568345323741008
+      },
+      "represented_population_sources": 139.0,
+      "sampled_sources": 45,
+      "scope": "ChEBI components",
+      "second_match_sources": 43,
+      "target_disagreements": 0
+    },
+    {
+      "confidence_intervals_95": {
+        "binary_cohen_kappa": [
+          0.7600199567603524,
+          1.0
+        ],
+        "binary_gwet_ac1": [
+          0.9054115632053876,
+          1.0
+        ],
+        "binary_match_agreement": [
+          0.9319965126416739,
+          1.0
+        ],
+        "exact_target_agreement": [
+          0.8866608544027899,
+          1.0
+        ],
+        "relation_agreement_on_same_target": [
+          1.0,
+          1.0
+        ],
+        "relation_cohen_kappa_on_same_target": null
+      },
+      "first_match_sources": 38,
+      "metrics": {
+        "binary_cohen_kappa": 0.9094332517416683,
+        "binary_gwet_ac1": 0.9697749489441706,
+        "binary_match_agreement": 0.977332170880558,
+        "exact_target_agreement": 0.9546643417611159,
+        "first_match_prevalence": 0.8648648648648649,
+        "relation_agreement_on_same_target": 1.0,
+        "relation_cohen_kappa_on_same_target": null,
+        "second_match_prevalence": 0.8421970357454229
+      },
+      "represented_population_sources": 148.0,
+      "sampled_sources": 45,
+      "scope": "NCIT components",
+      "second_match_sources": 37,
+      "target_disagreements": 2
+    }
+  ],
+  "weighting": "inverse stratum sampling fraction within each task"
+}

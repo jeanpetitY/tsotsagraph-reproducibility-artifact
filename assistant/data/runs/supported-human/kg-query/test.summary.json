@@ -1,0 +1,137 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "benchmark": {
+    "file": "supported.test.jsonl",
+    "sha256": "16730fa48cd9caba306a00b3c77b2b2d69180cc1a4831ef925a05da73e275668",
+    "question_count": 100
+  },
+  "protocol": {
+    "condition": "kg_query_only",
+    "prediction_input": [
+      "natural_language_question"
+    ],
+    "gold_sparql_exposed_to_system": false,
+    "gold_metadata_used_only_for_scoring": true
+  },
+  "overall": {
+    "question_count": 100,
+    "answered_count": 47,
+    "coverage": 0.47,
+    "answer_accuracy": 0.47,
+    "conditional_answer_accuracy": 1.0,
+    "macro_answer_precision": 0.47,
+    "macro_answer_recall": 0.47,
+    "macro_answer_f1": 0.47,
+    "entity_linking_accuracy": 0.47,
+    "category_accuracy": 0.51,
+    "evidence_coverage": 0.47,
+    "provenance_completeness": 0.45,
+    "abstention_reasons": {
+      "component_not_resolved": 2,
+      "no_graph_answer": 2,
+      "unsupported_question_type": 49
+    }
+  },
+  "by_category": {
+    "food_composition": {
+      "question_count": 20,
+      "answered_count": 8,
+      "coverage": 0.4,
+      "answer_accuracy": 0.4,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 0.4,
+      "macro_answer_recall": 0.4,
+      "macro_answer_f1": 0.4,
+      "entity_linking_accuracy": 0.4,
+      "category_accuracy": 0.4,
+      "evidence_coverage": 0.4,
+      "provenance_completeness": 0.4,
+      "abstention_reasons": {
+        "unsupported_question_type": 12
+      }
+    },
+    "geographic_provenance": {
+      "question_count": 20,
+      "answered_count": 4,
+      "coverage": 0.2,
+      "answer_accuracy": 0.2,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 0.2,
+      "macro_answer_recall": 0.2,
+      "macro_answer_f1": 0.2,
+      "entity_linking_accuracy": 0.1,
+      "category_accuracy": 0.2,
+      "evidence_coverage": 0.2,
+      "provenance_completeness": 0.1,
+      "abstention_reasons": {
+        "unsupported_question_type": 16
+      }
+    },
+    "ingredient_relation": {
+      "question_count": 20,
+      "answered_count": 14,
+      "coverage": 0.7,
+      "answer_accuracy": 0.7,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 0.7,
+      "macro_answer_recall": 0.7,
+      "macro_answer_f1": 0.7,
+      "entity_linking_accuracy": 0.7,
+      "category_accuracy": 0.8,
+      "evidence_coverage": 0.7,
+      "provenance_completeness": 0.7,
+      "abstention_reasons": {
+        "no_graph_answer": 2,
+        "unsupported_question_type": 4
+      }
+    },
+    "nutrient_comparison": {
+      "question_count": 20,
+      "answered_count": 10,
+      "coverage": 0.5,
+      "answer_accuracy": 0.5,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 0.5,
+      "macro_answer_recall": 0.5,
+      "macro_answer_f1": 0.5,
+      "entity_linking_accuracy": 0.55,
+      "category_accuracy": 0.55,
+      "evidence_coverage": 0.5,
+      "provenance_completeness": 0.5,
+      "abstention_reasons": {
+        "component_not_resolved": 1,
+        "unsupported_question_type": 9
+      }
+    },
+    "nutrient_lookup": {
+      "question_count": 20,
+      "answered_count": 11,
+      "coverage": 0.55,
+      "answer_accuracy": 0.55,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 0.55,
+      "macro_answer_recall": 0.55,
+      "macro_answer_f1": 0.55,
+      "entity_linking_accuracy": 0.6,
+      "category_accuracy": 0.6,
+      "evidence_coverage": 0.55,
+      "provenance_completeness": 0.55,
+      "abstention_reasons": {
+        "component_not_resolved": 1,
+        "unsupported_question_type": 8
+      }
+    }
+  },
+  "files": {
+    "predictions": "test.predictions.jsonl",
+    "summary": "test.summary.json",
+    "predictions_sha256": "e76118536baa4856e0b585ef0bc0230dc75292bca8ec58ee58ae92f144000223"
+  }
+}

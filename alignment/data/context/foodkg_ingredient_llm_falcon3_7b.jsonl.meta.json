@@ -1,0 +1,10 @@
+{
+  "endpoint": "http://localhost:8765/v1/chat/completions",
+  "input_sha256": "5649f454ad6aa6953c28e461dd36bd128bddf3689f5b2b4dc45efe1479818e48",
+  "max_tokens": 128,
+  "model": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--tiiuae--Falcon3-7B-Instruct/snapshots/1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+  "prompt_version": "label-alias-choice-v1",
+  "schema_version": 1,
+  "seed": 42,
+  "temperature": 0.0
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-09-15T16:19:28.139547+00:00",
+  "input_file": "alignment/data/agreement/evaluation/disagreements.csv",
+  "input_sha256": "c0181cc0766d20abc258ec57a011600cb0cd5efee6f01d6a6d6763e0c5cf14c2",
+  "output_file": "alignment/data/agreement/evaluation/adjudicated_disagreements.csv",
+  "output_sha256": "12cfeb079c8a2733673b05262e0db26d3e0a856ebe6966b5e041770787c4c4b7",
+  "adjudicated_rows": 171,
+  "target_disagreements": 91,
+  "relation_disagreements": 80,
+  "decision_basis": {
+    "expert_override": 1,
+    "first": 165,
+    "new_no_match": 1,
+    "second": 4
+  },
+  "pending_adjudications": 0,
+  "policy": {
+    "FoodOn": "Use rdf:type for semantically matching FoodOn classes; reject lexical false positives.",
+    "FoodKG recipes": "Use skos:closeMatch because recipe targets are narrower than generic TSOTSA foods.",
+    "FoodKG ingredients": "Prefer curated ingredient individuals; use closeMatch for lexical ingredientname nodes.",
+    "FDC": "Use exactMatch for equivalent nutrient records and closeMatch when the FDC nutrient is more specific.",
+    "NCIT": "Use rdf:type with active biochemical classes and reject deprecated or measurement concepts."
+  }
+}

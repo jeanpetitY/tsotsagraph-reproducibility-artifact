@@ -1,0 +1,137 @@
+{
+  "protocol": "independent-external-question-authoring-v1",
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "inputs": [
+    {
+      "author_code": "author-a",
+      "file": "author-a.csv",
+      "sha256": "8e7c0865df4273ce3f0ed6c88c6ea9f14e9cc2d69f3d85b3a5686da3cc9cdb16",
+      "submitted_rows": 150,
+      "question_column": "question",
+      "question_id_column": "id"
+    },
+    {
+      "author_code": "author-b",
+      "file": "author-b.csv",
+      "sha256": "1575b374fc4f3713dff6629921d595f93e4f54af7b7f9da2d0eb5e19dfb753be",
+      "submitted_rows": 150,
+      "question_column": "Question",
+      "question_id_column": "Number"
+    }
+  ],
+  "counts": {
+    "retained_questions": 300,
+    "retained_by_author": {
+      "author-a": 150,
+      "author-b": 150
+    },
+    "exact_duplicates_removed": 0,
+    "near_duplicates_flagged": 5,
+    "quality_warnings": 13
+  },
+  "quality_warnings": [
+    {
+      "question_id": "external.34003a1e00e0657d",
+      "author_code": "author-a",
+      "source_row": 30,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.5617d9e80697f82d",
+      "author_code": "author-a",
+      "source_row": 32,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.9141d0ad61344b7a",
+      "author_code": "author-a",
+      "source_row": 34,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.9b439a577c314f6a",
+      "author_code": "author-a",
+      "source_row": 37,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.6018fed16e1bed72",
+      "author_code": "author-a",
+      "source_row": 46,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.5e17d809d15fefcd",
+      "author_code": "author-a",
+      "source_row": 52,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.3940ac5d268e6a5f",
+      "author_code": "author-a",
+      "source_row": 56,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.ef71d5c6bb938a98",
+      "author_code": "author-a",
+      "source_row": 58,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.a4af55d0c728d883",
+      "author_code": "author-a",
+      "source_row": 60,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.865e03b878ae4b91",
+      "author_code": "author-a",
+      "source_row": 64,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.dd72f07a5444e775",
+      "author_code": "author-a",
+      "source_row": 74,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.5ef8c349f01768a9",
+      "author_code": "author-a",
+      "source_row": 76,
+      "issue": "very_short_question"
+    },
+    {
+      "question_id": "external.108e91da941622a7",
+      "author_code": "author-a",
+      "source_row": 81,
+      "issue": "very_short_question"
+    }
+  ],
+  "near_duplicate_threshold": 0.92,
+  "outputs": {
+    "questions": {
+      "file": "external-questions.jsonl",
+      "size_bytes": 70399,
+      "sha256": "748994dd1e3874df8a7a50dc44d75438b8ebcf3f51e61e4a271dab059a414da6"
+    },
+    "gold_annotation": {
+      "file": "external-gold-annotation.csv",
+      "size_bytes": 32548,
+      "sha256": "2c086f87ba3310ded9e6cc1d1f55e41b29730c36a64ae7a643421c8adfb064d8"
+    },
+    "duplicates": {
+      "file": "external-duplicates.csv",
+      "size_bytes": 865,
+      "sha256": "07cb2a19d2b96ce5474d1ef8f062de15a0b12e789d7a79ff52edd1540e1da1af"
+    }
+  }
+}

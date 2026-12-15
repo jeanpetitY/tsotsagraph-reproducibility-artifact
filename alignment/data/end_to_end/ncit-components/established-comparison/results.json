@@ -1,0 +1,276 @@
+{
+  "common_protocol": "One prediction per TSOTSA source; abstention is permitted. Precision, recall, F1, coverage, and top-one accuracy use the same frozen gold.",
+  "gold_positive_count": 93,
+  "not_executed": [
+    {
+      "reason": "PARIS requires populated relational knowledge graphs to estimate instance, relation, and class equivalences. The reversible benchmark proxy contains class declarations and annotations only, while the original task predicts rdf:type from TSOTSA individuals to NCIt classes; coercing it into PARIS would evaluate a different task.",
+      "system": "PARIS"
+    },
+    {
+      "reason": "A feasibility run generated 3,506,082 positive and 14,024,544 negative intra-ontology examples before fine-tuning. Three default epochs would process more than 52 million examples for 110 test sources, so the run was stopped before training and no metric is reported. BERTMapLt is reported instead.",
+      "system": "BERTMap full"
+    }
+  ],
+  "paired_against_proposed_on_gold_positive_sources": [
+    {
+      "accuracy_delta": 0.21505376344086022,
+      "baseline": "OntoAligner fuzzy",
+      "baseline_correct": 50,
+      "mcnemar_exact_two_sided_p": 0.0011932429624721408,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 28,
+      "proposed_regressions": 8
+    },
+    {
+      "accuracy_delta": 0.43010752688172044,
+      "baseline": "OntoAligner TF-IDF",
+      "baseline_correct": 30,
+      "mcnemar_exact_two_sided_p": 1.5138326148189662e-09,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 44,
+      "proposed_regressions": 4
+    },
+    {
+      "accuracy_delta": 0.17204301075268819,
+      "baseline": "OntoAligner SBERT",
+      "baseline_correct": 54,
+      "mcnemar_exact_two_sided_p": 0.011330984183587134,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 26,
+      "proposed_regressions": 10
+    },
+    {
+      "accuracy_delta": 0.20430107526881722,
+      "baseline": "OLaLa + Qwen3-8B",
+      "baseline_correct": 51,
+      "mcnemar_exact_two_sided_p": 0.0025632079923525453,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 28,
+      "proposed_regressions": 9
+    },
+    {
+      "accuracy_delta": 0.41935483870967744,
+      "baseline": "LogMap 4.0",
+      "baseline_correct": 31,
+      "mcnemar_exact_two_sided_p": 1.8323628836469652e-08,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 45,
+      "proposed_regressions": 6
+    },
+    {
+      "accuracy_delta": 0.41935483870967744,
+      "baseline": "BERTMapLt 0.9.3",
+      "baseline_correct": 31,
+      "mcnemar_exact_two_sided_p": 2.781192165457469e-09,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 43,
+      "proposed_regressions": 4
+    }
+  ],
+  "paired_against_qwen_context_on_gold_positive_sources": [
+    {
+      "accuracy_delta": 0.21505376344086022,
+      "baseline": "OntoAligner fuzzy",
+      "baseline_correct": 50,
+      "mcnemar_exact_two_sided_p": 0.0011932429624721408,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 28,
+      "proposed_regressions": 8
+    },
+    {
+      "accuracy_delta": 0.43010752688172044,
+      "baseline": "OntoAligner TF-IDF",
+      "baseline_correct": 30,
+      "mcnemar_exact_two_sided_p": 1.5138326148189662e-09,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 44,
+      "proposed_regressions": 4
+    },
+    {
+      "accuracy_delta": 0.17204301075268819,
+      "baseline": "OntoAligner SBERT",
+      "baseline_correct": 54,
+      "mcnemar_exact_two_sided_p": 0.011330984183587134,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 26,
+      "proposed_regressions": 10
+    },
+    {
+      "accuracy_delta": 0.20430107526881722,
+      "baseline": "OLaLa + Qwen3-8B",
+      "baseline_correct": 51,
+      "mcnemar_exact_two_sided_p": 0.0025632079923525453,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 28,
+      "proposed_regressions": 9
+    },
+    {
+      "accuracy_delta": 0.41935483870967744,
+      "baseline": "LogMap 4.0",
+      "baseline_correct": 31,
+      "mcnemar_exact_two_sided_p": 1.8323628836469652e-08,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 45,
+      "proposed_regressions": 6
+    },
+    {
+      "accuracy_delta": 0.41935483870967744,
+      "baseline": "BERTMapLt 0.9.3",
+      "baseline_correct": 31,
+      "mcnemar_exact_two_sided_p": 2.781192165457469e-09,
+      "n": 93,
+      "proposed_correct": 70,
+      "proposed_corrections": 43,
+      "proposed_regressions": 4
+    }
+  ],
+  "results": [
+    {
+      "candidate_recall_at_k": 1.0,
+      "candidate_scope": "candidate-constrained",
+      "coverage": 0.9545,
+      "f1": 0.3333,
+      "family": "internal comparator",
+      "precision": 0.3143,
+      "recall": 0.3548,
+      "report": "ncit_component_lexical_test.json",
+      "system": "Lexical",
+      "top1_accuracy": 0.3548
+    },
+    {
+      "candidate_recall_at_k": 1.0,
+      "candidate_scope": "candidate-constrained",
+      "coverage": 0.5545,
+      "f1": 0.5065,
+      "family": "internal comparator",
+      "precision": 0.6393,
+      "recall": 0.4194,
+      "report": "ncit_component_embedding_test.json",
+      "system": "Embedding",
+      "top1_accuracy": 0.5806
+    },
+    {
+      "candidate_recall_at_k": 1.0,
+      "candidate_scope": "candidate-constrained",
+      "coverage": 0.8545,
+      "f1": 0.6631,
+      "family": "internal comparator",
+      "precision": 0.6596,
+      "recall": 0.6667,
+      "report": "ncit_component_llm_qwen3_8b_test.json",
+      "system": "Qwen3-8B label-only",
+      "top1_accuracy": 0.6667
+    },
+    {
+      "candidate_recall_at_k": 1.0,
+      "candidate_scope": "candidate-constrained",
+      "coverage": 0.9091,
+      "f1": 0.8187,
+      "family": "internal comparator",
+      "precision": 0.79,
+      "recall": 0.8495,
+      "report": "ncit_component_llm_context_qwen3_8b_test.json",
+      "system": "Qwen3-8B + context",
+      "top1_accuracy": 0.8495
+    },
+    {
+      "candidate_recall_at_k": 0.5376344086021505,
+      "candidate_scope": "complete target vocabulary",
+      "coverage": 1.0,
+      "f1": 0.4926108374384236,
+      "family": "established matcher",
+      "precision": 0.45454545454545453,
+      "recall": 0.5376344086021505,
+      "report": "ontoaligner-fuzzy/evaluation.json",
+      "system": "OntoAligner fuzzy",
+      "top1_accuracy": 0.45454545454545453
+    },
+    {
+      "candidate_recall_at_k": 0.6129032258064516,
+      "candidate_scope": "complete target vocabulary",
+      "coverage": 1.0,
+      "f1": 0.2955665024630542,
+      "family": "established matcher",
+      "precision": 0.2727272727272727,
+      "recall": 0.3225806451612903,
+      "report": "ontoaligner-tfidf/evaluation.json",
+      "system": "OntoAligner TF-IDF",
+      "top1_accuracy": 0.2727272727272727
+    },
+    {
+      "candidate_recall_at_k": 0.8602150537634409,
+      "candidate_scope": "complete target vocabulary",
+      "coverage": 1.0,
+      "f1": 0.5320197044334976,
+      "family": "established matcher",
+      "precision": 0.4909090909090909,
+      "recall": 0.5806451612903226,
+      "report": "ontoaligner-sbert-minilm/evaluation.json",
+      "system": "OntoAligner SBERT",
+      "top1_accuracy": 0.4909090909090909
+    },
+    {
+      "candidate_recall_at_k": 0.978494623655914,
+      "candidate_scope": "complete target vocabulary",
+      "coverage": 1.0,
+      "f1": 0.5024630541871921,
+      "family": "established matcher",
+      "precision": 0.4636363636363636,
+      "recall": 0.5483870967741935,
+      "report": "ontoaligner-olala-qwen3-8b/evaluation.json",
+      "system": "OLaLa + Qwen3-8B",
+      "top1_accuracy": 0.4636363636363636
+    },
+    {
+      "candidate_recall_at_k": 0.4731182795698925,
+      "candidate_scope": "complete target vocabulary",
+      "coverage": 0.6818181818181818,
+      "f1": 0.36904761904761907,
+      "family": "established matcher",
+      "precision": 0.41333333333333333,
+      "recall": 0.3333333333333333,
+      "report": "logmap-4.0/evaluation.json",
+      "system": "LogMap 4.0",
+      "top1_accuracy": 0.2818181818181818
+    },
+    {
+      "candidate_recall_at_k": 0.6021505376344086,
+      "candidate_scope": "complete target vocabulary",
+      "coverage": 0.6636363636363637,
+      "f1": 0.37349397590361444,
+      "family": "established matcher",
+      "precision": 0.4246575342465753,
+      "recall": 0.3333333333333333,
+      "report": "bertmaplt-0.9.3/evaluation.json",
+      "system": "BERTMapLt 0.9.3",
+      "top1_accuracy": 0.2818181818181818
+    },
+    {
+      "candidate_recall_at_k": 0.9355,
+      "candidate_scope": "complete target vocabulary",
+      "coverage": 0.9545,
+      "f1": 0.7071,
+      "family": "proposed method",
+      "precision": 0.6667,
+      "recall": 0.7527,
+      "report": "${ARTIFACT_ROOT}/alignment/data/end_to_end/ncit-components/ncit_context_qwen3_8b_evaluation.json",
+      "system": "Qwen3-8B-context-full-vocabulary",
+      "top1_accuracy": 0.7527
+    }
+  ],
+  "schema_version": 1,
+  "scope_warning": "The proposed pipeline and established matchers search the same complete 209,910-concept NCIt snapshot. Relevance judgments were originally constructed from a lexical pool, so novel outputs still require a method-blind pooled audit before an unqualified superiority claim.",
+  "source_count": 110,
+  "task": "NCIt food-component test partition"
+}

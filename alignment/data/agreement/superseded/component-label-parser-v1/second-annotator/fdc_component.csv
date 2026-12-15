@@ -1,0 +1,75 @@
+item_id,task,subject_iri,subject_label,subject_kind,target_iri,target_label,annotator_status,annotator_relation,annotator_note
+e9197a40800efb19,FDC components,http://orkg.org/orkg/resource/R203197,cholesterol,component,https://tsotsa.org/usda/fdc/nutrient/1253,Cholesterol,accepted,skos:exactMatch,
+245ec62a2f75f42b,FDC components,http://orkg.org/orkg/resource/R203178,retinol,component,https://tsotsa.org/usda/fdc/nutrient/1105,Retinol,accepted,skos:exactMatch,
+68cf107fe19daa6e,FDC components,http://orkg.org/orkg/resource/R204341,Isoleucine,component,https://tsotsa.org/usda/fdc/nutrient/1212,Isoleucine,accepted,skos:exactMatch,
+3ab215e9b79f8459,FDC components,http://orkg.org/orkg/resource/R204349,Valine,component,https://tsotsa.org/usda/fdc/nutrient/1219,Valine,accepted,skos:exactMatch,
+d44f78c56f56aa31,FDC components,http://orkg.org/orkg/resource/R713212,Calcium,component,https://tsotsa.org/usda/fdc/nutrient/1087,"Calcium, Ca",accepted,skos:exactMatch,"Generic calcium maps to the general calcium nutrient, not added/intrinsic subclasses."
+68c0176161cb334d,FDC components,http://orkg.org/orkg/resource/R713212,Calcium,component,https://tsotsa.org/usda/fdc/nutrient/1237,"Calcium, added",rejected,,
+c3d17337ca70c64c,FDC components,http://orkg.org/orkg/resource/R713212,Calcium,component,https://tsotsa.org/usda/fdc/nutrient/1239,"Calcium, intrinsic",rejected,,
+533c0d9af2b11841,FDC components,http://orkg.org/orkg/resource/R203159,water,component,https://tsotsa.org/usda/fdc/nutrient/1051,Water,accepted,skos:exactMatch,
+8f243a9fb71cb2d1,FDC components,http://orkg.org/orkg/resource/R204340,Threonine,component,https://tsotsa.org/usda/fdc/nutrient/1211,Threonine,accepted,skos:exactMatch,
+761f288d16de32c5,FDC components,http://orkg.org/orkg/resource/R693143,Iron,component,https://tsotsa.org/usda/fdc/nutrient/1089,"Iron, Fe",accepted,skos:exactMatch,"Generic iron maps to the general iron nutrient, not heme/non-heme or added/intrinsic forms."
+5706c0f88c7036f9,FDC components,http://orkg.org/orkg/resource/R693143,Iron,component,https://tsotsa.org/usda/fdc/nutrient/1141,"Iron, heme",rejected,,
+3e8c76aab553d8c9,FDC components,http://orkg.org/orkg/resource/R693143,Iron,component,https://tsotsa.org/usda/fdc/nutrient/1142,"Iron, non-heme",rejected,,
+09c9ad0a13cc272d,FDC components,http://orkg.org/orkg/resource/R693143,Iron,component,https://tsotsa.org/usda/fdc/nutrient/1238,"Iron, added",rejected,,
+86d70282886418f2,FDC components,http://orkg.org/orkg/resource/R693143,Iron,component,https://tsotsa.org/usda/fdc/nutrient/1240,"Iron, intrinsic",rejected,,
+2ed2fec547afdf2c,FDC components,http://orkg.org/orkg/resource/R713290,Riboflavin,component,https://tsotsa.org/usda/fdc/nutrient/1166,Riboflavin,accepted,skos:exactMatch,"Generic riboflavin maps to the general nutrient, not added/intrinsic forms."
+bf80c590594e65dc,FDC components,http://orkg.org/orkg/resource/R713290,Riboflavin,component,https://tsotsa.org/usda/fdc/nutrient/1244,"Riboflavin, added",rejected,,
+5f3e9beedd049a68,FDC components,http://orkg.org/orkg/resource/R713290,Riboflavin,component,https://tsotsa.org/usda/fdc/nutrient/1250,"Riboflavin, intrinsic",rejected,,
+e2da4df0b6d75cf2,FDC components,http://orkg.org/orkg/resource/R737277,Phosphore,component,https://tsotsa.org/usda/fdc/nutrient/1091,"Phosphorus, P",accepted,skos:exactMatch,Spelling/language variant.
+d0e9b36cef389d23,FDC components,http://orkg.org/orkg/resource/R708208,Proteins,component,https://tsotsa.org/usda/fdc/nutrient/1003,Protein,accepted,skos:exactMatch,
+ad66b5ee294902af,FDC components,http://orkg.org/orkg/resource/R204357,Serine,component,https://tsotsa.org/usda/fdc/nutrient/1227,Serine,accepted,skos:exactMatch,
+e329bf44f3a557e2,FDC components,http://orkg.org/orkg/resource/R203169,calcium,component,https://tsotsa.org/usda/fdc/nutrient/1087,"Calcium, Ca",accepted,skos:exactMatch,"Generic calcium maps to the general calcium nutrient, not added/intrinsic subclasses."
+cb47e98e64f774fd,FDC components,http://orkg.org/orkg/resource/R203169,calcium,component,https://tsotsa.org/usda/fdc/nutrient/1237,"Calcium, added",rejected,,
+65e141f3eaea808f,FDC components,http://orkg.org/orkg/resource/R203169,calcium,component,https://tsotsa.org/usda/fdc/nutrient/1239,"Calcium, intrinsic",rejected,,
+eb92ff6b5ea1f53b,FDC components,http://orkg.org/orkg/resource/R737034,Fat,component,https://tsotsa.org/usda/fdc/nutrient/1004,Total lipid (fat),accepted,skos:exactMatch,
+a692214893cc7ec3,FDC components,http://orkg.org/orkg/resource/R713297,Selenium,component,https://tsotsa.org/usda/fdc/nutrient/1103,"Selenium, Se",accepted,skos:exactMatch,
+6d532ebde0ad0868,FDC components,http://orkg.org/orkg/resource/R713264,Polyunsaturated fat,component,https://tsotsa.org/usda/fdc/nutrient/1293,"Fatty acids, total polyunsaturated",accepted,skos:exactMatch,
+29b83bea01580af9,FDC components,http://orkg.org/orkg/resource/R714266,Ash,component,https://tsotsa.org/usda/fdc/nutrient/1007,Ash,accepted,skos:exactMatch,
+994bd6b3ac2caa94,FDC components,http://orkg.org/orkg/resource/R203186,vitamin K,component,https://tsotsa.org/usda/fdc/nutrient/1183,Vitamin K (Menaquinone-4),rejected,,Only specific vitamin K forms are offered; the generic source does not justify choosing one form.
+b0c728cff72b975b,FDC components,http://orkg.org/orkg/resource/R203186,vitamin K,component,https://tsotsa.org/usda/fdc/nutrient/1184,Vitamin K (Dihydrophylloquinone),rejected,,Only specific vitamin K forms are offered; the generic source does not justify choosing one form.
+e484617e36ee26d4,FDC components,http://orkg.org/orkg/resource/R203186,vitamin K,component,https://tsotsa.org/usda/fdc/nutrient/1185,Vitamin K (phylloquinone),rejected,,Only specific vitamin K forms are offered; the generic source does not justify choosing one form.
+b2dd9a8161150c8f,FDC components,http://orkg.org/orkg/resource/R715469,B12,component,https://tsotsa.org/usda/fdc/nutrient/1178,Vitamin B-12,accepted,skos:exactMatch,
+5ff301d5de0e66cb,FDC components,http://orkg.org/orkg/resource/R722955,Vitamin A,component,https://tsotsa.org/usda/fdc/nutrient/1104,"Vitamin A, IU",rejected,,
+6ee8c2fe4bec4195,FDC components,http://orkg.org/orkg/resource/R722955,Vitamin A,component,https://tsotsa.org/usda/fdc/nutrient/1106,"Vitamin A, RAE",rejected,,
+f2cb7b0a5b30a46e,FDC components,http://orkg.org/orkg/resource/R722955,Vitamin A,component,https://tsotsa.org/usda/fdc/nutrient/1156,"Vitamin A, RE",rejected,,
+9524a746f13cf7c6,FDC components,http://orkg.org/orkg/resource/R722955,Vitamin A,component,https://tsotsa.org/usda/fdc/nutrient/2067,Vitamin A,accepted,skos:exactMatch,Generic vitamin A maps to the general Vitamin A nutrient rather than IU/RAE/RE measurement variants.
+a11bb53867ffd5e6,FDC components,http://orkg.org/orkg/resource/R722449,Mg,component,https://tsotsa.org/usda/fdc/nutrient/1090,"Magnesium, Mg",accepted,skos:exactMatch,Chemical symbol used for magnesium in this nutrient context.
+95c751ef19a8f777,FDC components,http://orkg.org/orkg/resource/R710072,fats,component,https://tsotsa.org/usda/fdc/nutrient/1004,Total lipid (fat),accepted,skos:exactMatch,
+17d5c0f2f0f4dba9,FDC components,http://orkg.org/orkg/resource/R715451,E,component,https://tsotsa.org/usda/fdc/nutrient/2068,Vitamin E,rejected,,Reviewer rejects: the one-letter source label 'E' is too ambiguous to assert an exact Vitamin E mapping without source-definition evidence.
+b858ba7fb81a4d10,FDC components,http://orkg.org/orkg/resource/R741632,carbohydrate available,component,https://tsotsa.org/usda/fdc/nutrient/2039,Carbohydrates,accepted,skos:closeMatch,Available carbohydrate and generic carbohydrates differ in measurement/granularity.
+ed295b1c62f9a1ad,FDC components,http://orkg.org/orkg/resource/R203611,Selenium,component,https://tsotsa.org/usda/fdc/nutrient/1103,"Selenium, Se",accepted,skos:exactMatch,
+a1cb7919d8e65b1b,FDC components,http://orkg.org/orkg/resource/R719391,Ash,component,https://tsotsa.org/usda/fdc/nutrient/1007,Ash,accepted,skos:exactMatch,
+9a709cb00f3e1e2e,FDC components,http://orkg.org/orkg/resource/R735342,Vitamine D,component,https://tsotsa.org/usda/fdc/nutrient/1114,Vitamin D (D2 + D3),accepted,skos:closeMatch,Generic vitamin D is aligned to the summed D2+D3 nutrient record.
+20c289c802ce0e42,FDC components,http://orkg.org/orkg/resource/R203170,magnesium,component,https://tsotsa.org/usda/fdc/nutrient/1090,"Magnesium, Mg",accepted,skos:exactMatch,
+e4ffaf8cdcd14f1c,FDC components,http://orkg.org/orkg/resource/R713343,Vitamin C,component,https://tsotsa.org/usda/fdc/nutrient/1162,"Vitamin C, total ascorbic acid",accepted,skos:closeMatch,Generic vitamin C is aligned to the total ascorbic-acid nutrient rather than specific chemical/addition forms.
+abb4fdee76ade8fa,FDC components,http://orkg.org/orkg/resource/R713343,Vitamin C,component,https://tsotsa.org/usda/fdc/nutrient/1163,"Vitamin C, reduced ascorbic acid",rejected,,
+8902281cf21502ad,FDC components,http://orkg.org/orkg/resource/R713343,Vitamin C,component,https://tsotsa.org/usda/fdc/nutrient/1164,"Vitamin C, dehydro ascorbic acid",rejected,,
+00a1ce811425b973,FDC components,http://orkg.org/orkg/resource/R713343,Vitamin C,component,https://tsotsa.org/usda/fdc/nutrient/1241,"Vitamin C, added",rejected,,
+34d9d58a73808e5f,FDC components,http://orkg.org/orkg/resource/R713343,Vitamin C,component,https://tsotsa.org/usda/fdc/nutrient/1247,"Vitamin C, intrinsic",rejected,,
+f5e537f4a8e1a0aa,FDC components,http://orkg.org/orkg/resource/R707906,Moisture,component,https://tsotsa.org/usda/fdc/nutrient/1051,Water,accepted,skos:closeMatch,Moisture in food composition is strongly related to water content but is a measurement-oriented term.
+3bb4b4962a52f3e3,FDC components,http://orkg.org/orkg/resource/R729287,Nickel,component,https://tsotsa.org/usda/fdc/nutrient/1146,"Nickel, Ni",accepted,skos:exactMatch,
+37309acf21786dcb,FDC components,http://orkg.org/orkg/resource/R735319,Vitamin B6,component,https://tsotsa.org/usda/fdc/nutrient/1175,Vitamin B-6,accepted,skos:exactMatch,
+a61122c560aa983e,FDC components,http://orkg.org/orkg/resource/R203200,dietary fiber,component,https://tsotsa.org/usda/fdc/nutrient/1079,"Fiber, total dietary",accepted,skos:exactMatch,
+cedbcc0802531725,FDC components,http://orkg.org/orkg/resource/R715443,A,component,https://tsotsa.org/usda/fdc/nutrient/2067,Vitamin A,rejected,,Reviewer rejects: the one-letter source label 'A' is too ambiguous to assert an exact Vitamin A mapping without source-definition evidence.
+0565fccc29e99eab,FDC components,http://orkg.org/orkg/resource/R722455,Ashes,component,https://tsotsa.org/usda/fdc/nutrient/1007,Ash,accepted,skos:exactMatch,
+a90cfa3ccae74569,FDC components,http://orkg.org/orkg/resource/R707946,Carbohydrates,component,https://tsotsa.org/usda/fdc/nutrient/2039,Carbohydrates,accepted,skos:exactMatch,
+eb22bfd2c46773b4,FDC components,http://orkg.org/orkg/resource/R716986,Protein,component,https://tsotsa.org/usda/fdc/nutrient/1003,Protein,accepted,skos:exactMatch,
+07cfdbf722d1b8d5,FDC components,http://orkg.org/orkg/resource/R713267,Potassium,component,https://tsotsa.org/usda/fdc/nutrient/1092,"Potassium, K",accepted,skos:exactMatch,
+77a85d93b278e9dd,FDC components,http://orkg.org/orkg/resource/R203176,manganese,component,https://tsotsa.org/usda/fdc/nutrient/1101,"Manganese, Mn",accepted,skos:exactMatch,
+6914905c4383c733,FDC components,http://orkg.org/orkg/resource/R723144,phosporus,component,https://tsotsa.org/usda/fdc/nutrient/1091,"Phosphorus, P",accepted,skos:exactMatch,Spelling variant.
+02b7ddff07b129ba,FDC components,http://orkg.org/orkg/resource/R203165,ash,component,https://tsotsa.org/usda/fdc/nutrient/1007,Ash,accepted,skos:exactMatch,
+b266be2061fd0f3b,FDC components,http://orkg.org/orkg/resource/R713337,Vitamin A,component,https://tsotsa.org/usda/fdc/nutrient/1104,"Vitamin A, IU",rejected,,
+944aee713ac92c3d,FDC components,http://orkg.org/orkg/resource/R713337,Vitamin A,component,https://tsotsa.org/usda/fdc/nutrient/1106,"Vitamin A, RAE",rejected,,
+cdbc851caf0fc8d4,FDC components,http://orkg.org/orkg/resource/R713337,Vitamin A,component,https://tsotsa.org/usda/fdc/nutrient/1156,"Vitamin A, RE",rejected,,
+f7e65b39e8b23df1,FDC components,http://orkg.org/orkg/resource/R713337,Vitamin A,component,https://tsotsa.org/usda/fdc/nutrient/2067,Vitamin A,accepted,skos:exactMatch,Generic vitamin A maps to the general Vitamin A nutrient rather than IU/RAE/RE measurement variants.
+6b985722d2e5ecfb,FDC components,http://orkg.org/orkg/resource/R729363,Vanadium,component,https://tsotsa.org/usda/fdc/nutrient/1155,"Vanadium, V",accepted,skos:exactMatch,
+32b16ceed79ca820,FDC components,http://orkg.org/orkg/resource/R737311,B-corotene equivalent,component,https://tsotsa.org/usda/fdc/nutrient/1107,"Carotene, beta",accepted,skos:closeMatch,Beta-carotene-equivalent measurement is not strictly identical to the beta-carotene chemical nutrient.
+d93e978ad1012e81,FDC components,http://orkg.org/orkg/resource/R713244,Monounsaturated fat,component,https://tsotsa.org/usda/fdc/nutrient/1292,"Fatty acids, total monounsaturated",accepted,skos:exactMatch,
+5cc1929c79adb18f,FDC components,http://orkg.org/orkg/resource/R203183,b -carotene equivalents,component,https://tsotsa.org/usda/fdc/nutrient/1107,"Carotene, beta",accepted,skos:closeMatch,Beta-carotene-equivalent measurement is not strictly identical to the beta-carotene chemical nutrient.
+31520fb302023544,FDC components,http://orkg.org/orkg/resource/R691541,Zinc,component,https://tsotsa.org/usda/fdc/nutrient/1095,"Zinc, Zn",accepted,skos:exactMatch,
+caf055c0a1caa4f4,FDC components,http://orkg.org/orkg/resource/R732090,Cronium,component,https://tsotsa.org/usda/fdc/nutrient/1096,"Chromium, Cr",accepted,skos:exactMatch,Spelling variant.
+c67303c9283cc1c7,FDC components,http://orkg.org/orkg/resource/R728444,V,component,https://tsotsa.org/usda/fdc/nutrient/1155,"Vanadium, V",accepted,skos:exactMatch,Chemical symbol used for vanadium in this nutrient context.
+6ce57da05ef9941a,FDC components,http://orkg.org/orkg/resource/R734517,Carbohydrate,component,https://tsotsa.org/usda/fdc/nutrient/1005,"Carbohydrate, by difference",rejected,,Only method-specific carbohydrate records are offered (by difference/summation/other); source gives no method basis.
+102823d06e3bc607,FDC components,http://orkg.org/orkg/resource/R734517,Carbohydrate,component,https://tsotsa.org/usda/fdc/nutrient/1050,"Carbohydrate, by summation",rejected,,Only method-specific carbohydrate records are offered (by difference/summation/other); source gives no method basis.
+f16d9700d09d85f0,FDC components,http://orkg.org/orkg/resource/R734517,Carbohydrate,component,https://tsotsa.org/usda/fdc/nutrient/1072,"Carbohydrate, other",rejected,,Only method-specific carbohydrate records are offered (by difference/summation/other); source gives no method basis.

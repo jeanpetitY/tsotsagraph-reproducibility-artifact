@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "protocol": "tsotsagraph-supported-human-qa-confirmatory-v1",
+  "status": "both_packets_received_and_validated",
+  "packets": [
+    {
+      "author_code": "author-a",
+      "path": "data/benchmark/supported-authoring/completed/author-a.csv",
+      "sha256": "004c24523860bb328c93ae15321963d3225596e1e2eadeca876f435540f2691e",
+      "question_count": 50,
+      "validation": {
+        "coverage_complete": true,
+        "immutable_fields_unchanged": true,
+        "question_duplicates": 0,
+        "answer_leakage_detected": false,
+        "ownership_valid": true
+      }
+    },
+    {
+      "author_code": "author-b",
+      "path": "data/benchmark/supported-authoring/completed/author-b.csv",
+      "sha256": "c2f91e5858d1ff4e1a4400adf88425fe4df757439f1e3172ab213b4854be774c",
+      "question_count": 50,
+      "validation": {
+        "coverage_complete": true,
+        "immutable_fields_unchanged": true,
+        "question_duplicates": 0,
+        "answer_leakage_detected": false,
+        "ownership_valid": true
+      }
+    }
+  ]
+}

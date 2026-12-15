@@ -1,0 +1,20 @@
+{
+  "input_file": "data/context/foodon_ingredient_llm_qwen3_8b.jsonl",
+  "gold_file": "data/reviewed/foodon/foodon_ingredient_class_reviewed.csv",
+  "reviewed_subject_count": 526,
+  "evaluable_subject_count": 523,
+  "negative_subject_count": 3,
+  "missing_subject_count": 0,
+  "prediction_count": 526,
+  "correct_prediction_count": 523,
+  "precision": 0.9943,
+  "recall": 1.0,
+  "f1": 0.9971,
+  "coverage": 1.0,
+  "hits_at_1": 1.0,
+  "hits_at_5": 1.0,
+  "mrr": 1.0,
+  "missing_subjects": [],
+  "split_file": "data/splits/foodon_ingredient_split.json",
+  "partition": "test"
+}

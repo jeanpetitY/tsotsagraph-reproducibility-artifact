@@ -1,0 +1,16 @@
+[project]
+name = "alignment"
+version = "0.1.0"
+description = "TSOTSA graph alignment utilities for FoodOn and external food knowledge graphs"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "python-dotenv>=1.2.2",
+    "rapidfuzz>=3.14.3",
+    "rdflib>=7.6.0",
+]
+
+[dependency-groups]
+embeddings = [
+    "sentence-transformers>=3.4,<6",
+]

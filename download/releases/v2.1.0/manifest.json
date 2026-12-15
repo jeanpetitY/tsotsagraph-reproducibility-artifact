@@ -1,0 +1,306 @@
+{
+  "version": "v2.1.0",
+  "created_at": "2026-09-15T16:54:55.027862+00:00",
+  "source": {
+    "type": "local_snapshot_file",
+    "snapshot_file": "data/food_graph_2026-09-15.ttl"
+  },
+  "corpus_provenance": {
+    "orkg_contributions": {
+      "origin": "scientific articles curated in ORKG",
+      "incoming_source_relations": [
+        "P31",
+        "P182001",
+        "P183197"
+      ]
+    },
+    "fao_west_africa": {
+      "origin": "West African Food Composition Table 2019",
+      "orkg_article": "http://orkg.org/orkg/resource/R708567",
+      "orkg_dataset": "http://orkg.org/orkg/resource/R1696184"
+    },
+    "orkg_usda_collection": {
+      "orkg_class": "http://orkg.org/orkg/class/C123036",
+      "orkg_collection": "http://orkg.org/orkg/resource/wikidata:Q7866384",
+      "underlying_image_datasets": [
+        "FruitVeg81",
+        "Food-101",
+        "UEC FOOD 256"
+      ],
+      "semantic_note": "The legacy ORKG USDA grouping identifies an image-label collection; it is not provenance from USDA FoodData Central."
+    }
+  },
+  "alignment": {
+    "mappings_dir": "../alignment/mappings",
+    "legacy_foodon_mappings_file": null,
+    "mapping_file_count": 7,
+    "mapping_triples": 22886,
+    "mapping_layers": [
+      {
+        "source_file": "../alignment/mappings/chebi_component_mappings.ttl",
+        "filename": "chebi_component_mappings.ttl",
+        "triples": 1333
+      },
+      {
+        "source_file": "../alignment/mappings/fdc_component_mappings.ttl",
+        "filename": "fdc_component_mappings.ttl",
+        "triples": 1850
+      },
+      {
+        "source_file": "../alignment/mappings/foodkg_food_recipe_mappings.ttl",
+        "filename": "foodkg_food_recipe_mappings.ttl",
+        "triples": 1013
+      },
+      {
+        "source_file": "../alignment/mappings/foodkg_ingredient_mappings.ttl",
+        "filename": "foodkg_ingredient_mappings.ttl",
+        "triples": 9374
+      },
+      {
+        "source_file": "../alignment/mappings/foodon_food_class_mappings.ttl",
+        "filename": "foodon_food_class_mappings.ttl",
+        "triples": 1910
+      },
+      {
+        "source_file": "../alignment/mappings/foodon_ingredient_class_mappings.ttl",
+        "filename": "foodon_ingredient_class_mappings.ttl",
+        "triples": 5990
+      },
+      {
+        "source_file": "../alignment/mappings/ncit_component_mappings.ttl",
+        "filename": "ncit_component_mappings.ttl",
+        "triples": 1419
+      }
+    ]
+  },
+  "export_policy": {
+    "all_formats": false,
+    "root_classes": [
+      "orkgc:C34019",
+      "orkgc:C34009"
+    ],
+    "selection_groups": [
+      "food_hierarchy",
+      "usda",
+      "fao_west_africa"
+    ],
+    "resource_batch_size": 25,
+    "linked_resource_depth": 2,
+    "notes": [
+      "The release contains a source-only ORKG snapshot and a final enriched graph.",
+      "By default only Turtle is generated; pass --all to generate every configured RDF serialization.",
+      "When --all is used, other serializations are derived from the final enriched RDF graph.",
+      "The export follows direct linked ORKG resources and their ORKG neighbors up to depth 2.",
+      "Domain and range axioms are generated for key TSOTSA food properties.",
+      "ORKG template constraints are represented as generated SHACL shapes.",
+      "Literal template values are normalized only in the enriched graph; the source snapshot is preserved unchanged.",
+      "A supplied input snapshot is archived byte-for-byte under inputs/; the source-only layer is a cleaned derivative with frozen provenance merged in.",
+      "Incoming ORKG article and dataset links are materialized as entity-level PROV-O derivations.",
+      "TSOTSA local quality constraints are reported separately in stats.layers.",
+      "Reviewed mappings are included only when mapping files are provided."
+    ]
+  },
+  "statistics": {
+    "version": "v2.1.0",
+    "created_at": "2026-09-15T16:54:55.027862+00:00",
+    "layers": {
+      "orkg_source_triples": 476099,
+      "generated_triples": 578698,
+      "removed_or_rewritten_source_triples": 59832,
+      "final_triples": 994965,
+      "metadata_triples": 4,
+      "property_schema_triples": 32,
+      "orkg_template_constraint_triples": 110,
+      "tsotsa_local_constraint_triples": 10,
+      "normalization_triples": 477103,
+      "entity_provenance_triples": 78455,
+      "provenance_metadata_triples": 6,
+      "mapping_triples": 22886,
+      "other_generated_triples": 92,
+      "prior_generated_triples_removed_from_input": 29
+    },
+    "normalization": {
+      "replaced_literal_names": 1792,
+      "added_food_type_assertions": 1,
+      "normalized_quantity_literals": 58040,
+      "parsed_quantity_literals": 57698,
+      "unparsed_quantity_literals": 0,
+      "estimated_quantity_literals": 2023,
+      "trace_quantity_literals": 342,
+      "food_provenance_links": 3089,
+      "child_provenance_links": 76040,
+      "fao_west_africa_foods": 1026,
+      "image_dataset_foods": {
+        "fruitveg81": 53,
+        "food101": 79,
+        "uecfood256": 62
+      },
+      "unclassified_image_dataset_foods": 0,
+      "refreshed_generated_triples": 0
+    },
+    "source": {
+      "food_stats": {
+        "food_entities": {
+          "food_resources": 1834,
+          "ingredient_resources": 2236,
+          "unique_ingredient_labels": 846,
+          "all_rdf_resources": 78275,
+          "categories": {
+            "beverage": 24,
+            "fruit": 82,
+            "vegetable": 293,
+            "ingredient_resources": 2236,
+            "unique_ingredient_labels": 846,
+            "processed_and_prepared_food": 1435
+          },
+          "source": {
+            "usda_food": 194,
+            "fao_west_africa_food": 1026,
+            "with_geographical_area": 1635,
+            "without_explicit_source_or_region": 4
+          }
+        },
+        "food_components": {
+          "total": 273
+        },
+        "food_ingredients": {
+          "total": 846
+        }
+      },
+      "graph_stats": {
+        "rdf_triples": 476099,
+        "triple_origin": {
+          "source_assertions": 397855,
+          "generated_owl_declarations": 0,
+          "generated_labels": 78244,
+          "generated_domain_range_axioms": 0,
+          "generated_template_constraints": 0,
+          "generated_local_constraints": 0,
+          "generated_metadata": 0,
+          "total_exported_triples": 476099
+        },
+        "rdf_subjects": 78244,
+        "rdf_predicates": 44,
+        "rdf_objects": 161361,
+        "declared_classes": 29,
+        "declared_object_properties": 0,
+        "declared_data_properties": 0,
+        "declared_named_individuals": 0,
+        "typed_resources": 78215,
+        "rdf_type_assertions": 163087,
+        "rdfs_subclass_assertions": 27
+      }
+    },
+    "final": {
+      "food_stats": {
+        "food_entities": {
+          "food_resources": 1834,
+          "ingredient_resources": 2236,
+          "unique_ingredient_labels": 846,
+          "all_rdf_resources": 140989,
+          "categories": {
+            "beverage": 24,
+            "fruit": 82,
+            "vegetable": 293,
+            "ingredient_resources": 2236,
+            "unique_ingredient_labels": 846,
+            "processed_and_prepared_food": 1435
+          },
+          "source": {
+            "usda_food": 194,
+            "fao_west_africa_food": 1026,
+            "with_geographical_area": 1635,
+            "without_explicit_source_or_region": 4
+          }
+        },
+        "food_components": {
+          "total": 273
+        },
+        "food_ingredients": {
+          "total": 846
+        }
+      },
+      "graph_stats": {
+        "rdf_triples": 994965,
+        "triple_origin": {
+          "source_assertions": 711855,
+          "generated_owl_declarations": 59893,
+          "generated_labels": 138114,
+          "generated_domain_range_axioms": 32,
+          "generated_template_constraints": 110,
+          "generated_local_constraints": 10,
+          "generated_metadata": 84951,
+          "total_exported_triples": 994965
+        },
+        "rdf_subjects": 140319,
+        "rdf_predicates": 66,
+        "rdf_objects": 233509,
+        "declared_classes": 38,
+        "declared_object_properties": 26,
+        "declared_data_properties": 14,
+        "declared_named_individuals": 59834,
+        "typed_resources": 140293,
+        "rdf_type_assertions": 345869,
+        "rdfs_subclass_assertions": 27
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "tsotsa_food_kg_v2.1.0.source.orkg.ttl",
+      "size_bytes": 19188710,
+      "sha256": "89f0f2ccf6717a8fd7df47d95e7e4b196408f83ab4dad84d933035c33392ea78"
+    },
+    {
+      "path": "tsotsa_food_kg_v2.1.0.ttl",
+      "size_bytes": 41076522,
+      "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8"
+    },
+    {
+      "path": "inputs/food_graph_2026-09-15.ttl",
+      "size_bytes": 28465715,
+      "sha256": "c2e63289bd651b8fda539d4d866ccaa10491228f21955af1618afbb179215ae4"
+    },
+    {
+      "path": "mappings/chebi_component_mappings.ttl",
+      "size_bytes": 68943,
+      "sha256": "990e22a6dfab6bd6ef818b2063e40442da915dc8ced4f7f59af284e8bd938ae6"
+    },
+    {
+      "path": "mappings/fdc_component_mappings.ttl",
+      "size_bytes": 109595,
+      "sha256": "2f9ecdca032d792d89dab9197d0d39b3dcd73bdbc3568f02bc776f0bb2ee0659"
+    },
+    {
+      "path": "mappings/foodkg_food_recipe_mappings.ttl",
+      "size_bytes": 67935,
+      "sha256": "768b4d08e17a79147701e8bb398976949eaddb70851c54a363965b2a4b55521f"
+    },
+    {
+      "path": "mappings/foodkg_ingredient_mappings.ttl",
+      "size_bytes": 582744,
+      "sha256": "6e4d0b0a34d0c9eec6788276f1cc05ba6a4662ca03a804f6bc8b22d6c293e630"
+    },
+    {
+      "path": "mappings/foodon_food_class_mappings.ttl",
+      "size_bytes": 100079,
+      "sha256": "d59d17b5352b088efcdfa6a868394e1a20469ee1b854b1b99cc748e4de5becc1"
+    },
+    {
+      "path": "mappings/foodon_ingredient_class_mappings.ttl",
+      "size_bytes": 316897,
+      "sha256": "b4ed08495602c2502104a5e244f7a00ec0c9493fae812480ac09f43588135467"
+    },
+    {
+      "path": "mappings/ncit_component_mappings.ttl",
+      "size_bytes": 83122,
+      "sha256": "481aea037ac3d2792ca8b5297736655bffec1fd530a3d0fe2c2f6cac94db7a8e"
+    },
+    {
+      "path": "stats.json",
+      "size_bytes": 4265,
+      "sha256": "350e3d74348e562469a3350481c7a8aa12905980369d4c43b5ebb18f324f7382"
+    }
+  ],
+  "checksum_file": "SHA256SUMS"
+}

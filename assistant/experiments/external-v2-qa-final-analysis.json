@@ -1,0 +1,47 @@
+{
+  "benchmark": "data/benchmark/external-v2/final/external-benchmark.test.jsonl",
+  "benchmark_sha256": "5ddd7e4f58c3cb4098acfd3732be0d328e8f908d4a2cd85483c84fff7eb846cd",
+  "development_protocol": {
+    "benchmark": "data/benchmark/external-v2/final/external-benchmark.development.jsonl",
+    "benchmark_sha256": "c0f0a6756008b2ca4da6bdfb4e7da2af16b7f85d6b31c669a90fa2a29493eb6c",
+    "top_k": 10,
+    "max_graph_evidence": 12,
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 1024,
+    "thinking": false
+  },
+  "reference_condition": "hybrid_kag",
+  "conditions": [
+    {
+      "id": "always_abstain",
+      "label": "Always abstain",
+      "grounded": true,
+      "synthetic": "always-abstain"
+    },
+    {
+      "id": "llm_only",
+      "label": "LLM-only (closed book)",
+      "grounded": false,
+      "predictions": "data/runs/external-v2/llm-only/test.predictions.jsonl"
+    },
+    {
+      "id": "semantic_rag",
+      "label": "Semantic retrieval + LLM",
+      "grounded": true,
+      "predictions": "data/runs/external-v2/semantic-rag/test.predictions.jsonl"
+    },
+    {
+      "id": "kg_query_only",
+      "label": "KG query-only",
+      "grounded": true,
+      "predictions": "data/runs/external-v2/kg-query/test.predictions.jsonl"
+    },
+    {
+      "id": "hybrid_kag",
+      "label": "TSOTSAGraph-grounded hybrid KAG",
+      "grounded": true,
+      "predictions": "data/runs/external-v2/hybrid-kag/test.predictions.jsonl"
+    }
+  ]
+}

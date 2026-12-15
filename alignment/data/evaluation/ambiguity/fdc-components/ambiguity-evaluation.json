@@ -1,0 +1,109 @@
+{
+  "ambiguity_definition": {
+    "default_interpretation": "exact lexical tie",
+    "feature": "top-two frozen lexical candidate score margin",
+    "requires_at_least_two_candidates": true,
+    "threshold": 0.0,
+    "uses_gold": false
+  },
+  "bootstrap_samples": 10000,
+  "interaction": {
+    "accuracy_delta_difference": 0.0,
+    "confidence_interval_95": {
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  },
+  "partition": "test",
+  "provenance": {
+    "baseline": {
+      "path": "data/context/fdc_component_llm_qwen3_8b.jsonl",
+      "sha256": "b9bfd19c632da46d02ca54cd8baa99c40b2ea7d29688585d3c9adaeb45a330ff",
+      "size_bytes": 223778
+    },
+    "candidates": {
+      "path": "data/candidates/fdc_component_candidates.jsonl",
+      "sha256": "99517af64c0c41687ffbdf9ccff10a5bfa9e3c431fc84e7f712c5e0b1da52c8e",
+      "size_bytes": 83608
+    },
+    "gold": {
+      "path": "data/gold/fdc/fdc_component_reviewed.csv",
+      "sha256": "040635d96e7470c0d4a3841e4bc648bee1cbf502f35b251d28bfae07ff3b1b68",
+      "size_bytes": 83074
+    },
+    "method": {
+      "path": "data/context/fdc_component_llm_context_qwen3_8b_test.jsonl",
+      "sha256": "cc884abaf8cab8c284470e91ea439f2f5ac981c8bb4c8b85bddd86143b619163",
+      "size_bytes": 333636
+    },
+    "split": {
+      "path": "data/splits/fdc_component_split.json",
+      "sha256": "ca138d99fdf523af2f8a73ecbb680008fb0496241d06e5bdb3a99577db5cfffa",
+      "size_bytes": 8472
+    }
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "strata": {
+    "ambiguous": {
+      "accuracy_delta": 0.0,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "baseline": {
+        "accuracy": 0.9583333333333334,
+        "coverage": 0.9167,
+        "f1": 0.9778,
+        "precision": 1.0,
+        "recall": 0.9565
+      },
+      "mcnemar_exact_p": 1.0,
+      "method": {
+        "accuracy": 0.9583333333333334,
+        "coverage": 0.9167,
+        "f1": 0.9778,
+        "precision": 1.0,
+        "recall": 0.9565
+      },
+      "subject_count": 24,
+      "transitions": {
+        "correction": 0,
+        "regression": 0,
+        "stable_correct": 23,
+        "stable_error": 1
+      }
+    },
+    "non_ambiguous": {
+      "accuracy_delta": 0.0,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "baseline": {
+        "accuracy": 1.0,
+        "coverage": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "mcnemar_exact_p": 1.0,
+      "method": {
+        "accuracy": 1.0,
+        "coverage": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "subject_count": 100,
+      "transitions": {
+        "correction": 0,
+        "regression": 0,
+        "stable_correct": 100,
+        "stable_error": 0
+      }
+    }
+  },
+  "subject_count": 124,
+  "task": "fdc-components"
+}

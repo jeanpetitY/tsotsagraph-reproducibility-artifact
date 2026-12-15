@@ -1,0 +1,662 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="Optional.of(https://w3id.org/tsotsa/experiment/alignment-proxy/target)#"
+     xml:base="Optional.of(https://w3id.org/tsotsa/experiment/alignment-proxy/target)"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="Optional.of(https://w3id.org/tsotsa/experiment/alignment-proxy/target)"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1016 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1016"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C105416 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C105416"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1115 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1115"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122091 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122091"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122097 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122097"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122122 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122122"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122133 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122133"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122134 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122134"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122149 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122149"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122159 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122159"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122160 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122160"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122238 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122238"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C126942 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C126942"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C126946 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C126946"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C131356 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C131356"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1318 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1318"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1334 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1334"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C142544 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C142544"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1444 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1444"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1502 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1502"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C154739 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C154739"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C161981 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C161981"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C17021 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C17021"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C172469 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C172469"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C172518 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C172518"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C18406 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C18406"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C184717 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C184717"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C189505 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C189505"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C206328 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C206328"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C210204 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C210204"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C210287 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C210287"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C2563 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C2563"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29029 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29029"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29171 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29171"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29239 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29239"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29365 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29365"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29599 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29599"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29600 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29600"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29601 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29601"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29603 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29603"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29604 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29604"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29605 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29605"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29608 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29608"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29609 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29609"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29613 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29613"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C331 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C331"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C344 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C344"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C370 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C370"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C382 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C382"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C391 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C391"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C39320 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C39320"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C45812 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C45812"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C47670 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C47670"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C47934 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C47934"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C47946 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C47946"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C48058 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C48058"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C493 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C493"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C49952 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C49952"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C52395 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C52395"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C524 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C524"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C598 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C598"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C616 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C616"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C624 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C624"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64488 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64488"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64840 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64840"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64857 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64857"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C65143 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C65143"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C65147 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C65147"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C666 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C666"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68241 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68241"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68247 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68247"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68256 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68256"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68264 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68264"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68266 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68266"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68272 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68272"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68277 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68277"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68295 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68295"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68305 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68305"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68477 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68477"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68492 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68492"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68505 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68505"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74676 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74676"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74679 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74679"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74739 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74739"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74895 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74895"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74896 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74896"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74898 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74898"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74901 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74901"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74905 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74905"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74906 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74906"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74907 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74907"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74949 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74949"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C80210 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C80210"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C808 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C808"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C81280 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C81280"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C874 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C874"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C87652 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C87652"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C90377 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C90377"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C915 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C915"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C938 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C938"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C939 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C939"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C941 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C941"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C942 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C942"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C943 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C943"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C948 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C948"/>
+    
+
+
+    <!-- https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C95186 -->
+
+    <owl:Class rdf:about="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C95186"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.1.3.20151118-2017) https://github.com/owlcs/owlapi -->
+

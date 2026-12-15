@@ -1,0 +1,35 @@
+{
+  "reference_condition": "hybrid_kag",
+  "conditions": [
+    {
+      "id": "always_abstain",
+      "label": "Always abstain",
+      "grounded": true,
+      "synthetic": "always-abstain"
+    },
+    {
+      "id": "llm_only",
+      "label": "LLM-only (closed book)",
+      "grounded": false,
+      "predictions": "data/runs/external/llm-only/test.predictions.jsonl"
+    },
+    {
+      "id": "semantic_rag",
+      "label": "Semantic retrieval + LLM",
+      "grounded": true,
+      "predictions": "data/runs/external/semantic-rag/test.predictions.jsonl"
+    },
+    {
+      "id": "kg_query_only",
+      "label": "KG query-only",
+      "grounded": true,
+      "predictions": "data/runs/external/kg-query/test.predictions.jsonl"
+    },
+    {
+      "id": "hybrid_kag",
+      "label": "TSOTSAGraph-grounded hybrid KAG",
+      "grounded": true,
+      "predictions": "data/runs/external/hybrid-kag/test.predictions.jsonl"
+    }
+  ]
+}

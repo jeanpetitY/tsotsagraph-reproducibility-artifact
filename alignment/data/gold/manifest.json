@@ -1,0 +1,122 @@
+{
+  "adjudication_file": "data/agreement/evaluation/adjudicated_disagreements.csv",
+  "adjudication_sha256": "331ec9ff89ea2f4a197f5119b70c6db1727678f561c7d0cd8f3490c94b6d67e6",
+  "adjudication_status": "expert-approved",
+  "approval": {
+    "adjudication_file": "adjudicated_disagreements.csv",
+    "adjudication_sha256": "331ec9ff89ea2f4a197f5119b70c6db1727678f561c7d0cd8f3490c94b6d67e6",
+    "approved_at": "2026-10-06",
+    "approved_changed_decisions": 6,
+    "reviewer": "Anonymous primary reviewer",
+    "reviewer_role": "domain expert and primary annotator",
+    "schema_version": 1,
+    "statement": "The six carried-forward adjudication corrections were reviewed and approved after the final second-annotator file was frozen."
+  },
+  "approval_file": "data/agreement/evaluation/adjudication-approval.json",
+  "approval_sha256": "d7f30d1b3f24dcf97318e7e92068ec856848acebd09b24aa54eb069d636bfdce",
+  "config_file": "experiments/agreement-sample.json",
+  "config_sha256": "6987cd56e8bb8bb2f77a20a37de0fcac18b7b76874cc7a5f9d45f5eb1bdf416d",
+  "description": "Adjudicated alignment gold standard built from expert review and an independent second-annotator sample.",
+  "schema_version": 1,
+  "tasks": [
+    {
+      "accepted_rows": 191,
+      "adjudicated_sources": 4,
+      "changed_sources": 1,
+      "gold_file": "data/gold/foodon/foodon_food_class_reviewed.csv",
+      "gold_sha256": "9b1b78154c0f8bfee2000748f3bd82a5dbdca16131645ffd5c056623577e6b7b",
+      "name": "FoodOn foods",
+      "pending_rows": 0,
+      "rejected_rows": 3,
+      "rows": 194,
+      "source_review_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/foodon/foodon_food_class_reviewed.csv",
+      "source_review_sha256": "9bc05c2189f4d61780c96477d5a3c0e02f5a845d4ed850f6464c5a8f07723774"
+    },
+    {
+      "accepted_rows": 599,
+      "adjudicated_sources": 7,
+      "changed_sources": 0,
+      "gold_file": "data/gold/foodon/foodon_ingredient_class_reviewed.csv",
+      "gold_sha256": "e2f06329f6a4bc8082517107e4d9b0dad3da7543f8a3e10692aff46074bc5704",
+      "name": "FoodOn ingredients",
+      "pending_rows": 0,
+      "rejected_rows": 5,
+      "rows": 604,
+      "source_review_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/foodon/foodon_ingredient_class_reviewed.csv",
+      "source_review_sha256": "2f5e31c7426b04c6fc40fa9e54bd078b81b30da8b005939a03664d3b8e5085f5"
+    },
+    {
+      "accepted_rows": 92,
+      "adjudicated_sources": 24,
+      "changed_sources": 0,
+      "gold_file": "data/gold/foodkg/foodkg_food_recipe_reviewed.csv",
+      "gold_sha256": "76435a8d1d12e980afa2e7d0127f730416de8d408d7cc65b3102c0a8d8460ea6",
+      "name": "FoodKG foods",
+      "pending_rows": 0,
+      "rejected_rows": 172,
+      "rows": 264,
+      "source_review_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/foodkg/foodkg_food_recipe_reviewed.csv",
+      "source_review_sha256": "68df326f8c662694ccdc8d81ec688c8b6c71518913f9022a26c13a3fe7b2d55c"
+    },
+    {
+      "accepted_rows": 852,
+      "adjudicated_sources": 0,
+      "changed_sources": 0,
+      "gold_file": "data/gold/foodkg/foodkg_ingredient_reviewed.csv",
+      "gold_sha256": "5ad0a70b358573868449d7d290c1ab71aab48edde3d49a6438d9737cd6e56bae",
+      "name": "FoodKG ingredients",
+      "pending_rows": 0,
+      "rejected_rows": 466,
+      "rows": 1318,
+      "source_review_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/foodkg/foodkg_ingredient_reviewed.csv",
+      "source_review_sha256": "f2311802b79e36d354aa1c04e454bc6702c40ee8b14ff944971ace704627c535"
+    },
+    {
+      "accepted_rows": 168,
+      "adjudicated_sources": 5,
+      "changed_sources": 5,
+      "gold_file": "data/gold/fdc/fdc_component_reviewed.csv",
+      "gold_sha256": "040635d96e7470c0d4a3841e4bc648bee1cbf502f35b251d28bfae07ff3b1b68",
+      "name": "FDC components",
+      "pending_rows": 0,
+      "rejected_rows": 103,
+      "rows": 271,
+      "source_review_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/fdc/fdc_component_reviewed.csv",
+      "source_review_sha256": "9b4850d203ef4af3fab9b37efc6f0b416d711348906ccf92f21aa855d853ccee"
+    },
+    {
+      "accepted_rows": 133,
+      "adjudicated_sources": 0,
+      "changed_sources": 0,
+      "gold_file": "data/gold/chebi/chebi_component_reviewed.csv",
+      "gold_sha256": "06daa5680bfb8bf8176fd4bd89884cdfa229fafb3e26c22a8b75cb852f1bb913",
+      "name": "ChEBI components",
+      "pending_rows": 0,
+      "rejected_rows": 153,
+      "rows": 286,
+      "source_review_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/chebi/chebi_component_reviewed.csv",
+      "source_review_sha256": "261e63ad13d1cdc396b96b2067c026afd173a6723f233677575a77cca60cf61e"
+    },
+    {
+      "accepted_rows": 129,
+      "adjudicated_sources": 2,
+      "changed_sources": 0,
+      "gold_file": "data/gold/ncit/ncit_component_reviewed.csv",
+      "gold_sha256": "d6c9c41e043b20f038dcfcb678ebca37ea5361f312b35db0bda9de2adf5da74b",
+      "name": "NCIT components",
+      "pending_rows": 0,
+      "rejected_rows": 286,
+      "rows": 415,
+      "source_review_file": "${ARTIFACT_ROOT}/alignment/data/reviewed/ncit/ncit_component_reviewed.csv",
+      "source_review_sha256": "3d200f989be3b1250cf1175f9720ff7edca258cc9078e854687bf5fba0671869"
+    }
+  ],
+  "totals": {
+    "accepted_rows": 2164,
+    "adjudicated_sources": 42,
+    "changed_sources": 6,
+    "pending_rows": 0,
+    "rejected_rows": 1188,
+    "rows": 3352
+  }
+}

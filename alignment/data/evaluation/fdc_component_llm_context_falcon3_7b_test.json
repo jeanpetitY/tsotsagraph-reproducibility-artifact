@@ -1,0 +1,20 @@
+{
+  "input_file": "data/context/fdc_component_llm_context_falcon3_7b_test.jsonl",
+  "gold_file": "data/gold/fdc/fdc_component_reviewed.csv",
+  "reviewed_subject_count": 124,
+  "evaluable_subject_count": 123,
+  "negative_subject_count": 1,
+  "missing_subject_count": 0,
+  "prediction_count": 93,
+  "correct_prediction_count": 87,
+  "precision": 0.9355,
+  "recall": 0.7073,
+  "f1": 0.8056,
+  "coverage": 0.75,
+  "hits_at_1": 0.9512,
+  "hits_at_5": 1.0,
+  "mrr": 0.9715,
+  "missing_subjects": [],
+  "split_file": "data/splits/fdc_component_split.json",
+  "partition": "test"
+}

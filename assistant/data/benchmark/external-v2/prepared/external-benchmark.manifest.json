@@ -1,0 +1,58 @@
+{
+  "protocol": "independent-external-question-authoring-v1",
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "inputs": [
+    {
+      "author_code": "author-a",
+      "file": "author-a.csv",
+      "sha256": "61ab38458f67d152115b1bda7448abdb826e7d2e0effafe3cfd65dbbc8fdab11",
+      "submitted_rows": 150,
+      "question_column": "question",
+      "question_id_column": "id"
+    },
+    {
+      "author_code": "author-b",
+      "file": "author-b.csv",
+      "sha256": "9d4c52ffabb0ee7427a6c9c01b2d3d52d3c142a4432f2d9be2112160cd8c133f",
+      "submitted_rows": 150,
+      "question_column": "Question",
+      "question_id_column": "Number"
+    }
+  ],
+  "counts": {
+    "retained_questions": 296,
+    "retained_by_author": {
+      "author-a": 150,
+      "author-b": 146
+    },
+    "exact_duplicates_removed": 4,
+    "near_duplicates_flagged": 13,
+    "quality_warnings": 0
+  },
+  "quality_warnings": [],
+  "near_duplicate_threshold": 0.92,
+  "outputs": {
+    "questions": {
+      "file": "external-questions.jsonl",
+      "size_bytes": 72069,
+      "sha256": "14c490c5fa9bfcda725994e9380601f15fdb0154c27cd55e5c42eafb8aac402e"
+    },
+    "gold_annotation": {
+      "file": "external-gold-annotation.csv",
+      "size_bytes": 34914,
+      "sha256": "59cd3b502806f26eba4f8e7b79cf063cb5b26076cc333173a2e220f20c81fe67"
+    },
+    "duplicates": {
+      "file": "external-duplicates.csv",
+      "size_bytes": 3768,
+      "sha256": "fea53312c02ede8fe71b9a935f0ac19244d0f351ce8d75dbdd73d887544b717a"
+    }
+  }
+}

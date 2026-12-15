@@ -1,0 +1,83 @@
+{
+  "analysis": "preregistered_supported_human_qa_contrasts",
+  "question_count": 100,
+  "bootstrap_samples": 10000,
+  "seed": 42,
+  "accuracy_test": "two_sided_exact_mcnemar",
+  "multiple_testing_correction": "holm_across_H1_H2_H3",
+  "implementation_note": "This report executes the three contrasts named in the frozen protocol; predictions and per-question scores are unchanged.",
+  "inputs": {
+    "llm_only": {
+      "path": "data/runs/supported-human/llm-only/test.predictions.jsonl",
+      "sha256": "7c8c98d33edb3d3b29532e83cacd49cb5f0928b934d38ef3c564a792eb702fcf"
+    },
+    "semantic_rag": {
+      "path": "data/runs/supported-human/semantic-llm/test.predictions.jsonl",
+      "sha256": "ca6eeca21d92428085fc50d95123a23f5a08451083ca2a2c05ac3183000657bc"
+    },
+    "kg_query_only": {
+      "path": "data/runs/supported-human/kg-query/test.predictions.jsonl",
+      "sha256": "e76118536baa4856e0b585ef0bc0230dc75292bca8ec58ee58ae92f144000223"
+    },
+    "hybrid_kag": {
+      "path": "data/runs/supported-human/hybrid-kag/test.predictions.jsonl",
+      "sha256": "30e21076c617205f4a5450f4713bb23cf8ee56d1e58ad44f15f2b6c8ffdd8a4b"
+    }
+  },
+  "comparisons": [
+    {
+      "hypothesis": "H1",
+      "reference": "hybrid_kag",
+      "comparator": "semantic_rag",
+      "preregistered_direction": "greater",
+      "accuracy_difference": -0.16,
+      "accuracy_difference_ci95": [
+        -0.29,
+        -0.04
+      ],
+      "reference_correct_comparator_wrong": 13,
+      "reference_wrong_comparator_correct": 29,
+      "discordant_pairs": 42,
+      "p_value": 0.019520472782460274,
+      "holm_adjusted_p_value": 0.03904094556492055,
+      "significant_at_0_05": true,
+      "hypothesis_supported": false
+    },
+    {
+      "hypothesis": "H2",
+      "reference": "kg_query_only",
+      "comparator": "llm_only",
+      "preregistered_direction": "greater",
+      "accuracy_difference": 0.4,
+      "accuracy_difference_ci95": [
+        0.29,
+        0.51
+      ],
+      "reference_correct_comparator_wrong": 44,
+      "reference_wrong_comparator_correct": 4,
+      "discordant_pairs": 48,
+      "p_value": 1.5138326148189662e-09,
+      "holm_adjusted_p_value": 4.541497844456899e-09,
+      "significant_at_0_05": true,
+      "hypothesis_supported": true
+    },
+    {
+      "hypothesis": "H3",
+      "reference": "hybrid_kag",
+      "comparator": "kg_query_only",
+      "preregistered_direction": "two_sided",
+      "accuracy_difference": 0.01,
+      "accuracy_difference_ci95": [
+        -0.02,
+        0.04
+      ],
+      "reference_correct_comparator_wrong": 2,
+      "reference_wrong_comparator_correct": 1,
+      "discordant_pairs": 3,
+      "p_value": 1.0,
+      "holm_adjusted_p_value": 1.0,
+      "significant_at_0_05": false,
+      "hypothesis_supported": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+item_id,task,subject_iri,subject_label,subject_kind,target_iri,target_label,annotator_status,annotator_relation,annotator_note
+19387ea00bbd8f5a,FoodKG foods,http://orkg.org/orkg/resource/R727130,"Banana, cooked01",food,http://idea.rpi.edu/heals/kb/recipe/fa2c4424-Banana%20%26%20Cookie,Banana & Cookie,,,
+50e92724e001f00c,FoodKG foods,http://orkg.org/orkg/resource/R1698170,chilli_pepper_dried_fao,food,http://idea.rpi.edu/heals/kb/recipe/d924b815-Chilli%20Fried%20Peppers,Chilli Fried Peppers,,,
+c16a770096a04edf,FoodKG foods,http://orkg.org/orkg/resource/R728379,Lemonades and orangeades01,food,http://idea.rpi.edu/heals/kb/recipe/06eb8f1e-Lemonade,Lemonade,,,
+6079186c45d138ed,FoodKG foods,http://orkg.org/orkg/resource/R728379,Lemonades and orangeades01,food,http://idea.rpi.edu/heals/kb/recipe/0a0c76ff-Orangeade,Orangeade,,,
+abf55fbe46130f15,FoodKG foods,http://orkg.org/orkg/resource/R728379,Lemonades and orangeades01,food,http://idea.rpi.edu/heals/kb/recipe/0f004bfc-Lemonade,Lemonade,,,
+4295296c0bccff04,FoodKG foods,http://orkg.org/orkg/resource/R728379,Lemonades and orangeades01,food,http://idea.rpi.edu/heals/kb/recipe/592bc6c0-Orangeade,Orangeade,,,
+1a14dae92924c0c6,FoodKG foods,http://orkg.org/orkg/resource/R728379,Lemonades and orangeades01,food,http://idea.rpi.edu/heals/kb/recipe/8e55cd49-Orangeade,Orangeade,,,
+bf37a940637ab14b,FoodKG foods,http://orkg.org/orkg/resource/R721193,fresh fish,food,http://idea.rpi.edu/heals/kb/recipe/f99a0387-Fish%20%26Fries,Fish &Fries,,,

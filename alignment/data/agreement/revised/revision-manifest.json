@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-10-06",
+  "task": "FoodKG ingredients",
+  "status": "promoted_before_annotation_freeze",
+  "independence": "The second annotator confirmed the correction without access to the first annotator's decisions.",
+  "reason": "Second-annotator correction of the semantic roles of curated FoodKG ingredient individuals and generated ingredient-name nodes before the annotation set was frozen.",
+  "original_annotation": {
+    "path": "alignment/data/agreement/superseded/pre-freeze-foodkg-ingredient-draft/foodkg_ingredient.csv",
+    "sha256": "92a938235c650f653db47a64dec6ff7b3fde8e829e03314b872187aa4812fbaa",
+    "rows": 214,
+    "sources": 150,
+    "use": "superseded draft retained for provenance only"
+  },
+  "revised_annotation": {
+    "path": "alignment/data/splits/annotated/annotated_blind_reviewed_annotation/foodkg_ingredient.csv",
+    "sha256": "fb3813d96a94122b5eb8752a0858638b4568257486c221d8f91b44c7dfdfcf84",
+    "rows": 214,
+    "sources": 150,
+    "accepted": 137,
+    "rejected": 77,
+    "use": "final independent pre-adjudication agreement annotation"
+  },
+  "changes": {
+    "rows_with_decision_or_relation_changes": 182,
+    "sources_with_decision_or_relation_changes": 129,
+    "rows_with_status_changes": 106,
+    "sources_with_selected-target_changes": 53,
+    "accepted_exact_matches": 61,
+    "accepted_close_matches": 76
+  },
+  "policy": {
+    "curated_ingredient_individual": "Accept as skos:exactMatch when it denotes the same ingredient.",
+    "generated_name_with_curated_alternative": "Reject in favor of the curated FoodKG ingredient individual.",
+    "generated_name_without_curated_alternative": "Accept as skos:closeMatch when it is the best available FoodKG target."
+  }
+}

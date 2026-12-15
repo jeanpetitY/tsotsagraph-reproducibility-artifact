@@ -1,0 +1,121 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "benchmark": {
+    "file": "benchmark.development.jsonl",
+    "sha256": "4b98220421a3fb9657780edce1996f4be682c1d1eff0253b9ee9f07c66e70307",
+    "question_count": 96
+  },
+  "source_predictions_sha256": "680faac0b32541317383c272ea4bf4fec7d128ff0afee5ecddf9a81c3101c8e9",
+  "protocol": {
+    "condition": "semantic_retrieval_plus_llm_rescoring",
+    "generation_repeated": false,
+    "scorer": "numeric-unit-tolerant-v2"
+  },
+  "overall": {
+    "question_count": 96,
+    "answered_count": 93,
+    "coverage": 0.96875,
+    "answer_accuracy": 0.708333,
+    "conditional_answer_accuracy": 0.731183,
+    "macro_answer_precision": 0.827851,
+    "macro_answer_recall": 0.808189,
+    "macro_answer_f1": 0.809413,
+    "citation_coverage": 1.0,
+    "citation_validity": 1.0,
+    "retrieval_provenance_completeness": 0.479167,
+    "abstention_reasons": {
+      "Insufficient evidence to determine which food contains more Fatty acids, total saturated.": 1,
+      "Insufficient evidence to determine which food contains more Iron.": 1,
+      "Insufficient evidence to determine which food contains more water.": 1
+    }
+  },
+  "by_category": {
+    "food_composition": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.4,
+      "conditional_answer_accuracy": 0.4,
+      "macro_answer_precision": 0.893687,
+      "macro_answer_recall": 0.754309,
+      "macro_answer_f1": 0.791242,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.15,
+      "abstention_reasons": {}
+    },
+    "geographic_provenance": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.9,
+      "conditional_answer_accuracy": 0.9,
+      "macro_answer_precision": 0.95,
+      "macro_answer_recall": 1.0,
+      "macro_answer_f1": 0.966667,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.9,
+      "abstention_reasons": {}
+    },
+    "ingredient_relation": {
+      "question_count": 16,
+      "answered_count": 16,
+      "coverage": 1.0,
+      "answer_accuracy": 0.9375,
+      "conditional_answer_accuracy": 0.9375,
+      "macro_answer_precision": 0.975,
+      "macro_answer_recall": 0.96875,
+      "macro_answer_f1": 0.971591,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 1.0,
+      "abstention_reasons": {}
+    },
+    "nutrient_comparison": {
+      "question_count": 20,
+      "answered_count": 17,
+      "coverage": 0.85,
+      "answer_accuracy": 0.45,
+      "conditional_answer_accuracy": 0.529412,
+      "macro_answer_precision": 0.45,
+      "macro_answer_recall": 0.45,
+      "macro_answer_f1": 0.45,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.35,
+      "abstention_reasons": {
+        "Insufficient evidence to determine which food contains more Fatty acids, total saturated.": 1,
+        "Insufficient evidence to determine which food contains more Iron.": 1,
+        "Insufficient evidence to determine which food contains more water.": 1
+      }
+    },
+    "nutrient_lookup": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.9,
+      "conditional_answer_accuracy": 0.9,
+      "macro_answer_precision": 0.9,
+      "macro_answer_recall": 0.9,
+      "macro_answer_f1": 0.9,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.1,
+      "abstention_reasons": {}
+    }
+  },
+  "files": {
+    "input_predictions": "data/runs/semantic-llm/development.prompt-v2.predictions.jsonl",
+    "predictions": "data/runs/semantic-llm/development.prompt-v2.rescored.predictions.jsonl",
+    "summary": "data/runs/semantic-llm/development.prompt-v2.rescored.summary.json",
+    "predictions_sha256": "bfa6616e3bf15075c83d7380c4a9ee981ba36c3d5f2f4c18eb07e0154575039f"
+  }
+}

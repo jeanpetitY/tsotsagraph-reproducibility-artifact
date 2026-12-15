@@ -1,0 +1,89 @@
+{
+  "artifacts": {
+    "annotator-a.csv": {
+      "rows": 200,
+      "sha256": "a875e87ddf11e95271669ab29e49e9f781e7166f1e38912281658d94cdb67a4b"
+    },
+    "annotator-b.csv": {
+      "rows": 40,
+      "sha256": "feb1832b9cd9f478228928c7481f3e0ed0617bb33927979eb4bd7b2a0c0b3e4b"
+    },
+    "evaluation/factual-audit-disagreements.csv": {
+      "rows": 4,
+      "sha256": "76334bc3087784156d1986e913c883d1f643e1ecde765ee6aa3b453b443a3c5b"
+    },
+    "evaluation/factual-audit-report.json": {
+      "sha256": "4897b483aaad7e6f20c3674c17ec338b8e9c04e3b590e96fe8f422f8405812fe"
+    },
+    "evaluation/factual-audit-report.md": {
+      "sha256": "559c46dd73fb18de33c81c70d6329d78b81d1a5d9fab692594e3bb1af56a5d85"
+    },
+    "frozen-sample.csv": {
+      "rows": 200,
+      "sha256": "f602b557ceb6ee4954fc264cbb13cfd0317ff7c25015d9c5ab6d4d635f811b57"
+    },
+    "merged-fortified-flour-audit.csv": {
+      "rows": 174,
+      "sha256": "135ff16ed25398fd277be72d455c1d20b1c8f0e0e782cd83eb077e54d289d5ef"
+    }
+  },
+  "decision_vocabulary": {
+    "field": [
+      "correct",
+      "incorrect",
+      "not_applicable",
+      "unverifiable"
+    ],
+    "overall": [
+      "correct",
+      "correct_after_normalization",
+      "incorrect",
+      "unverifiable"
+    ]
+  },
+  "fao_source": {
+    "json_files": 14,
+    "path": "../importer_tool/data/food_group",
+    "rows": 1028,
+    "sha256": "8be088c6604e826e3f7daa237abce97d7575591b98b3f7c4553322bd87a13bf8"
+  },
+  "graph": {
+    "path": "../download/releases/v2.1.0/tsotsa_food_kg_v2.1.0.ttl",
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triples": 994965
+  },
+  "sampling": {
+    "ambiguous_merged_fao_observations": 174,
+    "double_annotated_observations": 40,
+    "eligible_population_foods": {
+      "fao": 1025,
+      "scholarly": 392
+    },
+    "nutrient_groups": [
+      "macronutrient",
+      "mineral",
+      "vitamin",
+      "other"
+    ],
+    "one_observation_per_food": true,
+    "overlap_per_stratum": 20,
+    "per_stratum": 100,
+    "release_fao_foods": 1026,
+    "seed": 42,
+    "selected_nutrient_groups": {
+      "macronutrient": 50,
+      "mineral": 50,
+      "other": 50,
+      "vitamin": 50
+    },
+    "selected_observations": {
+      "fao": 100,
+      "scholarly": 100
+    },
+    "strata": [
+      "fao",
+      "scholarly"
+    ]
+  },
+  "schema_version": 1
+}

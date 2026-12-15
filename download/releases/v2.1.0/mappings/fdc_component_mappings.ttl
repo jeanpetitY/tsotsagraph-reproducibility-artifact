@@ -1,0 +1,2196 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tsotsa: <https://tsotsa.org/vocab/> .
+@prefix tsotsa-align: <https://tsotsa.org/alignment/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+skos:closeMatch a owl:ObjectProperty .
+
+skos:exactMatch a owl:ObjectProperty .
+
+tsotsa-align:R203158-1008 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203158>,
+        <https://tsotsa.org/usda/fdc/nutrient/1008> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203159-1051 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203159>,
+        <https://tsotsa.org/usda/fdc/nutrient/1051> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203160-1003 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203160>,
+        <https://tsotsa.org/usda/fdc/nutrient/1003> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203162-2044 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203162>,
+        <https://tsotsa.org/usda/fdc/nutrient/2044> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203164-2039 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203164>,
+        <https://tsotsa.org/usda/fdc/nutrient/2039> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203165-1007 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203165>,
+        <https://tsotsa.org/usda/fdc/nutrient/1007> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203167-1093 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203167>,
+        <https://tsotsa.org/usda/fdc/nutrient/1093> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203168-1092 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203168>,
+        <https://tsotsa.org/usda/fdc/nutrient/1092> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203169-1087 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203169>,
+        <https://tsotsa.org/usda/fdc/nutrient/1087> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203170-1090 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203170>,
+        <https://tsotsa.org/usda/fdc/nutrient/1090> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203171-1089 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203171>,
+        <https://tsotsa.org/usda/fdc/nutrient/1089> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203172-1091 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203172>,
+        <https://tsotsa.org/usda/fdc/nutrient/1091> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203173-1095 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203173>,
+        <https://tsotsa.org/usda/fdc/nutrient/1095> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203174-1098 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203174>,
+        <https://tsotsa.org/usda/fdc/nutrient/1098> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203176-1101 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203176>,
+        <https://tsotsa.org/usda/fdc/nutrient/1101> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203177-2067 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203177>,
+        <https://tsotsa.org/usda/fdc/nutrient/2067> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203178-1105 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203178>,
+        <https://tsotsa.org/usda/fdc/nutrient/1105> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203183-1107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203183>,
+        <https://tsotsa.org/usda/fdc/nutrient/1107> ;
+    tsotsa:confidence 97.67 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203184-1114 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203184>,
+        <https://tsotsa.org/usda/fdc/nutrient/1114> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203186-1185 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203186>,
+        <https://tsotsa.org/usda/fdc/nutrient/1185> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203188-1166 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203188>,
+        <https://tsotsa.org/usda/fdc/nutrient/1166> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203189-1165 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203189>,
+        <https://tsotsa.org/usda/fdc/nutrient/1165> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203190-1175 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203190>,
+        <https://tsotsa.org/usda/fdc/nutrient/1175> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203194-1162 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203194>,
+        <https://tsotsa.org/usda/fdc/nutrient/1162> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203197-1253 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203197>,
+        <https://tsotsa.org/usda/fdc/nutrient/1253> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203200-1079 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203200>,
+        <https://tsotsa.org/usda/fdc/nutrient/1079> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203611-1103 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203611>,
+        <https://tsotsa.org/usda/fdc/nutrient/1103> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203612-1106 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203612>,
+        <https://tsotsa.org/usda/fdc/nutrient/1106> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203613-1107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203613>,
+        <https://tsotsa.org/usda/fdc/nutrient/1107> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203615-1165 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203615>,
+        <https://tsotsa.org/usda/fdc/nutrient/1165> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203616-1166 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203616>,
+        <https://tsotsa.org/usda/fdc/nutrient/1166> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203617-1175 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203617>,
+        <https://tsotsa.org/usda/fdc/nutrient/1175> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203619-1178 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203619>,
+        <https://tsotsa.org/usda/fdc/nutrient/1178> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203896-1079 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203896>,
+        <https://tsotsa.org/usda/fdc/nutrient/1079> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204339-1210 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204339>,
+        <https://tsotsa.org/usda/fdc/nutrient/1210> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204340-1211 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204340>,
+        <https://tsotsa.org/usda/fdc/nutrient/1211> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204341-1212 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204341>,
+        <https://tsotsa.org/usda/fdc/nutrient/1212> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204342-1213 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204342>,
+        <https://tsotsa.org/usda/fdc/nutrient/1213> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204343-1214 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204343>,
+        <https://tsotsa.org/usda/fdc/nutrient/1214> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204344-1216 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204344>,
+        <https://tsotsa.org/usda/fdc/nutrient/1216> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204345-1221 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204345>,
+        <https://tsotsa.org/usda/fdc/nutrient/1221> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204346-1226 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204346>,
+        <https://tsotsa.org/usda/fdc/nutrient/1226> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204348-1224 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204348>,
+        <https://tsotsa.org/usda/fdc/nutrient/1224> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204349-1219 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204349>,
+        <https://tsotsa.org/usda/fdc/nutrient/1219> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204350-1217 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204350>,
+        <https://tsotsa.org/usda/fdc/nutrient/1217> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204351-1215 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204351>,
+        <https://tsotsa.org/usda/fdc/nutrient/1215> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204352-1223 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204352>,
+        <https://tsotsa.org/usda/fdc/nutrient/1223> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204354-1218 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204354>,
+        <https://tsotsa.org/usda/fdc/nutrient/1218> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204355-1220 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204355>,
+        <https://tsotsa.org/usda/fdc/nutrient/1220> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204356-1222 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204356>,
+        <https://tsotsa.org/usda/fdc/nutrient/1222> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204357-1227 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204357>,
+        <https://tsotsa.org/usda/fdc/nutrient/1227> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204358-1225 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204358>,
+        <https://tsotsa.org/usda/fdc/nutrient/1225> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R691541-1095 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R691541>,
+        <https://tsotsa.org/usda/fdc/nutrient/1095> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693130-1098 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693130>,
+        <https://tsotsa.org/usda/fdc/nutrient/1098> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693137-1090 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693137>,
+        <https://tsotsa.org/usda/fdc/nutrient/1090> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693140-1042 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693140>,
+        <https://tsotsa.org/usda/fdc/nutrient/1042> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693143-1089 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693143>,
+        <https://tsotsa.org/usda/fdc/nutrient/1089> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707906-1051 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707906>,
+        <https://tsotsa.org/usda/fdc/nutrient/1051> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707918-1007 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707918>,
+        <https://tsotsa.org/usda/fdc/nutrient/1007> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707923-1003 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707923>,
+        <https://tsotsa.org/usda/fdc/nutrient/1003> ;
+    tsotsa:confidence 93.33 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707926-1079 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707926>,
+        <https://tsotsa.org/usda/fdc/nutrient/1079> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707938-2044 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707938>,
+        <https://tsotsa.org/usda/fdc/nutrient/2044> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707946-2039 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707946>,
+        <https://tsotsa.org/usda/fdc/nutrient/2039> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R708208-1003 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708208>,
+        <https://tsotsa.org/usda/fdc/nutrient/1003> ;
+    tsotsa:confidence 93.33 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R708706-1004 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Generic total fat corresponds to the general FDC Total lipid (fat) nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708706>,
+        <https://tsotsa.org/usda/fdc/nutrient/1004> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R708712-1008 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708712>,
+        <https://tsotsa.org/usda/fdc/nutrient/1008> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710065-1258 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Same fat category; the FDC target is explicitly the total saturated-fatty-acid measurement." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710065>,
+        <https://tsotsa.org/usda/fdc/nutrient/1258> ;
+    tsotsa:confidence 96.3 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710069-1292 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Same fat category; the FDC target is explicitly the total monounsaturated-fatty-acid measurement." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710069>,
+        <https://tsotsa.org/usda/fdc/nutrient/1292> ;
+    tsotsa:confidence 97.44 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710072-1293 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Same fat category; the FDC target is explicitly the total polyunsaturated-fatty-acid measurement." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710072>,
+        <https://tsotsa.org/usda/fdc/nutrient/1293> ;
+    tsotsa:confidence 97.44 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710075-1253 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710075>,
+        <https://tsotsa.org/usda/fdc/nutrient/1253> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710081-1079 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710081>,
+        <https://tsotsa.org/usda/fdc/nutrient/1079> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710088-1010 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710088>,
+        <https://tsotsa.org/usda/fdc/nutrient/1010> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710091-1042 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Orthographic underscore only; both denote phytic acid." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710091>,
+        <https://tsotsa.org/usda/fdc/nutrient/1042> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R711393-2044 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R711393>,
+        <https://tsotsa.org/usda/fdc/nutrient/2044> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713212-1087 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713212>,
+        <https://tsotsa.org/usda/fdc/nutrient/1087> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713215-2039 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713215>,
+        <https://tsotsa.org/usda/fdc/nutrient/2039> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713218-1253 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713218>,
+        <https://tsotsa.org/usda/fdc/nutrient/1253> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713221-1008 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713221>,
+        <https://tsotsa.org/usda/fdc/nutrient/1008> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713224-1008 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713224>,
+        <https://tsotsa.org/usda/fdc/nutrient/1008> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713228-1004 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713228>,
+        <https://tsotsa.org/usda/fdc/nutrient/1004> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713231-1089 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713231>,
+        <https://tsotsa.org/usda/fdc/nutrient/1089> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713234-1090 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713234>,
+        <https://tsotsa.org/usda/fdc/nutrient/1090> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713237-1101 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713237>,
+        <https://tsotsa.org/usda/fdc/nutrient/1101> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713240-1167 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713240>,
+        <https://tsotsa.org/usda/fdc/nutrient/1167> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713244-1292 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713244>,
+        <https://tsotsa.org/usda/fdc/nutrient/1292> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713258-1091 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713258>,
+        <https://tsotsa.org/usda/fdc/nutrient/1091> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713264-1293 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713264>,
+        <https://tsotsa.org/usda/fdc/nutrient/1293> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713267-1092 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713267>,
+        <https://tsotsa.org/usda/fdc/nutrient/1092> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713279-1003 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713279>,
+        <https://tsotsa.org/usda/fdc/nutrient/1003> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713290-1166 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713290>,
+        <https://tsotsa.org/usda/fdc/nutrient/1166> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713292-1258 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713292>,
+        <https://tsotsa.org/usda/fdc/nutrient/1258> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713297-1103 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713297>,
+        <https://tsotsa.org/usda/fdc/nutrient/1103> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713306-1093 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713306>,
+        <https://tsotsa.org/usda/fdc/nutrient/1093> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713316-1165 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713316>,
+        <https://tsotsa.org/usda/fdc/nutrient/1165> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713329-1079 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713329>,
+        <https://tsotsa.org/usda/fdc/nutrient/1079> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713334-1177 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713334>,
+        <https://tsotsa.org/usda/fdc/nutrient/1177> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713337-2067 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713337>,
+        <https://tsotsa.org/usda/fdc/nutrient/2067> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713340-1175 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713340>,
+        <https://tsotsa.org/usda/fdc/nutrient/1175> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713343-1162 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713343>,
+        <https://tsotsa.org/usda/fdc/nutrient/1162> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713347-1185 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713347>,
+        <https://tsotsa.org/usda/fdc/nutrient/1185> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713351-1051 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713351>,
+        <https://tsotsa.org/usda/fdc/nutrient/1051> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713356-1095 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713356>,
+        <https://tsotsa.org/usda/fdc/nutrient/1095> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R714266-1007 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R714266>,
+        <https://tsotsa.org/usda/fdc/nutrient/1007> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715443-2067 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715443>,
+        <https://tsotsa.org/usda/fdc/nutrient/2067> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715448-1114 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715448>,
+        <https://tsotsa.org/usda/fdc/nutrient/1114> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715454-1162 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715454>,
+        <https://tsotsa.org/usda/fdc/nutrient/1162> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715457-1166 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715457>,
+        <https://tsotsa.org/usda/fdc/nutrient/1166> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715462-1167 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715462>,
+        <https://tsotsa.org/usda/fdc/nutrient/1167> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715465-1175 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715465>,
+        <https://tsotsa.org/usda/fdc/nutrient/1175> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715467-1177 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715467>,
+        <https://tsotsa.org/usda/fdc/nutrient/1177> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715469-1178 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715469>,
+        <https://tsotsa.org/usda/fdc/nutrient/1178> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715471-1170 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Orthographic underscore only; both denote pantothenic acid." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715471>,
+        <https://tsotsa.org/usda/fdc/nutrient/1170> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R716986-1003 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R716986>,
+        <https://tsotsa.org/usda/fdc/nutrient/1003> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717119-1165 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717119>,
+        <https://tsotsa.org/usda/fdc/nutrient/1165> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717489-1091 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717489>,
+        <https://tsotsa.org/usda/fdc/nutrient/1091> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717495-1089 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717495>,
+        <https://tsotsa.org/usda/fdc/nutrient/1089> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717513-1092 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717513>,
+        <https://tsotsa.org/usda/fdc/nutrient/1092> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R719391-1007 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R719391>,
+        <https://tsotsa.org/usda/fdc/nutrient/1007> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722404-1091 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722404>,
+        <https://tsotsa.org/usda/fdc/nutrient/1091> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722408-1092 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722408>,
+        <https://tsotsa.org/usda/fdc/nutrient/1092> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722449-1090 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722449>,
+        <https://tsotsa.org/usda/fdc/nutrient/1090> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722452-1087 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722452>,
+        <https://tsotsa.org/usda/fdc/nutrient/1087> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722455-1007 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722455>,
+        <https://tsotsa.org/usda/fdc/nutrient/1007> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722921-1003 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722921>,
+        <https://tsotsa.org/usda/fdc/nutrient/1003> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722950-1177 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722950>,
+        <https://tsotsa.org/usda/fdc/nutrient/1177> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722955-2067 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722955>,
+        <https://tsotsa.org/usda/fdc/nutrient/2067> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723144-1091 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723144>,
+        <https://tsotsa.org/usda/fdc/nutrient/1091> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723767-1007 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723767>,
+        <https://tsotsa.org/usda/fdc/nutrient/1007> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723776-1093 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723776>,
+        <https://tsotsa.org/usda/fdc/nutrient/1093> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723781-1089 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723781>,
+        <https://tsotsa.org/usda/fdc/nutrient/1089> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723784-1095 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723784>,
+        <https://tsotsa.org/usda/fdc/nutrient/1095> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723787-1098 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723787>,
+        <https://tsotsa.org/usda/fdc/nutrient/1098> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723790-1101 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723790>,
+        <https://tsotsa.org/usda/fdc/nutrient/1101> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R724278-1091 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R724278>,
+        <https://tsotsa.org/usda/fdc/nutrient/1091> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R725498-1232 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R725498>,
+        <https://tsotsa.org/usda/fdc/nutrient/1232> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R725762-1121 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R725762>,
+        <https://tsotsa.org/usda/fdc/nutrient/1121> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R726284-1223 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R726284>,
+        <https://tsotsa.org/usda/fdc/nutrient/1223> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728427-1096 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728427>,
+        <https://tsotsa.org/usda/fdc/nutrient/1096> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728430-1097 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728430>,
+        <https://tsotsa.org/usda/fdc/nutrient/1097> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728435-1144 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728435>,
+        <https://tsotsa.org/usda/fdc/nutrient/1144> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728438-1101 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728438>,
+        <https://tsotsa.org/usda/fdc/nutrient/1101> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728441-1146 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728441>,
+        <https://tsotsa.org/usda/fdc/nutrient/1146> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728444-1155 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728444>,
+        <https://tsotsa.org/usda/fdc/nutrient/1155> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728471-1102 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728471>,
+        <https://tsotsa.org/usda/fdc/nutrient/1102> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729256-1097 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729256>,
+        <https://tsotsa.org/usda/fdc/nutrient/1097> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729258-1096 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729258>,
+        <https://tsotsa.org/usda/fdc/nutrient/1096> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729263-1102 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729263>,
+        <https://tsotsa.org/usda/fdc/nutrient/1102> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729277-1144 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729277>,
+        <https://tsotsa.org/usda/fdc/nutrient/1144> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729287-1146 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729287>,
+        <https://tsotsa.org/usda/fdc/nutrient/1146> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729363-1155 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729363>,
+        <https://tsotsa.org/usda/fdc/nutrient/1155> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R730262-1146 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R730262>,
+        <https://tsotsa.org/usda/fdc/nutrient/1146> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R732090-1096 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R732090>,
+        <https://tsotsa.org/usda/fdc/nutrient/1096> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R734351-1089 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734351>,
+        <https://tsotsa.org/usda/fdc/nutrient/1089> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R734526-1091 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734526>,
+        <https://tsotsa.org/usda/fdc/nutrient/1091> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R735212-1107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735212>,
+        <https://tsotsa.org/usda/fdc/nutrient/1107> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R735319-1175 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735319>,
+        <https://tsotsa.org/usda/fdc/nutrient/1175> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R735342-1114 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the USDA nutrient matching the TSOTSA component name and, where applicable, its recorded unit." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735342>,
+        <https://tsotsa.org/usda/fdc/nutrient/1114> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R735498-1106 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735498>,
+        <https://tsotsa.org/usda/fdc/nutrient/1106> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R735503-1107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735503>,
+        <https://tsotsa.org/usda/fdc/nutrient/1107> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737034-1004 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737034>,
+        <https://tsotsa.org/usda/fdc/nutrient/1004> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737269-1089 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737269>,
+        <https://tsotsa.org/usda/fdc/nutrient/1089> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737272-1107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737272>,
+        <https://tsotsa.org/usda/fdc/nutrient/1107> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737277-1091 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737277>,
+        <https://tsotsa.org/usda/fdc/nutrient/1091> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737303-1098 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737303>,
+        <https://tsotsa.org/usda/fdc/nutrient/1098> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737306-1106 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted as the USDA nutrient whose definition and unit match the TSOTSA component representation." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737306>,
+        <https://tsotsa.org/usda/fdc/nutrient/1106> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737311-1107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737311>,
+        <https://tsotsa.org/usda/fdc/nutrient/1107> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737473-1106 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review as the corresponding USDA FDC nutrient." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737473>,
+        <https://tsotsa.org/usda/fdc/nutrient/1106> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:exactMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R741632-2039 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Accepted after semantic review using the official USDA nutrient name, symbol, language variant, or established nutritional synonym." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R741632>,
+        <https://tsotsa.org/usda/fdc/nutrient/2039> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:fdc" ;
+    tsotsa:matchRelation "skos:closeMatch" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+<http://orkg.org/orkg/resource/R203158> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1008> .
+
+<http://orkg.org/orkg/resource/R203159> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1051> .
+
+<http://orkg.org/orkg/resource/R203160> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1003> .
+
+<http://orkg.org/orkg/resource/R203162> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2044> .
+
+<http://orkg.org/orkg/resource/R203164> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2039> .
+
+<http://orkg.org/orkg/resource/R203165> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1007> .
+
+<http://orkg.org/orkg/resource/R203167> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1093> .
+
+<http://orkg.org/orkg/resource/R203168> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1092> .
+
+<http://orkg.org/orkg/resource/R203169> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1087> .
+
+<http://orkg.org/orkg/resource/R203170> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1090> .
+
+<http://orkg.org/orkg/resource/R203171> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1089> .
+
+<http://orkg.org/orkg/resource/R203172> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1091> .
+
+<http://orkg.org/orkg/resource/R203173> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1095> .
+
+<http://orkg.org/orkg/resource/R203174> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1098> .
+
+<http://orkg.org/orkg/resource/R203176> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1101> .
+
+<http://orkg.org/orkg/resource/R203177> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2067> .
+
+<http://orkg.org/orkg/resource/R203178> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1105> .
+
+<http://orkg.org/orkg/resource/R203183> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1107> .
+
+<http://orkg.org/orkg/resource/R203184> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1114> .
+
+<http://orkg.org/orkg/resource/R203186> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1185> .
+
+<http://orkg.org/orkg/resource/R203188> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1166> .
+
+<http://orkg.org/orkg/resource/R203189> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1165> .
+
+<http://orkg.org/orkg/resource/R203190> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1175> .
+
+<http://orkg.org/orkg/resource/R203194> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1162> .
+
+<http://orkg.org/orkg/resource/R203197> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1253> .
+
+<http://orkg.org/orkg/resource/R203200> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1079> .
+
+<http://orkg.org/orkg/resource/R203611> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1103> .
+
+<http://orkg.org/orkg/resource/R203612> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1106> .
+
+<http://orkg.org/orkg/resource/R203613> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1107> .
+
+<http://orkg.org/orkg/resource/R203615> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1165> .
+
+<http://orkg.org/orkg/resource/R203616> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1166> .
+
+<http://orkg.org/orkg/resource/R203617> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1175> .
+
+<http://orkg.org/orkg/resource/R203619> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1178> .
+
+<http://orkg.org/orkg/resource/R203896> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1079> .
+
+<http://orkg.org/orkg/resource/R204339> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1210> .
+
+<http://orkg.org/orkg/resource/R204340> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1211> .
+
+<http://orkg.org/orkg/resource/R204341> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1212> .
+
+<http://orkg.org/orkg/resource/R204342> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1213> .
+
+<http://orkg.org/orkg/resource/R204343> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1214> .
+
+<http://orkg.org/orkg/resource/R204344> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1216> .
+
+<http://orkg.org/orkg/resource/R204345> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1221> .
+
+<http://orkg.org/orkg/resource/R204346> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1226> .
+
+<http://orkg.org/orkg/resource/R204348> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1224> .
+
+<http://orkg.org/orkg/resource/R204349> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1219> .
+
+<http://orkg.org/orkg/resource/R204350> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1217> .
+
+<http://orkg.org/orkg/resource/R204351> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1215> .
+
+<http://orkg.org/orkg/resource/R204352> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1223> .
+
+<http://orkg.org/orkg/resource/R204354> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1218> .
+
+<http://orkg.org/orkg/resource/R204355> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1220> .
+
+<http://orkg.org/orkg/resource/R204356> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1222> .
+
+<http://orkg.org/orkg/resource/R204357> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1227> .
+
+<http://orkg.org/orkg/resource/R204358> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1225> .
+
+<http://orkg.org/orkg/resource/R691541> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1095> .
+
+<http://orkg.org/orkg/resource/R693130> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1098> .
+
+<http://orkg.org/orkg/resource/R693137> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1090> .
+
+<http://orkg.org/orkg/resource/R693140> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1042> .
+
+<http://orkg.org/orkg/resource/R693143> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1089> .
+
+<http://orkg.org/orkg/resource/R707906> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1051> .
+
+<http://orkg.org/orkg/resource/R707918> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1007> .
+
+<http://orkg.org/orkg/resource/R707923> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1003> .
+
+<http://orkg.org/orkg/resource/R707926> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1079> .
+
+<http://orkg.org/orkg/resource/R707938> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2044> .
+
+<http://orkg.org/orkg/resource/R707946> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2039> .
+
+<http://orkg.org/orkg/resource/R708208> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1003> .
+
+<http://orkg.org/orkg/resource/R708706> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1004> .
+
+<http://orkg.org/orkg/resource/R708712> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1008> .
+
+<http://orkg.org/orkg/resource/R710065> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1258> .
+
+<http://orkg.org/orkg/resource/R710069> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1292> .
+
+<http://orkg.org/orkg/resource/R710072> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1293> .
+
+<http://orkg.org/orkg/resource/R710075> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1253> .
+
+<http://orkg.org/orkg/resource/R710081> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1079> .
+
+<http://orkg.org/orkg/resource/R710088> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1010> .
+
+<http://orkg.org/orkg/resource/R710091> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1042> .
+
+<http://orkg.org/orkg/resource/R711393> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2044> .
+
+<http://orkg.org/orkg/resource/R713212> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1087> .
+
+<http://orkg.org/orkg/resource/R713215> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2039> .
+
+<http://orkg.org/orkg/resource/R713218> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1253> .
+
+<http://orkg.org/orkg/resource/R713221> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1008> .
+
+<http://orkg.org/orkg/resource/R713224> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1008> .
+
+<http://orkg.org/orkg/resource/R713228> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1004> .
+
+<http://orkg.org/orkg/resource/R713231> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1089> .
+
+<http://orkg.org/orkg/resource/R713234> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1090> .
+
+<http://orkg.org/orkg/resource/R713237> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1101> .
+
+<http://orkg.org/orkg/resource/R713240> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1167> .
+
+<http://orkg.org/orkg/resource/R713244> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1292> .
+
+<http://orkg.org/orkg/resource/R713258> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1091> .
+
+<http://orkg.org/orkg/resource/R713264> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1293> .
+
+<http://orkg.org/orkg/resource/R713267> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1092> .
+
+<http://orkg.org/orkg/resource/R713279> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1003> .
+
+<http://orkg.org/orkg/resource/R713290> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1166> .
+
+<http://orkg.org/orkg/resource/R713292> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1258> .
+
+<http://orkg.org/orkg/resource/R713297> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1103> .
+
+<http://orkg.org/orkg/resource/R713306> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1093> .
+
+<http://orkg.org/orkg/resource/R713316> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1165> .
+
+<http://orkg.org/orkg/resource/R713329> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1079> .
+
+<http://orkg.org/orkg/resource/R713334> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1177> .
+
+<http://orkg.org/orkg/resource/R713337> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2067> .
+
+<http://orkg.org/orkg/resource/R713340> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1175> .
+
+<http://orkg.org/orkg/resource/R713343> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1162> .
+
+<http://orkg.org/orkg/resource/R713347> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1185> .
+
+<http://orkg.org/orkg/resource/R713351> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1051> .
+
+<http://orkg.org/orkg/resource/R713356> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1095> .
+
+<http://orkg.org/orkg/resource/R714266> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1007> .
+
+<http://orkg.org/orkg/resource/R715443> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2067> .
+
+<http://orkg.org/orkg/resource/R715448> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1114> .
+
+<http://orkg.org/orkg/resource/R715454> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1162> .
+
+<http://orkg.org/orkg/resource/R715457> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1166> .
+
+<http://orkg.org/orkg/resource/R715462> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1167> .
+
+<http://orkg.org/orkg/resource/R715465> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1175> .
+
+<http://orkg.org/orkg/resource/R715467> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1177> .
+
+<http://orkg.org/orkg/resource/R715469> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1178> .
+
+<http://orkg.org/orkg/resource/R715471> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1170> .
+
+<http://orkg.org/orkg/resource/R716986> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1003> .
+
+<http://orkg.org/orkg/resource/R717119> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1165> .
+
+<http://orkg.org/orkg/resource/R717489> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1091> .
+
+<http://orkg.org/orkg/resource/R717495> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1089> .
+
+<http://orkg.org/orkg/resource/R717513> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1092> .
+
+<http://orkg.org/orkg/resource/R719391> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1007> .
+
+<http://orkg.org/orkg/resource/R722404> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1091> .
+
+<http://orkg.org/orkg/resource/R722408> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1092> .
+
+<http://orkg.org/orkg/resource/R722449> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1090> .
+
+<http://orkg.org/orkg/resource/R722452> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1087> .
+
+<http://orkg.org/orkg/resource/R722455> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1007> .
+
+<http://orkg.org/orkg/resource/R722921> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1003> .
+
+<http://orkg.org/orkg/resource/R722950> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1177> .
+
+<http://orkg.org/orkg/resource/R722955> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/2067> .
+
+<http://orkg.org/orkg/resource/R723144> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1091> .
+
+<http://orkg.org/orkg/resource/R723767> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1007> .
+
+<http://orkg.org/orkg/resource/R723776> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1093> .
+
+<http://orkg.org/orkg/resource/R723781> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1089> .
+
+<http://orkg.org/orkg/resource/R723784> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1095> .
+
+<http://orkg.org/orkg/resource/R723787> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1098> .
+
+<http://orkg.org/orkg/resource/R723790> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1101> .
+
+<http://orkg.org/orkg/resource/R724278> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1091> .
+
+<http://orkg.org/orkg/resource/R725498> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1232> .
+
+<http://orkg.org/orkg/resource/R725762> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1121> .
+
+<http://orkg.org/orkg/resource/R726284> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1223> .
+
+<http://orkg.org/orkg/resource/R728427> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1096> .
+
+<http://orkg.org/orkg/resource/R728430> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1097> .
+
+<http://orkg.org/orkg/resource/R728435> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1144> .
+
+<http://orkg.org/orkg/resource/R728438> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1101> .
+
+<http://orkg.org/orkg/resource/R728441> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1146> .
+
+<http://orkg.org/orkg/resource/R728444> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1155> .
+
+<http://orkg.org/orkg/resource/R728471> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1102> .
+
+<http://orkg.org/orkg/resource/R729256> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1097> .
+
+<http://orkg.org/orkg/resource/R729258> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1096> .
+
+<http://orkg.org/orkg/resource/R729263> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1102> .
+
+<http://orkg.org/orkg/resource/R729277> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1144> .
+
+<http://orkg.org/orkg/resource/R729287> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1146> .
+
+<http://orkg.org/orkg/resource/R729363> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1155> .
+
+<http://orkg.org/orkg/resource/R730262> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1146> .
+
+<http://orkg.org/orkg/resource/R732090> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1096> .
+
+<http://orkg.org/orkg/resource/R734351> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1089> .
+
+<http://orkg.org/orkg/resource/R734526> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1091> .
+
+<http://orkg.org/orkg/resource/R735212> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1107> .
+
+<http://orkg.org/orkg/resource/R735319> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1175> .
+
+<http://orkg.org/orkg/resource/R735342> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1114> .
+
+<http://orkg.org/orkg/resource/R735498> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1106> .
+
+<http://orkg.org/orkg/resource/R735503> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1107> .
+
+<http://orkg.org/orkg/resource/R737034> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1004> .
+
+<http://orkg.org/orkg/resource/R737269> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1089> .
+
+<http://orkg.org/orkg/resource/R737272> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1107> .
+
+<http://orkg.org/orkg/resource/R737277> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1091> .
+
+<http://orkg.org/orkg/resource/R737303> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1098> .
+
+<http://orkg.org/orkg/resource/R737306> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1106> .
+
+<http://orkg.org/orkg/resource/R737311> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/1107> .
+
+<http://orkg.org/orkg/resource/R737473> skos:exactMatch <https://tsotsa.org/usda/fdc/nutrient/1106> .
+
+<http://orkg.org/orkg/resource/R741632> skos:closeMatch <https://tsotsa.org/usda/fdc/nutrient/2039> .
+

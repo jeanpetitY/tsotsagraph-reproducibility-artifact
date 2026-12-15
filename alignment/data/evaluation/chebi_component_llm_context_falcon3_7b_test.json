@@ -1,0 +1,20 @@
+{
+  "input_file": "data/context/chebi_component_llm_context_falcon3_7b_test.jsonl",
+  "gold_file": "data/gold/chebi/chebi_component_reviewed.csv",
+  "reviewed_subject_count": 102,
+  "evaluable_subject_count": 95,
+  "negative_subject_count": 7,
+  "missing_subject_count": 0,
+  "prediction_count": 56,
+  "correct_prediction_count": 43,
+  "precision": 0.7679,
+  "recall": 0.4526,
+  "f1": 0.5695,
+  "coverage": 0.549,
+  "hits_at_1": 0.7789,
+  "hits_at_5": 1.0,
+  "mrr": 0.8877,
+  "missing_subjects": [],
+  "split_file": "data/splits/chebi_component_split.json",
+  "partition": "test"
+}

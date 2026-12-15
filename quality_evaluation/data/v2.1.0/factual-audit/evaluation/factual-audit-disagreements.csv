@@ -1,0 +1,5 @@
+sample_id,food_label,component_label,differing_fields,annotator_a_overall,annotator_b_overall,adjudicated_decision,adjudication_note
+AUD-155,"Banana, ripe01",Zinc,value_decision;overall_decision,correct,incorrect,incorrect,"Table 7 reports 1.48 mg/kg Zn for Banana, ripe; 0.789 mg/kg belongs to Papaya."
+AUD-169,"Cinnamon, ground01",Fer,overall_decision,correct,correct_after_normalization,correct_after_normalization,The value 8.3 mg matches; Fer is the French label for iron.
+AUD-192,"False sesame,leaves,boiled01",Phosporus,overall_decision,correct,correct_after_normalization,correct_after_normalization,The value 49 mg matches after normalizing the misspelling Phosporus to phosphorus.
+AUD-195,"Lettuce,raw01",Phosporus,value_decision;preparation_decision;overall_decision,correct,incorrect,correct,"Row 04_040 reports phosphorus at 28 mg; 0.8 mg is iron, and raw matches the preparation."

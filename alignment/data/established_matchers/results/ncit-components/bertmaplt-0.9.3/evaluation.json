@@ -1,0 +1,83 @@
+{
+  "annotation_properties": [
+    "http://www.w3.org/2000/01/rdf-schema#label",
+    "http://www.w3.org/2004/02/skos/core#altLabel"
+  ],
+  "auxiliary_ontologies": [],
+  "best_predictions": 10,
+  "deeponto_commit": "3f340e4220f1171dce8fe91d50aa860fbd2cdb16",
+  "epochs": null,
+  "gold_used_during_generation": false,
+  "inputs": {
+    "entity-map.csv": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/entity-map.csv",
+      "sha256": "01f72ccbe176511fbc8c375ba53b82243b54e60e2b80d33a97244127e989cb99",
+      "size_bytes": 44793179
+    },
+    "manifest.json": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/manifest.json",
+      "sha256": "16a6e5b99cb2bef98cd7d2b6f1a8521d8fc29fbb21805fd0410475ca97e1b9e9",
+      "size_bytes": 2473
+    },
+    "reference.tsv": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/reference.tsv",
+      "sha256": "b0fa30f2a1da79b27bdf770f16e93537c6e54a67e9383a9e7e0e502aa3de0bef",
+      "size_bytes": 20532
+    },
+    "source-proxy.owl": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/source-proxy.owl",
+      "sha256": "54bf458ca87bc09c0984048004f5618011cd0e801442feba6e56d0fb7bd97f39",
+      "size_bytes": 29826
+    },
+    "target-proxy.owl": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/target-proxy.owl",
+      "sha256": "405dd88b83a409b917ea0532dfe6098a070f45a91eb77b402f996ffef872f8a3",
+      "size_bytes": 91946898
+    }
+  },
+  "jvm_memory": "25g",
+  "known_mappings": null,
+  "method": "bertmaplt",
+  "metrics": {
+    "candidate_recall_at_k": 0.6021505376344086,
+    "coverage": 0.6636363636363637,
+    "f1": 0.37349397590361444,
+    "gold_positive_count": 93,
+    "native_alignment_f1": 0.5137614678899083,
+    "native_alignment_precision": 0.448,
+    "native_alignment_predicted_count": 125,
+    "native_alignment_recall": 0.6021505376344086,
+    "native_alignment_true_positive_count": 56,
+    "precision": 0.4246575342465753,
+    "predicted_count": 73,
+    "recall": 0.3333333333333333,
+    "source_count": 110,
+    "top1_accuracy": 0.2818181818181818,
+    "true_positive_count": 31
+  },
+  "model": "emilyalsentzer/Bio_ClinicalBERT",
+  "peak_rss_mib": 4005.67578125,
+  "prediction_batch_size": 128,
+  "predictions": {
+    "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/results/ncit-components/bertmaplt-0.9.3/predictions.jsonl",
+    "sha256": "14e02259e5331dc7537df8cd0ae85495db4b24c22d353efb58c2d5eb98c34e17",
+    "size_bytes": 20637
+  },
+  "raw_candidates": 200,
+  "raw_mappings": {
+    "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/results/ncit-components/bertmaplt-0.9.3/native/bertmaplt/match/raw_mappings.tsv",
+    "sha256": "21eb06d612a09e9931a0a8923e48e3c574695a462e3e4de8eb1ddbd01d463f13",
+    "size_bytes": 27861
+  },
+  "runtime_seconds": 45.60552254784852,
+  "schema_version": 1,
+  "seed": 42,
+  "software_lock": {
+    "path": "${ARTIFACT_ROOT}/alignment/established_matchers/bertmap/uv.lock",
+    "sha256": "eaeb97dfec3bed37985d1e2cca9f1f3b41e57c979fcf0eac776f50b2828db8b4",
+    "size_bytes": 246870
+  },
+  "system": "BERTMapLt",
+  "system_version": "DeepOnto 0.9.3",
+  "training_batch_size": null
+}

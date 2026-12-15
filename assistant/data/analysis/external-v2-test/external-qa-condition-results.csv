@@ -1,0 +1,6 @@
+condition,label,behavior_accuracy,behavior_ci95_low,behavior_ci95_high,macro_status_behavior_accuracy,supported_coverage,supported_exact,supported_exact_ci95_low,supported_exact_ci95_high,supported_f1,supported_f1_ci95_low,supported_f1_ci95_high,grounded_abstention,clarification
+llm_only,LLM-only (closed book),0.396226,0.264151,0.528302,0.510101,0.84,0.0,0.0,0.0,0.026667,0.0,0.08,,0.0
+semantic_rag,Semantic retrieval + LLM,0.324895,0.265823,0.383966,0.431348,0.64,0.12,0.0,0.24,0.166667,0.04,0.313333,0.315217,0.107143
+kg_query_only,KG query-only,0.818565,0.767932,0.869198,0.567605,0.64,0.56,0.36,0.76,0.56,0.36,0.76,0.967391,0.0
+hybrid_kag,TSOTSAGraph-grounded hybrid KAG,0.683544,0.624473,0.742616,0.442153,0.6,0.56,0.36,0.76,0.56,0.36,0.76,0.798913,0.0
+always_abstain,Always abstain,0.776371,0.721519,0.82711,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0

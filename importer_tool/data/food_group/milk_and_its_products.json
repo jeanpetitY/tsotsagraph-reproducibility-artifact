@@ -1,0 +1,6866 @@
+[
+  {
+    "portion": "100g",
+    "code": "10_019",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Breastmilk, colostrum",
+    "local_name": null,
+    "food_name_english": "Breastmilk, colostrum",
+    "food_name_french": "Lait maternel, colostrum",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "249",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "59",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "88.2",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "1.9",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "2.6",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "7.1",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.2",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "28",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "3",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "14",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "70",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "47",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.60",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "178",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "166",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "155",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "135",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "tr",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "1.30",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "tr",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.03",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "42",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "tr",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "2",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "2",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "2",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.10",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "7",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "31",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "1.08",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "1.08",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.30",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.22",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.02",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Breastmilk",
+      "colostrum"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_004",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Breastmilk, mature",
+    "local_name": null,
+    "food_name_english": "Breastmilk, mature",
+    "food_name_french": "Lait maternel",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "292",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "70",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "86.8",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "1.1",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "[3.5]",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "8.4",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.2",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "26",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.2",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "3",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "16",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "60",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "6",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "61",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "61",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "60",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.34",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.5",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.2",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "17",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.01",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.05",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "4",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "15",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "1.62",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "1.29",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.41",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.30",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.02",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Breastmilk",
+      "mature"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_006",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Cheese, cheddar, from cow’s milk",
+    "local_name": null,
+    "food_name_english": "Cheese, cheddar, from cow’s milk",
+    "food_name_french": "Fromage, cheddar, de lait de vache",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "1650",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "397",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "37.4",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "24.7",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "32.3",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "1.8",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "3.8",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "788",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.7",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "30",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "532",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "82",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "487",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "3.93",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.07",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "272",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "263",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "255",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "104",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "104",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "1.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "1.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0.06",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0.03",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.36",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "3.9",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "230",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "18",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "18",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "18",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "1.80",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "101",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "20.60",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "9.07",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.84",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.47",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.19",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Cheese",
+      "cheddar",
+      "from cow’s milk"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_028",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Cheese, fresh curd, from cow’s milk",
+    "local_name": null,
+    "food_name_english": "Cheese, fresh curd, from cow’s milk",
+    "food_name_french": "Fromage, blanc, frais, de lait de vache",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "909",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "219",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "63.0",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "15.5",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "[15.7]",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "3.8",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "2.0",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "630",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "1.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "31",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "443",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "153",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "31",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.61",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.10",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "116",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "114",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "113",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "19",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "19",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0.15",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.03",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.13",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "3.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "220",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "33",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "33",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "33",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "[0.59]",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "57",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "9.81",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "4.51",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.54",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.23",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.07",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Cheese",
+      "fresh curd",
+      "from cow’s milk"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_008",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Cheese, Gouda, from cow’s milk",
+    "local_name": null,
+    "food_name_english": "Cheese, Gouda, from cow’s milk",
+    "food_name_french": "Fromage, Gouda, de lait de vache",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "1580",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "380",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "40.6",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "23.9",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "31.5",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "0.3",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "3.7",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "806",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "31",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "565",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "71",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "511",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "3.74",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.06",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "221",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "210",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "199",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "131",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "131",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "1.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "1.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.34",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "6.3",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "370",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.06",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "21",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "21",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "21",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "1.70",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "96",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "20.40",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "8.60",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.81",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.52",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.23",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Cheese",
+      "Gouda",
+      "from cow’s milk"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_007",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Cheese, hard type, from goat’s milk",
+    "local_name": null,
+    "food_name_english": "Cheese, hard type, from goat’s milk",
+    "food_name_french": "Fromage, de chèvre, à pâte dure",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "1860",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "447",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "29.0",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "30.5",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "35.6",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "1.2",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "3.7",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "895",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "1.9",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "54",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "729",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "116",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "423",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "1.59",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.09",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "493",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "486",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "478",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "91",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "91",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[0.31]",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.31",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.14",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.17",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "5.9",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.5",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "321",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.08",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.12",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "105",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "24.70",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "8.13",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.85",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.69",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.12",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Cheese",
+      "hard type",
+      "from goat’s milk"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_027",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Cheese, processed, spreadable, shelf-stable (e.g. Laughing Cow)",
+    "local_name": null,
+    "food_name_english": "Cheese, processed, spreadable, shelf-stable (e.g. Laughing Cow)",
+    "food_name_french": "Fromage, fondu à tartiner, longue conservation (ex. vache-qui-rit)",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "1130",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "271",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "52.8",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "14.8",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "20.4",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "7.0",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "5.0",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "524",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.3",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "26",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "837",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "220",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "1000",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "2.33",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.19",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "202",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "195",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "188",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "87",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "87",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.2",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.22",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.22",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.06",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.39",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "3.3",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "192",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "11",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "11",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "11",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.62",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "64",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "13.20",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "5.41",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.63",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.39",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.15",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Cheese",
+      "processed",
+      "spreadable",
+      "shelf-stable (e.g. Laughing Cow)"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_009",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Cream, from cow’s milk, ca. 38% fat",
+    "local_name": null,
+    "food_name_english": "Cream, from cow’s milk, ca. 38% fat",
+    "food_name_french": "Crème, de lait de vache, env. 38% de mat. grasse",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "1450",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "351",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "57.4",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "2.1",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "36.6",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "3.5",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.5",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "73",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.3",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "7",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "58",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "139",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "39",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.53",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.03",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "431",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "417",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "403",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "166",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "166",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "1.0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "1.10",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "1.10",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0.03",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0.14",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.08",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.5",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "25",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "25",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "25",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "25",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.10",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "124",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "23.20",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "10.40",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.93",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.49",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.14",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Cream",
+      "from cow’s milk",
+      "ca. 38% fat"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_010",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Cream, from cow’s milk, reduced fat, ca. 18% fat",
+    "local_name": null,
+    "food_name_english": "Cream, from cow’s milk, reduced fat, ca. 18% fat",
+    "food_name_french": "Crème, de lait de vache, faible teneur en matière grasse (env. 18%)",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "754",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "183",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "75.5",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "2.7",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "17.3",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "4.0",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.5",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "83",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "9",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "77",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "113",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "49",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.27",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.01",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "202",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "193",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "184",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "109",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "109",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "1.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.61",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.61",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.16",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "45",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "24",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "24",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "24",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.21",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "50",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "11.00",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "4.71",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.68",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.36",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.10",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Cream",
+      "from cow’s milk",
+      "reduced fat",
+      "ca. 18% fat"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_011",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Infant formula, powder, for 3 months, fortified",
+    "local_name": null,
+    "food_name_english": "Infant formula, powder, for 3 months, fortified",
+    "food_name_french": "Lait infantile en poudre, 1er âge (3 mois), enrichi",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "2170",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "519",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "2.0",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "12.1",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "27.7",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "55.4",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "2.8",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "358",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "9.3",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "31",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "280",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "482",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "140",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "3.90",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.37",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "467",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "467",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "467",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "7.8",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "5.00",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.52",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.78",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "[3.9]",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "3.9",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.33",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "39",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "39",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "39",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "1.00",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "43",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "32",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "11.70",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "8.54",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "5.91",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Infant formula",
+      "powder",
+      "for 3 months",
+      "fortified"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_012",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Infant formula, powder, for 6 months, fortified",
+    "local_name": null,
+    "food_name_english": "Infant formula, powder, for 6 months, fortified",
+    "food_name_french": "Lait infantile en poudre, 2e âge (6 mois), enrichi",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "2000",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "475",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "2.0",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "18.0",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "19.7",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "56.6",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "3.8",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "810",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "8.5",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "66",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "458",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "704",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "225",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "3.50",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.41",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "488",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "488",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "488",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "8.5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "5.10",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.57",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.85",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "[4.3]",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "4.3",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.34",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "42",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "42",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "42",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.90",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "46",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "6",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "8.33",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "6.08",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "4.21",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Infant formula",
+      "powder",
+      "for 6 months",
+      "fortified"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_018",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, camel, fresh",
+    "local_name": null,
+    "food_name_english": "Milk, camel, fresh",
+    "food_name_french": "Lait, de chamelle, frais",
+    "scientific_name": "Camelus dromedarius",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "241",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "58",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "89.8",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "3.0",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "4.0",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "2.4",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.8",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "116",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.2",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "13",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "87",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "151",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "61",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.35",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.15",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "13",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "13",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "13",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "[0]",
+        "unit": "mcg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.06",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "[0.9]",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "55",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "4",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "9",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "1.74",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "1.07",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.15",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.06",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.04",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "camel",
+      "fresh"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_015",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, cow, canned, condensed, sweetened",
+    "local_name": null,
+    "food_name_english": "Milk, cow, canned, condensed, sweetened",
+    "food_name_french": "Lait, de vache, en conserve, condensé, sucré",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "1390",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "329",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "26.9",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "7.5",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "8.5",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "55.6",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "1.6",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "279",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.4",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "28",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "238",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "372",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "325",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.95",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.10",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "92",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "90",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "87",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "30",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "30",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "tr",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[0.65]",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.65",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.09",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.38",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "2.0",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.2",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "105",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "11",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "11",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "11",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.50",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "4",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "27",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "5.35",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "2.46",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.22",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.14",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.07",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "cow",
+      "canned",
+      "condensed",
+      "sweetened"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_016",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, cow, canned, evaporated",
+    "local_name": null,
+    "food_name_english": "Milk, cow, canned, evaporated",
+    "food_name_french": "Lait, de vache, en conserve, concentré",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "657",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "157",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "69.5",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "7.4",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "8.6",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "12.6",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "2.0",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "258",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.2",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "60",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "233",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "253",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "106",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.96",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "83",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "80",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "76",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "[44]",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "44",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "tr",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[0.21]",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.21",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.12",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.35",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "2.3",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.6",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "98",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "6",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "6",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "6",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.15",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "24",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "5.72",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "2.21",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.16",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.09",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.03",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "cow",
+      "canned",
+      "evaporated"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_017",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, cow, powder, skimmed, unfortified",
+    "local_name": null,
+    "food_name_english": "Milk, cow, powder, skimmed, unfortified",
+    "food_name_french": "Lait, de vache, en poudre, écrémé, non enrichi",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "1510",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "356",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "4.2",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "36.4",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "[1.0]",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "50.4",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "8.0",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "1270",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.9",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "123",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "1010",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "1680",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "468",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "3.77",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.08",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "9",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "9",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[0.02]",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.34",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "1.60",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "9.3",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.9",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "506",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.34",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "50",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "50",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "50",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "3.00",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "17",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "20",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "0.64",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "0.26",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.04",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.03",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.01",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "cow",
+      "powder",
+      "skimmed",
+      "unfortified"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_002",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, cow, powder, whole, unfortified",
+    "local_name": null,
+    "food_name_english": "Milk, cow, powder, whole, unfortified",
+    "food_name_french": "Lait, de vache, en poudre, entier, non enrichi",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "2060",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "493",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "4.5",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "25.8",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "[26.8]",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "37.3",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "5.7",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "925",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "85",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "680",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "1140",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "380",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "3.34",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.08",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "344",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "329",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "329",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "88",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "88",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[1.10]",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "1.10",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.30",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "1.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "6.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "362",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.25",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "37",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "37",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "37",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "1.80",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "13",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "104",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "16.70",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "7.91",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.67",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.46",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.18",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "cow",
+      "powder",
+      "whole",
+      "unfortified"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_013",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, cow, reduced fat, 1.5–2% fat",
+    "local_name": null,
+    "food_name_english": "Milk, cow, reduced fat, 1.5–2% fat",
+    "food_name_french": "Lait, de vache, partiellement écrémé, 1.5–2% de mat. grasse",
+    "scientific_name": "Bos taurus",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "202",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "48",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "89.5",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "3.4",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "1.8",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "4.6",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.7",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "128",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "31",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "85",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "150",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "50",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.39",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "22",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "22",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "22",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.17",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.9",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "46",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "4",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.32",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "2",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "6",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "1.07",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "0.54",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.06",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.03",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.01",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "cow",
+      "reduced fat",
+      "1.5–2% fat"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_014",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, cow, skimmed, 0.5% fat",
+    "local_name": null,
+    "food_name_english": "Milk, cow, skimmed, 0.5% fat",
+    "food_name_french": "Lait, de vache, écrémé, 0.5% de mat. grasse",
+    "scientific_name": "Bos taurus",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "158",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "37",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "90.6",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "3.5",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "0.6",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "4.6",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.7",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "138",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "tr",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "22",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "97",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "113",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "63",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.40",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.01",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "[tr]",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.14",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.9",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "47",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.40",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "2",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "0.36",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "0.17",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.02",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.01",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.00",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "cow",
+      "skimmed",
+      "0.5% fat"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_022",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, cow, whole, fermented",
+    "local_name": null,
+    "food_name_english": "Milk, cow, whole, fermented",
+    "food_name_french": "Lait, de vache, entier, fermenté",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "257",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "62",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "88.4",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "3.3",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "3.6",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "4.0",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.7",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "117",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "11",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "96",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "126",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "43",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.28",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "40",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "39",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "37",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "17",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "17",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.17",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.13",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0.11",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.7",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "tr",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "41",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.19",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "8",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "2.20",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "1.09",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.12",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.04",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.02",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "cow",
+      "whole",
+      "fermented"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_001",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, cow, whole, pasteurized or UHT, 3.5% fat",
+    "local_name": null,
+    "food_name_english": "Milk, cow, whole, pasteurized or UHT, 3.5% fat",
+    "food_name_french": "Lait, de vache, entier, pasteurisé ou stérilisé UHT, 3.5% de mat. grasse",
+    "scientific_name": "Bos taurus",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "268",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "64",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "87.5",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "3.3",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "3.4",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "5.1",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.7",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "119",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "12",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "111",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "147",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "45",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.63",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.01",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "43",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "42",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "40",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "17",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "17",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.17",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.13",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0.11",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.27",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "39",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.03",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "8",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "8",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "8",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.59",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "14",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "2.11",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "0.98",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.12",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.05",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.01",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "cow",
+      "whole",
+      "pasteurized or UHT",
+      "3.5% fat"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_029",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, cow, whole, raw, 4.5% fat",
+    "local_name": null,
+    "food_name_english": "Milk, cow, whole, raw, 4.5% fat",
+    "food_name_french": "Lait, de vache, entier, cru, 4.5% de mat. grasse",
+    "scientific_name": "Bos taurus",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "323",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "78",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "86.2",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "3.1",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "5.0",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "5.0",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.7",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "191",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "13",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "90",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "159",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "45",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.32",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.01",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "30",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "29",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "27",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "17",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "17",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.17",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.13",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0.11",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.20",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "1.0",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "52",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.03",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "6",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "6",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "6",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.40",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "21",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "3.14",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "1.45",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.17",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.07",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.02",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "cow",
+      "whole",
+      "raw",
+      "4.5% fat"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_003",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, goat, fresh",
+    "local_name": null,
+    "food_name_english": "Milk, goat, fresh",
+    "food_name_french": "Lait, de chèvre, frais",
+    "scientific_name": "Capra aegagrus hircus",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "345",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "83",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "85.2",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "3.9",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "5.3",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "4.9",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.8",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "159",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "20",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "116",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "185",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "55",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.38",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "38",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "37",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "37",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[0.02]",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.07",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.17",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "1.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.4",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "41",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.03",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.10",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "6",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "3.22",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "1.45",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.32",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.22",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.07",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "goat",
+      "fresh"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_024",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, sheep or goat, fermented",
+    "local_name": null,
+    "food_name_english": "Milk, sheep or goat, fermented",
+    "food_name_french": "Lait, de brebis ou de chèvre, fermenté",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "354",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "85",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "83.6",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "4.8",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "[4.5]",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "6.4",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.8",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "145",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "13",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "129",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "166",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "48",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.48",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "42",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "41",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "41",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[0.29]",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.13",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "1.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.4",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "43",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.30",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "5",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "2.72",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "1.22",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.27",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.17",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.05",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "sheep or goat",
+      "fermented"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_023",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Milk, sheep, fresh",
+    "local_name": null,
+    "food_name_english": "Milk, sheep, fresh",
+    "food_name_french": "Lait, de brebis, frais",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "416",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "100",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "82.1",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "5.9",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "[6.4]",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "4.7",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "1.0",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "164",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "15",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "141",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "146",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "40",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.62",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "46",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "45",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "45",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.2",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[0.11]",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.18",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "1.2",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.5",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "43",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.08",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "5",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.50",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "3",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "6",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "4.11",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "1.61",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.33",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.15",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.06",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Milk",
+      "sheep",
+      "fresh"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_026",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Yoghurt, from reduced fat/skimmed cow’s milk, sweetened/with fruit",
+    "local_name": null,
+    "food_name_english": "Yoghurt, from reduced fat/skimmed cow’s milk, sweetened/with fruit",
+    "food_name_french": "Yaourt, de lait de vache partiellement écrémé, sucré/avec fruits",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "351",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "83",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "80.2",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "3.5",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "1.4",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "14.0",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0.2",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.8",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "147",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "17",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "102",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "182",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "64",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.42",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.01",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "19",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "18",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "18",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "2",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "2",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "0.06",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.06",
+        "unit": "mg"
+      },
+      {
+        "name": "Beta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Gamma-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Delta-tocopherol",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.18",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "40",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.08",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "10",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "10",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "10",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.25",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "0",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "5",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "0.90",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "0.35",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.07",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.03",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.01",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Yoghurt",
+      "from reduced fat/skimmed cow’s milk",
+      "sweetened/with fruit"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_025",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Yoghurt, plain, from reduced fat/skimmed cow’s milk",
+    "local_name": null,
+    "food_name_english": "Yoghurt, plain, from reduced fat/skimmed cow’s milk",
+    "food_name_french": "Yaourt, de lait de vache partiellement écrémé, nature",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "245",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "58",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "86.4",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "3.8",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "1.4",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "7.5",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.9",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "149",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "15",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "110",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "194",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "66",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.81",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.01",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "21",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "21",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "20",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "2",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "2",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[0.05]",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.05",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.02",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.19",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "39",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "10",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "10",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "10",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.50",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "5",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "0.89",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "0.42",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.04",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.02",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.01",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Yoghurt",
+      "plain",
+      "from reduced fat/skimmed cow’s milk"
+    ]
+  },
+  {
+    "portion": "100g",
+    "code": "10_005",
+    "extracted_from": "https://openknowledge.fao.org/items/f817f8ff-fb99-44d3-ba9e-2168da12e389",
+    "food_name": "Yoghurt, plain, from whole cow’s milk",
+    "local_name": null,
+    "food_name_english": "Yoghurt, plain, from whole cow’s milk",
+    "food_name_french": "Yaourt, de lait de vache entier, nature",
+    "scientific_name": "",
+    "food_group": "Milk and its products",
+    "geographical_area": "West Africa",
+    "components": [
+      {
+        "name": "Sum of proximate components",
+        "value": "100.0",
+        "unit": "g"
+      },
+      {
+        "name": "Energy (kJ)",
+        "value": "343",
+        "unit": "kJ"
+      },
+      {
+        "name": "Energy (kcal)",
+        "value": "82",
+        "unit": "kcal"
+      },
+      {
+        "name": "Water",
+        "value": "84.7",
+        "unit": "g"
+      },
+      {
+        "name": "Protein, total",
+        "value": "2.9",
+        "unit": "g"
+      },
+      {
+        "name": "Fat, total or [fat, derived by analysis using continuous extraction]",
+        "value": "4.7",
+        "unit": "g"
+      },
+      {
+        "name": "Carbohydrate, available; calculated by difference",
+        "value": "7.1",
+        "unit": "g"
+      },
+      {
+        "name": "Fibre, total dietary or [fibre, crude]",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Alcohol",
+        "value": "0",
+        "unit": "g"
+      },
+      {
+        "name": "Ash",
+        "value": "0.6",
+        "unit": "g"
+      },
+      {
+        "name": "Calcium",
+        "value": "123",
+        "unit": "mg"
+      },
+      {
+        "name": "Iron",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Magnesium",
+        "value": "13",
+        "unit": "mg"
+      },
+      {
+        "name": "Phosphorus",
+        "value": "76",
+        "unit": "mg"
+      },
+      {
+        "name": "Potassium",
+        "value": "135",
+        "unit": "mg"
+      },
+      {
+        "name": "Sodium",
+        "value": "29",
+        "unit": "mg"
+      },
+      {
+        "name": "Zinc",
+        "value": "0.35",
+        "unit": "mg"
+      },
+      {
+        "name": "Copper",
+        "value": "0.01",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol equivalents)",
+        "value": "26",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin A (expressed in retinol activity equivalents)",
+        "value": "26",
+        "unit": "mcg"
+      },
+      {
+        "name": "Retinol",
+        "value": "25",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene equivalents or [beta-carotene]",
+        "value": "14",
+        "unit": "mcg"
+      },
+      {
+        "name": "Alpha-carotene",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-carotene",
+        "value": "14",
+        "unit": "mcg"
+      },
+      {
+        "name": "Beta-cryptoxanthin",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin D",
+        "value": "0.1",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin E (expressed in alpha-tocopherol equivalents) or [alpha-tocopherol]",
+        "value": "[0.13]",
+        "unit": "mg"
+      },
+      {
+        "name": "Alpha-tocopherol",
+        "value": "0.13",
+        "unit": "mg"
+      },
+      {
+        "name": "Thiamine (vitamin B1)",
+        "value": "0.03",
+        "unit": "mg"
+      },
+      {
+        "name": "Riboflavin (vitamin B2)",
+        "value": "0.16",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin equivalents or [niacin, preformed] (vitamin B3)",
+        "value": "0.8",
+        "unit": "mg"
+      },
+      {
+        "name": "Niacin, preformed",
+        "value": "0.1",
+        "unit": "mg"
+      },
+      {
+        "name": "Tryptophan",
+        "value": "41",
+        "unit": "mg"
+      },
+      {
+        "name": "Vitamin B6",
+        "value": "0.04",
+        "unit": "mg"
+      },
+      {
+        "name": "Folic acid (synthetic)",
+        "value": "0",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, naturally occurring (food folate)",
+        "value": "7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, total or [folate, sum of vitamers] (vitamin B9)",
+        "value": "7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Folate, dietary folate equivalents",
+        "value": "7",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": "0.40",
+        "unit": "mcg"
+      },
+      {
+        "name": "Vitamin C",
+        "value": "1",
+        "unit": "mg"
+      },
+      {
+        "name": "Cholesterol",
+        "value": "17",
+        "unit": "mg"
+      },
+      {
+        "name": "Fatty acids, total saturated",
+        "value": "2.98",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total monounsaturated",
+        "value": "1.28",
+        "unit": "g"
+      },
+      {
+        "name": "Fatty acids, total polyunsaturated",
+        "value": "0.14",
+        "unit": "g"
+      },
+      {
+        "name": "Linoleic acid",
+        "value": "0.06",
+        "unit": "g"
+      },
+      {
+        "name": "Alpha-linolenic acid",
+        "value": "0.02",
+        "unit": "g"
+      },
+      {
+        "name": "Phytate, total or [phytate, determined by direct precipitation] or [phytate, determined by indirect precipitation]",
+        "value": "0",
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      "Yoghurt",
+      "plain",
+      "from whole cow’s milk"
+    ]
+  }
+]

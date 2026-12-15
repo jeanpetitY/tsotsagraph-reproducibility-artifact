@@ -1,0 +1,145 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "index": {
+    "url": "http://127.0.0.1:6333",
+    "collection": "tsotsa-food-kg-v2-1-0",
+    "status": "green",
+    "points_count": 10610,
+    "indexed_vectors_count": 11387,
+    "dimension": 1024,
+    "release": "v2.1.0"
+  },
+  "benchmark": {
+    "file": "benchmark.development.jsonl",
+    "sha256": "4b98220421a3fb9657780edce1996f4be682c1d1eff0253b9ee9f07c66e70307",
+    "question_count": 96
+  },
+  "model": {
+    "endpoint": "http://127.0.0.1:8765/v1/chat/completions",
+    "name": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 1024,
+    "workers": 4,
+    "thinking": false,
+    "embedding_device": "cpu",
+    "system_prompt_sha256": "50fbb335685c813cc4eb53268f89a3e162ebfef754d67434e1d20ff63435008a"
+  },
+  "protocol": {
+    "condition": "semantic_retrieval_plus_llm",
+    "prediction_input": [
+      "natural_language_question",
+      "qdrant_evidence"
+    ],
+    "top_k": 10,
+    "gold_sparql_exposed_to_system": false,
+    "gold_metadata_used_only_for_scoring": true,
+    "system_prompt": "You answer food and nutrition questions using only the supplied TSOTSAGraph evidence.\nReturn one JSON object and no prose outside it, with these keys:\nanswer: always a JSON list of strings, or an empty list when abstaining;\nunit: a string or null;\nfood_iris: a list of food IRIs used;\nanswer_entity_iris: a list containing only the entity IRI or IRIs selected as the answer;\nevidence_point_ids: a list of evidence point identifiers used;\nabstained: a boolean;\nabstention_reason: a short string or null.\nFirst resolve the exact food named in the question from food_label, rdf_label, and aliases. Treat similarly named foods with another food_iri as distractors. You may combine chunks only when they have the same food_iri. For component or ingredient questions, copy only the requested names into answer; never include their values or units and never join the list into one string. For a numeric nutrient lookup, put only the numeric value as one string in answer and put its unit in unit. For comparison questions, put only the winning food name in answer and only its IRI in answer_entity_iris. Preserve names and units exactly as stated in the evidence. If the exact requested evidence is insufficient, abstain instead of guessing."
+  },
+  "overall": {
+    "question_count": 96,
+    "answered_count": 93,
+    "coverage": 0.96875,
+    "answer_accuracy": 0.572917,
+    "conditional_answer_accuracy": 0.591398,
+    "macro_answer_precision": 0.692435,
+    "macro_answer_recall": 0.672773,
+    "macro_answer_f1": 0.673996,
+    "citation_coverage": 1.0,
+    "citation_validity": 1.0,
+    "retrieval_provenance_completeness": 0.479167,
+    "abstention_reasons": {
+      "Insufficient evidence to determine which food contains more Fatty acids, total saturated.": 1,
+      "Insufficient evidence to determine which food contains more Iron.": 1,
+      "Insufficient evidence to determine which food contains more water.": 1
+    }
+  },
+  "by_category": {
+    "food_composition": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.4,
+      "conditional_answer_accuracy": 0.4,
+      "macro_answer_precision": 0.893687,
+      "macro_answer_recall": 0.754309,
+      "macro_answer_f1": 0.791242,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.15,
+      "abstention_reasons": {}
+    },
+    "geographic_provenance": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.9,
+      "conditional_answer_accuracy": 0.9,
+      "macro_answer_precision": 0.95,
+      "macro_answer_recall": 1.0,
+      "macro_answer_f1": 0.966667,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.9,
+      "abstention_reasons": {}
+    },
+    "ingredient_relation": {
+      "question_count": 16,
+      "answered_count": 16,
+      "coverage": 1.0,
+      "answer_accuracy": 0.9375,
+      "conditional_answer_accuracy": 0.9375,
+      "macro_answer_precision": 0.975,
+      "macro_answer_recall": 0.96875,
+      "macro_answer_f1": 0.971591,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 1.0,
+      "abstention_reasons": {}
+    },
+    "nutrient_comparison": {
+      "question_count": 20,
+      "answered_count": 17,
+      "coverage": 0.85,
+      "answer_accuracy": 0.45,
+      "conditional_answer_accuracy": 0.529412,
+      "macro_answer_precision": 0.45,
+      "macro_answer_recall": 0.45,
+      "macro_answer_f1": 0.45,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.35,
+      "abstention_reasons": {
+        "Insufficient evidence to determine which food contains more Fatty acids, total saturated.": 1,
+        "Insufficient evidence to determine which food contains more Iron.": 1,
+        "Insufficient evidence to determine which food contains more water.": 1
+      }
+    },
+    "nutrient_lookup": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.25,
+      "conditional_answer_accuracy": 0.25,
+      "macro_answer_precision": 0.25,
+      "macro_answer_recall": 0.25,
+      "macro_answer_f1": 0.25,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.1,
+      "abstention_reasons": {}
+    }
+  },
+  "files": {
+    "predictions": "data/runs/semantic-llm/development.prompt-v2.predictions.jsonl",
+    "summary": "data/runs/semantic-llm/development.prompt-v2.summary.json",
+    "predictions_sha256": "680faac0b32541317383c272ea4bf4fec7d128ff0afee5ecddf9a81c3101c8e9"
+  }
+}

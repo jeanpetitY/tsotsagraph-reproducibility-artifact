@@ -1,0 +1,40 @@
+{
+  "protocol": "tsotsagraph-grounded-qa-final-v1",
+  "frozen_on": "2026-10-05",
+  "frozen_code_commit": "49d08f406f02448c0bbd490d0497cc5baceb061b",
+  "release": {
+    "version": "v2.1.0",
+    "zenodo_doi": "[DOI withheld during review]",
+    "graph_sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8"
+  },
+  "benchmark": {
+    "development_questions": 96,
+    "development_sha256": "4b98220421a3fb9657780edce1996f4be682c1d1eff0253b9ee9f07c66e70307",
+    "test_questions": 384,
+    "test_sha256": "c8f4c7d0ea461205793a29266d3928f18c254c6cc0bda82f33838fc87f0eafc1"
+  },
+  "generation": {
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 1024,
+    "thinking": false
+  },
+  "retrieval": {
+    "embedding_model": "intfloat/multilingual-e5-large",
+    "embedding_revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+    "top_k": 10,
+    "max_graph_evidence": 12
+  },
+  "conditions": [
+    "llm_only_closed_book",
+    "semantic_retrieval_plus_llm",
+    "kg_query_only",
+    "hybrid_kag",
+    "hybrid_kag_ablation_no_semantic",
+    "hybrid_kag_ablation_no_evidence",
+    "hybrid_kag_ablation_no_provenance"
+  ],
+  "test_policy": "Run each frozen condition once on the test partition without further tuning."
+}

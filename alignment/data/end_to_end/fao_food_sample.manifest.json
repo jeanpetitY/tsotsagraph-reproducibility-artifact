@@ -1,0 +1,80 @@
+{
+  "fao_population_count": 1026,
+  "gold_files": [
+    {
+      "path": "data/gold/foodon/foodon_food_class_reviewed.csv",
+      "sha256": "9b1b78154c0f8bfee2000748f3bd82a5dbdca16131645ffd5c056623577e6b7b"
+    },
+    {
+      "path": "data/gold/foodkg/foodkg_food_recipe_reviewed.csv",
+      "sha256": "76435a8d1d12e980afa2e7d0127f730416de8d408d7cc65b3102c0a8d8460ea6"
+    }
+  ],
+  "graph_file": "food_graph.ttl",
+  "graph_sha256": "02e73ae27afb73b1e0a4dba598211ce311396d3217c5af5fc049859f33edb700",
+  "known_positive_by_gold_file": {
+    "foodkg_food_recipe_reviewed": 5,
+    "foodon_food_class_reviewed": 35
+  },
+  "known_positive_count": 38,
+  "output_file": "data/end_to_end/fao_food_sample.jsonl",
+  "output_sha256": "e51f094282e5090a9c89b33e806f7184796b50e208616c62964bd679caadaec4",
+  "population_strata": {
+    "beverage|fresh|long|aliases": 5,
+    "beverage|other|long|aliases": 13,
+    "beverage|other|medium|aliases": 6,
+    "food|boiled|long|aliases": 142,
+    "food|cooked|long|aliases": 6,
+    "food|cooked|medium|aliases": 1,
+    "food|dried|long|aliases": 13,
+    "food|dried|medium|aliases": 3,
+    "food|fermented|long|aliases": 17,
+    "food|fresh|long|aliases": 2,
+    "food|fresh|medium|aliases": 3,
+    "food|fried|long|aliases": 10,
+    "food|other|long|aliases": 275,
+    "food|other|medium|aliases": 21,
+    "food|other|short|aliases": 2,
+    "food|raw|long|aliases": 127,
+    "food|raw|medium|aliases": 20,
+    "raw_food|boiled|long|aliases": 167,
+    "raw_food|dried|long|aliases": 2,
+    "raw_food|dried|medium|aliases": 11,
+    "raw_food|fermented|long|aliases": 1,
+    "raw_food|fried|long|aliases": 1,
+    "raw_food|fried|medium|aliases": 1,
+    "raw_food|other|long|aliases": 10,
+    "raw_food|other|medium|aliases": 2,
+    "raw_food|raw|long|aliases": 88,
+    "raw_food|raw|medium|aliases": 38,
+    "raw_food|roasted|long|aliases": 1
+  },
+  "sample_size": 200,
+  "sample_strata": {
+    "beverage|fresh|long|aliases": 1,
+    "beverage|other|long|aliases": 3,
+    "beverage|other|medium|aliases": 1,
+    "food|boiled|long|aliases": 29,
+    "food|cooked|long|aliases": 1,
+    "food|dried|long|aliases": 3,
+    "food|dried|medium|aliases": 1,
+    "food|fermented|long|aliases": 4,
+    "food|fresh|medium|aliases": 1,
+    "food|fried|long|aliases": 2,
+    "food|other|long|aliases": 56,
+    "food|other|medium|aliases": 4,
+    "food|raw|long|aliases": 26,
+    "food|raw|medium|aliases": 4,
+    "raw_food|boiled|long|aliases": 34,
+    "raw_food|dried|medium|aliases": 2,
+    "raw_food|other|long|aliases": 2,
+    "raw_food|raw|long|aliases": 18,
+    "raw_food|raw|medium|aliases": 8
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "selection_policy": "explicit rdf:type FAO West Africa membership",
+  "study": "TSOTSAGraph end-to-end food candidate generation",
+  "unlinked_population_count": 988,
+  "unlinked_sample_count": 200
+}

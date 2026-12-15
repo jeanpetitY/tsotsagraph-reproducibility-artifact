@@ -1,0 +1,337 @@
+{
+  "protocol": {
+    "analysis": "paired_final_test_analysis",
+    "config": "experiments/qa-final-analysis.json",
+    "config_sha256": "c4f3a963f4be8e18ba64f8130a47d07f0750d17aba08a82d1a7f85cda7c4f1b3",
+    "reference_condition": "hybrid_kag",
+    "question_count": 384,
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 42,
+    "confidence_level": 0.95,
+    "accuracy_test": "two_sided_exact_mcnemar",
+    "multiple_testing_correction": "holm"
+  },
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "conditions": {
+    "llm_only": {
+      "label": "LLM-only (closed book)",
+      "predictions": "data/runs/llm-only/test.predictions.jsonl",
+      "predictions_sha256": "117cafe69103c8a4495ec944da9e429a2450ac8d5b61f735b5bc4cdf790b0ce1",
+      "question_count": 384,
+      "accuracy": 0.122396,
+      "accuracy_ci95": [
+        0.091146,
+        0.15625
+      ],
+      "macro_f1": 0.166662,
+      "macro_f1_ci95": [
+        0.13485,
+        0.199048
+      ],
+      "coverage": 0.807292,
+      "evidence_coverage": 0.0,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "provenance_completeness": 0.0,
+      "generation_error_count": 0
+    },
+    "semantic_rag": {
+      "label": "Semantic retrieval + LLM",
+      "predictions": "data/runs/semantic-llm/test.predictions.jsonl",
+      "predictions_sha256": "9c33a15de6b55600a518f40ccdd6a27cd6848e57c2348bfc4e0791a1723c1954",
+      "question_count": 384,
+      "accuracy": 0.705729,
+      "accuracy_ci95": [
+        0.658854,
+        0.75
+      ],
+      "macro_f1": 0.771318,
+      "macro_f1_ci95": [
+        0.731515,
+        0.810788
+      ],
+      "coverage": 0.958333,
+      "evidence_coverage": 0.986979,
+      "citation_coverage": 0.986979,
+      "citation_validity": 0.986979,
+      "provenance_completeness": 0.484375,
+      "generation_error_count": 5
+    },
+    "kg_query_only": {
+      "label": "KG query-only",
+      "predictions": "data/runs/kg-query/test.predictions.jsonl",
+      "predictions_sha256": "700609dc9f55b7596ebf3bad84c57a4fbf9612e4ebf63bf6d14078284baffe45",
+      "question_count": 384,
+      "accuracy": 0.966146,
+      "accuracy_ci95": [
+        0.947917,
+        0.981771
+      ],
+      "macro_f1": 0.966797,
+      "macro_f1_ci95": [
+        0.947917,
+        0.983073
+      ],
+      "coverage": 0.96875,
+      "evidence_coverage": 0.96875,
+      "citation_coverage": null,
+      "citation_validity": null,
+      "provenance_completeness": 0.950521,
+      "generation_error_count": 0
+    },
+    "hybrid_kag": {
+      "label": "TSOTSAGraph-grounded hybrid KAG",
+      "predictions": "data/runs/hybrid-kag/test.predictions.jsonl",
+      "predictions_sha256": "18771e34f642e1ac2680ce338b00b980355f4425e159e2a7fcae240dcbfa94e8",
+      "question_count": 384,
+      "accuracy": 0.992188,
+      "accuracy_ci95": [
+        0.981771,
+        1.0
+      ],
+      "macro_f1": 0.994683,
+      "macro_f1_ci95": [
+        0.986871,
+        1.0
+      ],
+      "coverage": 0.994792,
+      "evidence_coverage": 0.994792,
+      "citation_coverage": 0.994792,
+      "citation_validity": 0.994792,
+      "provenance_completeness": 0.992188,
+      "generation_error_count": 0
+    },
+    "no_semantic": {
+      "label": "Hybrid KAG without semantic retrieval",
+      "predictions": "data/runs/hybrid-kag/ablations/no-semantic.test.predictions.jsonl",
+      "predictions_sha256": "01e2e9d9664774a2cec65c71433a50a2bdb5fb08129abda903a666457afa9e7c",
+      "question_count": 384,
+      "accuracy": 0.963542,
+      "accuracy_ci95": [
+        0.942708,
+        0.981771
+      ],
+      "macro_f1": 0.966688,
+      "macro_f1_ci95": [
+        0.947917,
+        0.983073
+      ],
+      "coverage": 0.96875,
+      "evidence_coverage": 0.96875,
+      "citation_coverage": 0.96875,
+      "citation_validity": 0.96875,
+      "provenance_completeness": 0.950521,
+      "generation_error_count": 0
+    },
+    "no_evidence": {
+      "label": "Hybrid KAG without RDF evidence",
+      "predictions": "data/runs/hybrid-kag/ablations/no-evidence.test.predictions.jsonl",
+      "predictions_sha256": "8186be4724297e76dd077057a9f48a7b06f33d7b8e25dc20f4a07462ffad38db",
+      "question_count": 384,
+      "accuracy": 0.994792,
+      "accuracy_ci95": [
+        0.986979,
+        1.0
+      ],
+      "macro_f1": 0.994792,
+      "macro_f1_ci95": [
+        0.986979,
+        1.0
+      ],
+      "coverage": 0.994792,
+      "evidence_coverage": 0.0,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "provenance_completeness": 0.992188,
+      "generation_error_count": 0
+    },
+    "no_provenance": {
+      "label": "Hybrid KAG without provenance",
+      "predictions": "data/runs/hybrid-kag/ablations/no-provenance.test.predictions.jsonl",
+      "predictions_sha256": "3c3a42f8cb5f354bcc7000026c874ff777dbd7512d5143787c5552e376195ef1",
+      "question_count": 384,
+      "accuracy": 0.994792,
+      "accuracy_ci95": [
+        0.986979,
+        1.0
+      ],
+      "macro_f1": 0.994792,
+      "macro_f1_ci95": [
+        0.986979,
+        1.0
+      ],
+      "coverage": 0.994792,
+      "evidence_coverage": 0.994792,
+      "citation_coverage": 0.994792,
+      "citation_validity": 0.994792,
+      "provenance_completeness": 0.0,
+      "generation_error_count": 0
+    }
+  },
+  "pairwise_comparisons": [
+    {
+      "reference": "hybrid_kag",
+      "comparator": "llm_only",
+      "accuracy_difference": 0.869792,
+      "accuracy_difference_ci95": [
+        0.835938,
+        0.903646
+      ],
+      "macro_f1_difference": 0.828022,
+      "macro_f1_difference_ci95": [
+        0.794258,
+        0.859883
+      ],
+      "reference_correct_comparator_wrong": 334,
+      "reference_wrong_comparator_correct": 0,
+      "discordant_pairs": 334,
+      "p_value": 5.714936956411375e-101,
+      "holm_adjusted_p_value": 3.428962173846825e-100,
+      "significant_at_0_05": true
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "semantic_rag",
+      "accuracy_difference": 0.286458,
+      "accuracy_difference_ci95": [
+        0.242188,
+        0.330729
+      ],
+      "macro_f1_difference": 0.223365,
+      "macro_f1_difference_ci95": [
+        0.185239,
+        0.265107
+      ],
+      "reference_correct_comparator_wrong": 110,
+      "reference_wrong_comparator_correct": 0,
+      "discordant_pairs": 110,
+      "p_value": 1.5407439555097887e-33,
+      "holm_adjusted_p_value": 7.703719777548943e-33,
+      "significant_at_0_05": true
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "kg_query_only",
+      "accuracy_difference": 0.026042,
+      "accuracy_difference_ci95": [
+        0.010417,
+        0.044271
+      ],
+      "macro_f1_difference": 0.027886,
+      "macro_f1_difference_ci95": [
+        0.012804,
+        0.045573
+      ],
+      "reference_correct_comparator_wrong": 11,
+      "reference_wrong_comparator_correct": 1,
+      "discordant_pairs": 12,
+      "p_value": 0.00634765625,
+      "holm_adjusted_p_value": 0.01904296875,
+      "significant_at_0_05": true
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "no_semantic",
+      "accuracy_difference": 0.028646,
+      "accuracy_difference_ci95": [
+        0.013021,
+        0.046875
+      ],
+      "macro_f1_difference": 0.027995,
+      "macro_f1_difference_ci95": [
+        0.013021,
+        0.045573
+      ],
+      "reference_correct_comparator_wrong": 11,
+      "reference_wrong_comparator_correct": 0,
+      "discordant_pairs": 11,
+      "p_value": 0.0009765625,
+      "holm_adjusted_p_value": 0.00390625,
+      "significant_at_0_05": true
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "no_evidence",
+      "accuracy_difference": -0.002604,
+      "accuracy_difference_ci95": [
+        -0.007812,
+        0.0
+      ],
+      "macro_f1_difference": -0.000109,
+      "macro_f1_difference_ci95": [
+        -0.000326,
+        0.0
+      ],
+      "reference_correct_comparator_wrong": 0,
+      "reference_wrong_comparator_correct": 1,
+      "discordant_pairs": 1,
+      "p_value": 1.0,
+      "holm_adjusted_p_value": 1.0,
+      "significant_at_0_05": false
+    },
+    {
+      "reference": "hybrid_kag",
+      "comparator": "no_provenance",
+      "accuracy_difference": -0.002604,
+      "accuracy_difference_ci95": [
+        -0.007812,
+        0.0
+      ],
+      "macro_f1_difference": -0.000109,
+      "macro_f1_difference_ci95": [
+        -0.000326,
+        0.0
+      ],
+      "reference_correct_comparator_wrong": 0,
+      "reference_wrong_comparator_correct": 1,
+      "discordant_pairs": 1,
+      "p_value": 1.0,
+      "holm_adjusted_p_value": 1.0,
+      "significant_at_0_05": false
+    }
+  ],
+  "reference_error_analysis": {
+    "condition": "hybrid_kag",
+    "error_count": 3,
+    "by_type": {
+      "abstention": 2,
+      "partial_answer": 1
+    },
+    "errors": [
+      {
+        "question_id": "food_composition.73354ce22f3c7870",
+        "category": "food_composition",
+        "error_type": "partial_answer",
+        "question": "What nutritional components does Drumstick,leaves,raw contain?",
+        "abstention_reason": null,
+        "predicted_answer": "[\"Ash\", \"calcium\", \"carbohydrate available\", \"Copper\", \"Energy\", \"Fat\", \"Fibre\", \"Folate\", \"Iron\", \"Magnesium\", \"Niacin\", \"Phosporus\", \"Potassium\", \"protein\", \"Riboflavine\", \"Sodium\", \"ß-carotene equivalent\", \"Thiamin\", \"Vitamin A-RAE\", \"Vitamin B6\", \"Vitamin C\", \"vitamin E\", \"Water\", \"Zinc\"]",
+        "answer_f1": 0.9583333333333334
+      },
+      {
+        "question_id": "nutrient_comparison.01766104310a076a",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "Which food contains more Calcium, Chicken, dark meat with skin, stewed (as part of a recipe) or Beef tripe, raw, when both are measured in mg on a 100g basis?",
+        "abstention_reason": "ambiguous_or_missing_value",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      },
+      {
+        "question_id": "nutrient_comparison.6f3cfafbdbe19b6f",
+        "category": "nutrient_comparison",
+        "error_type": "abstention",
+        "question": "Which food contains more Folate, naturally occurring (food folate), Cocoyam, leaves, fresh, boiled (without salt), drained or Cowpea, leaves, dried, when both are measured in mcg on a 100g basis?",
+        "abstention_reason": "ambiguous_or_missing_value",
+        "predicted_answer": "[]",
+        "answer_f1": 0.0
+      }
+    ]
+  }
+}

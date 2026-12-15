@@ -1,0 +1,20 @@
+{
+  "input_file": "data/context/foodon_food_embedding_test.jsonl",
+  "gold_file": "data/gold/foodon/foodon_food_class_reviewed.csv",
+  "reviewed_subject_count": 136,
+  "evaluable_subject_count": 135,
+  "negative_subject_count": 1,
+  "missing_subject_count": 0,
+  "prediction_count": 136,
+  "correct_prediction_count": 135,
+  "precision": 0.9926,
+  "recall": 1.0,
+  "f1": 0.9963,
+  "coverage": 1.0,
+  "hits_at_1": 1.0,
+  "hits_at_5": 1.0,
+  "mrr": 1.0,
+  "missing_subjects": [],
+  "split_file": "data/splits/foodon_food_split.json",
+  "partition": "test"
+}

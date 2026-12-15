@@ -1,0 +1,203 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "benchmark": {
+    "file": "supported.test.jsonl",
+    "sha256": "16730fa48cd9caba306a00b3c77b2b2d69180cc1a4831ef925a05da73e275668",
+    "question_count": 100
+  },
+  "model": {
+    "endpoint": "http://127.0.0.1:8765/v1/chat/completions",
+    "name": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 1024,
+    "workers": 4,
+    "thinking": false,
+    "system_prompt_sha256": "b8e38b70431b37176fdcb213d508e8b0556cc12599fb53e4a9bf537b424b2a7f"
+  },
+  "protocol": {
+    "condition": "llm_only_closed_book",
+    "prediction_input": [
+      "natural_language_question"
+    ],
+    "retrieval_used": false,
+    "knowledge_graph_used": false,
+    "gold_sparql_exposed_to_system": false,
+    "gold_metadata_used_only_for_scoring": true,
+    "system_prompt": "Answer the food or nutrition question using only your internal knowledge.\nYou receive no knowledge-graph evidence and must not claim that TSOTSAGraph supports your answer.\nReturn one JSON object and no prose outside it, with these keys:\nanswer: always a JSON list of strings, or an empty list when abstaining;\nunit: a string or null;\nfood_iris: always an empty list;\nanswer_entity_iris: always an empty list;\nevidence_point_ids: always an empty list;\nabstained: a boolean;\nabstention_reason: a short string or null.\nFor a numeric answer, put only its number as one string in answer and preserve the separate unit. If you cannot answer reliably, abstain instead of inventing a value."
+  },
+  "overall": {
+    "question_count": 100,
+    "answered_count": 68,
+    "coverage": 0.68,
+    "answer_accuracy": 0.07,
+    "conditional_answer_accuracy": 0.102941,
+    "macro_answer_precision": 0.146749,
+    "macro_answer_recall": 0.10753,
+    "macro_answer_f1": 0.107546,
+    "citation_coverage": 0.0,
+    "citation_validity": 0.0,
+    "retrieval_provenance_completeness": 0.0,
+    "generation_error_count": 1,
+    "abstention_reasons": {
+      "Insufficient data available on gamma-tocopherol content in Pigeon pea, white, not soaked, boiled (without salt), with cooking liquid.": 1,
+      "Insufficient data to compare vitamin E content across the specified foods.": 1,
+      "Insufficient information to compare the total monounsaturated fatty acids between the specified foods.": 1,
+      "Insufficient information to compare vitamin A levels between the two foods.": 1,
+      "Insufficient information to compare zinc content between the two food items.": 1,
+      "Insufficient information to determine the calcium content of the specified foods.": 1,
+      "Insufficient information to determine the country associated with Pearl millet, IKMP 13 variety, whole grains, raw, n=1.": 1,
+      "Insufficient information to determine the country linked to Coucouma in the food records.": 1,
+      "Insufficient information to determine the country of origin for Saka’a leaves.": 1,
+      "Insufficient information to determine the exact amount of iron in frozen yogurt.": 1,
+      "Insufficient information to determine the food ingredients associated with Foléré.": 1,
+      "Insufficient information to determine the geographical provenance.": 1,
+      "Insufficient information to determine the linoleic acid content in the specified food item.": 1,
+      "Insufficient information to determine the national food context associated with Yellow soup with sissongo leaves.": 1,
+      "Insufficient information to determine the quantity of beta-carotene equivalents or beta-carotene in Guinea fowl meat, stewed, as part of a recipe.": 1,
+      "Insufficient information to determine the recorded country association for Baobab soup -beef meat.": 1,
+      "Insufficient information to determine the reported ingredients for Termites dishes.": 1,
+      "Insufficient information to determine the traditional origin of Teff, whole grains, boiled (without salt), drained.": 1,
+      "Insufficient information to determine where Salad is recorded as being associated.": 1,
+      "Insufficient information to determine which dish provides more beta-carotene equivalents or beta-carotene.": 1,
+      "Insufficient reliable data to determine the amount of Alpha-linolenic acid in a 100 g serving of Camel meat, grilled (without salt or fat).": 1,
+      "No reliable data available on beta-carotene content in ostrich meat.": 1,
+      "No reliable data on alcohol content in Gumvine, fruit, raw is available in the knowledge base.": 1,
+      "The food item 'Nnem salé' is not recognized or documented in the available knowledge.": 1,
+      "The question is unclear and lacks sufficient context to determine a reliable answer.": 1,
+      "The question refers to a country association for Djindja and chilli/pepper, which is not a standard or widely recognized nutritional or food-related query. No reliable information is available to answer this question.": 1,
+      "The question refers to a dish or ingredient not recognized in standard food or nutrition knowledge bases.": 1,
+      "The specific ingredients in Hako mbaye are not known or documented in the available knowledge.": 1,
+      "The specific ingredients of Habirou are not known or reported in the available information.": 1,
+      "The term 'Fian tomate' does not correspond to a known food item or recipe in my knowledge base.": 1,
+      "The term 'Worba' does not correspond to a known food or ingredient in standard nutritional databases or common culinary contexts.": 1,
+      "generation_error": 1
+    }
+  },
+  "by_category": {
+    "food_composition": {
+      "question_count": 20,
+      "answered_count": 19,
+      "coverage": 0.95,
+      "answer_accuracy": 0.0,
+      "conditional_answer_accuracy": 0.0,
+      "macro_answer_precision": 0.269997,
+      "macro_answer_recall": 0.116756,
+      "macro_answer_f1": 0.109794,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "generation_error_count": 1,
+      "abstention_reasons": {
+        "generation_error": 1
+      }
+    },
+    "geographic_provenance": {
+      "question_count": 20,
+      "answered_count": 10,
+      "coverage": 0.5,
+      "answer_accuracy": 0.05,
+      "conditional_answer_accuracy": 0.1,
+      "macro_answer_precision": 0.05,
+      "macro_answer_recall": 0.05,
+      "macro_answer_f1": 0.05,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "generation_error_count": 0,
+      "abstention_reasons": {
+        "Insufficient information to determine the country associated with Pearl millet, IKMP 13 variety, whole grains, raw, n=1.": 1,
+        "Insufficient information to determine the country linked to Coucouma in the food records.": 1,
+        "Insufficient information to determine the country of origin for Saka’a leaves.": 1,
+        "Insufficient information to determine the geographical provenance.": 1,
+        "Insufficient information to determine the national food context associated with Yellow soup with sissongo leaves.": 1,
+        "Insufficient information to determine the recorded country association for Baobab soup -beef meat.": 1,
+        "Insufficient information to determine the traditional origin of Teff, whole grains, boiled (without salt), drained.": 1,
+        "Insufficient information to determine where Salad is recorded as being associated.": 1,
+        "The question is unclear and lacks sufficient context to determine a reliable answer.": 1,
+        "The question refers to a country association for Djindja and chilli/pepper, which is not a standard or widely recognized nutritional or food-related query. No reliable information is available to answer this question.": 1
+      }
+    },
+    "ingredient_relation": {
+      "question_count": 20,
+      "answered_count": 12,
+      "coverage": 0.6,
+      "answer_accuracy": 0.0,
+      "conditional_answer_accuracy": 0.0,
+      "macro_answer_precision": 0.11375,
+      "macro_answer_recall": 0.070893,
+      "macro_answer_f1": 0.077937,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "generation_error_count": 0,
+      "abstention_reasons": {
+        "Insufficient information to determine the food ingredients associated with Foléré.": 1,
+        "Insufficient information to determine the reported ingredients for Termites dishes.": 1,
+        "The food item 'Nnem salé' is not recognized or documented in the available knowledge.": 1,
+        "The question refers to a dish or ingredient not recognized in standard food or nutrition knowledge bases.": 1,
+        "The specific ingredients in Hako mbaye are not known or documented in the available knowledge.": 1,
+        "The specific ingredients of Habirou are not known or reported in the available information.": 1,
+        "The term 'Fian tomate' does not correspond to a known food item or recipe in my knowledge base.": 1,
+        "The term 'Worba' does not correspond to a known food or ingredient in standard nutritional databases or common culinary contexts.": 1
+      }
+    },
+    "nutrient_comparison": {
+      "question_count": 20,
+      "answered_count": 14,
+      "coverage": 0.7,
+      "answer_accuracy": 0.3,
+      "conditional_answer_accuracy": 0.428571,
+      "macro_answer_precision": 0.3,
+      "macro_answer_recall": 0.3,
+      "macro_answer_f1": 0.3,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "generation_error_count": 0,
+      "abstention_reasons": {
+        "Insufficient data to compare vitamin E content across the specified foods.": 1,
+        "Insufficient information to compare the total monounsaturated fatty acids between the specified foods.": 1,
+        "Insufficient information to compare vitamin A levels between the two foods.": 1,
+        "Insufficient information to compare zinc content between the two food items.": 1,
+        "Insufficient information to determine the calcium content of the specified foods.": 1,
+        "Insufficient information to determine which dish provides more beta-carotene equivalents or beta-carotene.": 1
+      }
+    },
+    "nutrient_lookup": {
+      "question_count": 20,
+      "answered_count": 13,
+      "coverage": 0.65,
+      "answer_accuracy": 0.0,
+      "conditional_answer_accuracy": 0.0,
+      "macro_answer_precision": 0.0,
+      "macro_answer_recall": 0.0,
+      "macro_answer_f1": 0.0,
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "retrieval_provenance_completeness": 0.0,
+      "generation_error_count": 0,
+      "abstention_reasons": {
+        "Insufficient data available on gamma-tocopherol content in Pigeon pea, white, not soaked, boiled (without salt), with cooking liquid.": 1,
+        "Insufficient information to determine the exact amount of iron in frozen yogurt.": 1,
+        "Insufficient information to determine the linoleic acid content in the specified food item.": 1,
+        "Insufficient information to determine the quantity of beta-carotene equivalents or beta-carotene in Guinea fowl meat, stewed, as part of a recipe.": 1,
+        "Insufficient reliable data to determine the amount of Alpha-linolenic acid in a 100 g serving of Camel meat, grilled (without salt or fat).": 1,
+        "No reliable data available on beta-carotene content in ostrich meat.": 1,
+        "No reliable data on alcohol content in Gumvine, fruit, raw is available in the knowledge base.": 1
+      }
+    }
+  },
+  "files": {
+    "predictions": "data/runs/supported-human/llm-only/test.predictions.jsonl",
+    "summary": "data/runs/supported-human/llm-only/test.summary.json",
+    "predictions_sha256": "7c8c98d33edb3d3b29532e83cacd49cb5f0928b934d38ef3c564a792eb702fcf"
+  }
+}

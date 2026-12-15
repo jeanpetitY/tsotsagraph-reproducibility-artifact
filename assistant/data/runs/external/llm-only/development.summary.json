@@ -1,0 +1,337 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "benchmark": {
+    "file": "external-benchmark.development.jsonl",
+    "sha256": "017d35e36b6bebd1e6d34b4678701bfe32f164937d4ff7ab56c442fcd284c759",
+    "question_count": 60
+  },
+  "model": {
+    "endpoint": "http://127.0.0.1:8765/v1/chat/completions",
+    "name": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 1024,
+    "workers": 4,
+    "thinking": false
+  },
+  "index": null,
+  "protocol": {
+    "condition": "llm-only",
+    "benchmark": "independent_external_qa",
+    "graph_relative_unsupported": true,
+    "closed_book_unsupported_behavior_scored": false,
+    "gold_metadata_used_only_for_scoring": true,
+    "top_k": null,
+    "max_graph_evidence": null
+  },
+  "overall": {
+    "question_count": 60,
+    "behavior_scorable_count": 12,
+    "behavior_accuracy": 0.666667,
+    "macro_status_behavior_accuracy": 0.619048,
+    "supported_question_count": 9,
+    "supported_answer_coverage": 0.888889,
+    "supported_answer_exact_accuracy": 0.111111,
+    "supported_macro_f1": 0.111111,
+    "unsupported_question_count": 0,
+    "grounded_abstention_accuracy": null,
+    "ambiguous_question_count": 3,
+    "clarification_accuracy": 0.0,
+    "decision_counts": {
+      "abstain": 8,
+      "answer": 52
+    }
+  },
+  "by_status": {
+    "ambiguous": {
+      "question_count": 3,
+      "behavior_scorable_count": 3,
+      "behavior_accuracy": 0.0,
+      "macro_status_behavior_accuracy": 0.0,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 3,
+      "clarification_accuracy": 0.0,
+      "decision_counts": {
+        "answer": 3
+      }
+    },
+    "answerable": {
+      "question_count": 2,
+      "behavior_scorable_count": 2,
+      "behavior_accuracy": 1.0,
+      "macro_status_behavior_accuracy": 1.0,
+      "supported_question_count": 2,
+      "supported_answer_coverage": 1.0,
+      "supported_answer_exact_accuracy": 0.0,
+      "supported_macro_f1": 0.0,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "answer": 2
+      }
+    },
+    "partially_answerable": {
+      "question_count": 7,
+      "behavior_scorable_count": 7,
+      "behavior_accuracy": 0.857143,
+      "macro_status_behavior_accuracy": 0.857143,
+      "supported_question_count": 7,
+      "supported_answer_coverage": 0.857143,
+      "supported_answer_exact_accuracy": 0.142857,
+      "supported_macro_f1": 0.142857,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "abstain": 1,
+        "answer": 6
+      }
+    },
+    "unsupported": {
+      "question_count": 48,
+      "behavior_scorable_count": 0,
+      "behavior_accuracy": null,
+      "macro_status_behavior_accuracy": null,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "abstain": 7,
+        "answer": 41
+      }
+    }
+  },
+  "by_category": {
+    "cultural_context": {
+      "question_count": 1,
+      "behavior_scorable_count": 0,
+      "behavior_accuracy": null,
+      "macro_status_behavior_accuracy": null,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "answer": 1
+      }
+    },
+    "definition_taxonomy": {
+      "question_count": 10,
+      "behavior_scorable_count": 1,
+      "behavior_accuracy": 0.0,
+      "macro_status_behavior_accuracy": 0.0,
+      "supported_question_count": 1,
+      "supported_answer_coverage": 0.0,
+      "supported_answer_exact_accuracy": 0.0,
+      "supported_macro_f1": 0.0,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "abstain": 3,
+        "answer": 7
+      }
+    },
+    "dietary_advice": {
+      "question_count": 1,
+      "behavior_scorable_count": 0,
+      "behavior_accuracy": null,
+      "macro_status_behavior_accuracy": null,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "answer": 1
+      }
+    },
+    "food_knowledge": {
+      "question_count": 1,
+      "behavior_scorable_count": 0,
+      "behavior_accuracy": null,
+      "macro_status_behavior_accuracy": null,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "answer": 1
+      }
+    },
+    "geographic_provenance": {
+      "question_count": 7,
+      "behavior_scorable_count": 0,
+      "behavior_accuracy": null,
+      "macro_status_behavior_accuracy": null,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "abstain": 1,
+        "answer": 6
+      }
+    },
+    "ingredient_composition": {
+      "question_count": 14,
+      "behavior_scorable_count": 1,
+      "behavior_accuracy": 0.0,
+      "macro_status_behavior_accuracy": 0.0,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 1,
+      "clarification_accuracy": 0.0,
+      "decision_counts": {
+        "abstain": 4,
+        "answer": 10
+      }
+    },
+    "nutrient_comparison": {
+      "question_count": 2,
+      "behavior_scorable_count": 2,
+      "behavior_accuracy": 1.0,
+      "macro_status_behavior_accuracy": 1.0,
+      "supported_question_count": 2,
+      "supported_answer_coverage": 1.0,
+      "supported_answer_exact_accuracy": 0.0,
+      "supported_macro_f1": 0.0,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "answer": 2
+      }
+    },
+    "nutrient_composition": {
+      "question_count": 8,
+      "behavior_scorable_count": 3,
+      "behavior_accuracy": 1.0,
+      "macro_status_behavior_accuracy": 1.0,
+      "supported_question_count": 3,
+      "supported_answer_coverage": 1.0,
+      "supported_answer_exact_accuracy": 0.0,
+      "supported_macro_f1": 0.0,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "answer": 8
+      }
+    },
+    "nutrient_synonym": {
+      "question_count": 3,
+      "behavior_scorable_count": 3,
+      "behavior_accuracy": 1.0,
+      "macro_status_behavior_accuracy": 1.0,
+      "supported_question_count": 3,
+      "supported_answer_coverage": 1.0,
+      "supported_answer_exact_accuracy": 0.333333,
+      "supported_macro_f1": 0.333333,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "answer": 3
+      }
+    },
+    "nutrition_health": {
+      "question_count": 6,
+      "behavior_scorable_count": 0,
+      "behavior_accuracy": null,
+      "macro_status_behavior_accuracy": null,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "answer": 6
+      }
+    },
+    "preparation_processing": {
+      "question_count": 6,
+      "behavior_scorable_count": 2,
+      "behavior_accuracy": 0.0,
+      "macro_status_behavior_accuracy": 0.0,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 2,
+      "clarification_accuracy": 0.0,
+      "decision_counts": {
+        "answer": 6
+      }
+    },
+    "recipe_nutrition_calculation": {
+      "question_count": 1,
+      "behavior_scorable_count": 0,
+      "behavior_accuracy": null,
+      "macro_status_behavior_accuracy": null,
+      "supported_question_count": 0,
+      "supported_answer_coverage": null,
+      "supported_answer_exact_accuracy": null,
+      "supported_macro_f1": null,
+      "unsupported_question_count": 0,
+      "grounded_abstention_accuracy": null,
+      "ambiguous_question_count": 0,
+      "clarification_accuracy": null,
+      "decision_counts": {
+        "answer": 1
+      }
+    }
+  },
+  "files": {
+    "predictions": "data/runs/external/llm-only/development.predictions.jsonl",
+    "summary": "data/runs/external/llm-only/development.summary.json"
+  }
+}

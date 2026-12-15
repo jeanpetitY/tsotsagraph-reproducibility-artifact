@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "release": "v2.1.0",
+  "created_at": "2026-09-24T16:13:34.394666+00:00",
+  "scope": "alignment results only",
+  "knowledge_graph_release": "v2.1.0",
+  "git": {
+    "commit": "1b2e6ce82fe7a72425aebd6cd2c740548057858a",
+    "working_tree_dirty": true
+  },
+  "method_files": [
+    {
+      "path": "main.py",
+      "size_bytes": 75583,
+      "sha256": "01865c289f035d2b9b5b8446e22d5c54bbe710a5e407959aa2959d7d5a526bcc"
+    },
+    {
+      "path": "alignment/context/baselines.py",
+      "size_bytes": 47332,
+      "sha256": "b9f0470109a625b479c163fac25b5f1ffdcf6e1a3ed3e229badc2ccd3dba131f"
+    },
+    {
+      "path": "alignment/context/benchmark.py",
+      "size_bytes": 25601,
+      "sha256": "26ee4174df8f474a4890fa3b787c5a7b6831f3b88df1fbde4b59dee606e2e03b"
+    },
+    {
+      "path": "alignment/context/error_analysis.py",
+      "size_bytes": 12924,
+      "sha256": "b46c8d3610eb352d062cf6c1d338a4c352a41c83602175c751160b46e7d8fc80"
+    },
+    {
+      "path": "alignment/context/evaluation.py",
+      "size_bytes": 6754,
+      "sha256": "aa04d8b4965a439e6a0351f2e49b486fef99e66ab35841188c423e2552886b0b"
+    },
+    {
+      "path": "alignment/context/profiles.py",
+      "size_bytes": 12658,
+      "sha256": "b8dd3674389a42c837e16a5ae64f0f5460788168021add09ec50f20ea9af85f0"
+    },
+    {
+      "path": "alignment/context/reranker.py",
+      "size_bytes": 12940,
+      "sha256": "daea45e7d4367ff80321c1b3f8831b287f44e6f75e28fb1a12f2c500e284e907"
+    },
+    {
+      "path": "alignment/context/splits.py",
+      "size_bytes": 4784,
+      "sha256": "f65408f5144d646e1a5b823d2222e13baf05bd11eaf795dc308dba5e36db5e3a"
+    }
+  ],
+  "files": [
+    {
+      "path": "agreement/adjudicated_disagreements.csv",
+      "size_bytes": 70856,
+      "sha256": "12cfeb079c8a2733673b05262e0db26d3e0a856ebe6966b5e041770787c4c4b7"
+    },
+    {
+      "path": "agreement/adjudication-approval.json",
+      "size_bytes": 412,
+      "sha256": "e72280d66fd299c8176ebceb74832cd2439edca13aec5e086048eabab6c0f587"
+    },
+    {
+      "path": "agreement/adjudication-summary.json",
+      "size_bytes": 1211,
+      "sha256": "31ecc1adae3ad4b8a1ac4d6634bc5038e4adf5c33e4433d0d3962944439121ac"
+    },
+    {
+      "path": "agreement/agreement.json",
+      "size_bytes": 16900,
+      "sha256": "140f97213c924e96de51ee3654edb31f4280fc146e5f039c3851f077a2ea9cdd"
+    },
+    {
+      "path": "agreement/disagreements.csv",
+      "size_bytes": 36921,
+      "sha256": "c0181cc0766d20abc258ec57a011600cb0cd5efee6f01d6a6d6763e0c5cf14c2"
+    },
+    {
+      "path": "agreement/results.csv",
+      "size_bytes": 692,
+      "sha256": "483484a94a56cd1ea2c3f04c1f187bae52f473feda373ab5cf6655d7e20fad55"
+    },
+    {
+      "path": "agreement/results.md",
+      "size_bytes": 1793,
+      "sha256": "ec3ae32f8b4af7930b3381e40f7fc1fc22fa67f6022fbe4986a457400d05ec74"
+    },
+    {
+      "path": "evaluation/benchmark/benchmark.json",
+      "size_bytes": 214010,
+      "sha256": "549fdca567f0df432056df52da105cfeac12cb42b88752a21084bed8b03e20b4"
+    },
+    {
+      "path": "evaluation/benchmark/errors.jsonl",
+      "size_bytes": 674774,
+      "sha256": "e793f104a23b78fe694f558990209c63bfe0ef4336d256a6f9a49adb88b3f0a5"
+    },
+    {
+      "path": "evaluation/benchmark/results.csv",
+      "size_bytes": 4272,
+      "sha256": "f0b83310398c3d5085dfd9c0b19c062f3bd52939aefe0cacd53b83bb0e194fa0"
+    },
+    {
+      "path": "evaluation/benchmark/results.md",
+      "size_bytes": 16747,
+      "sha256": "d12589774e52eeef183f1f0ae4e0e05a8771d5a175982b20801e316591926a92"
+    },
+    {
+      "path": "evaluation/chebi_component_contextual_test.json",
+      "size_bytes": 575,
+      "sha256": "6c87bc812ae1405228ae9b8021cab564a5c2b67edec16188a6dbe8dae7237345"
+    },
+    {
+      "path": "evaluation/chebi_component_embedding_test.json",
+      "size_bytes": 568,
+      "sha256": "c794a2edf4ebbdc2760e910035335549db45f8630c2194d805de5ffa4d2a75f4"
+    },
+    {
+      "path": "evaluation/chebi_component_embedding_tuning.json",
+      "size_bytes": 6240,
+      "sha256": "67b799a3d2d3cb732efc29db35263a1716ee891b01b860df67aa6a2595ce2462"
+    },
+    {
+      "path": "evaluation/chebi_component_lexical_test.json",
+      "size_bytes": 569,
+      "sha256": "949283f6e2572ec5adf78d20fdf5e9c3539d033ec4eef7caff79d96cc15ef2fe"
+    },
+    {
+      "path": "evaluation/chebi_component_llm_context_falcon3_7b_test.json",
+      "size_bytes": 582,
+      "sha256": "ea83ea5e2a5a78395bcca326dc2ca47c1d35f6ee5589564d67804eb8a3792f9c"
+    },
+    {
+      "path": "evaluation/chebi_component_llm_context_gpt4o_mini_test.json",
+      "size_bytes": 583,
+      "sha256": "43a43f6437634b80af609f3ec6885a70948c946506c67da56bb1cb8f0e43d39a"
+    },
+    {
+      "path": "evaluation/chebi_component_llm_context_qwen3_8b_test.json",
+      "size_bytes": 580,
+      "sha256": "0b8b10d16cc3b3c31b2a7874bce04255e62f3d9a7b9c7428589b8bdca7f61099"
+    },
+    {
+      "path": "evaluation/chebi_component_llm_falcon3_7b_test.json",
+      "size_bytes": 568,
+      "sha256": "4bfaedc68a62495e0ea9620a520c1c03f7c1503177fe1d6e44498bc0156f8f90"
+    },
+    {
+      "path": "evaluation/chebi_component_llm_gpt4o_mini_test.json",
+      "size_bytes": 567,
+      "sha256": "cd7f1992463567efe5d83a3d3c63fbc5d070c9caa02077eab6bd58d841f9139f"
+    },
+    {
+      "path": "evaluation/chebi_component_llm_qwen3_8b_test.json",
+      "size_bytes": 566,
+      "sha256": "02b26252fec1ba63b1b25e3992f59a56b7f4785beacee7a3ecc22ed9b52fcb93"
+    },
+    {
+      "path": "evaluation/chebi_component_tuning.json",
+      "size_bytes": 7970,
+      "sha256": "72463009b260e724407051d71b7d95107d88b8e9e1da5b6f3295696adadcb245"
+    },
+    {
+      "path": "evaluation/error-analysis/ncit-qwen3-8b/error-analysis.json",
+      "size_bytes": 1452,
+      "sha256": "4dcb698e3669247226ed1210e3821407341860fb7fb4b52e5842457e2d733e1f"
+    },
+    {
+      "path": "evaluation/error-analysis/ncit-qwen3-8b/error-analysis.md",
+      "size_bytes": 3563,
+      "sha256": "05335900ce83e5c3d734d2ca20c134481a985c14ba08292efb2dc6962822528d"
+    },
+    {
+      "path": "evaluation/error-analysis/ncit-qwen3-8b/transitions.csv",
+      "size_bytes": 52251,
+      "sha256": "36df7dc4bfdfb21c6c744790be4ec1971f70656c8d097147b596ba0e99216a90"
+    },
+    {
+      "path": "evaluation/fdc_component_contextual_test.json",
+      "size_bytes": 563,
+      "sha256": "c478502d33466a3f832b2e288d447f71a028661645dd87fa321ed95dac78d008"
+    },
+    {
+      "path": "evaluation/fdc_component_embedding_test.json",
+      "size_bytes": 561,
+      "sha256": "1c4fdad322353b75565cd43acb585da3d0c537ac8e2ccda77380614394382a9e"
+    },
+    {
+      "path": "evaluation/fdc_component_embedding_tuning.json",
+      "size_bytes": 6215,
+      "sha256": "9ac814d1028ac244f57a215bbdedf38fa0c2f0f4c625d7094e3a2dfa6f5171cc"
+    },
+    {
+      "path": "evaluation/fdc_component_lexical_test.json",
+      "size_bytes": 560,
+      "sha256": "ff0b4fd59c4c6190fdee21f159cf251d185d311e101ff210422bb01033a81649"
+    },
+    {
+      "path": "evaluation/fdc_component_llm_context_falcon3_7b_test.json",
+      "size_bytes": 574,
+      "sha256": "de6bece7d5a9cfa777bf45002a51008567a336c4dd235e89ba98753bf231283c"
+    },
+    {
+      "path": "evaluation/fdc_component_llm_context_gpt4o_mini_test.json",
+      "size_bytes": 578,
+      "sha256": "05a0b95204239d36cc23ac264e0863ef147c3a4bc5ca31a675f04bc9b6a37660"
+    },
+    {
+      "path": "evaluation/fdc_component_llm_context_qwen3_8b_test.json",
+      "size_bytes": 573,
+      "sha256": "6b15c972d4ae70f27d3664d2e35ee73ec5bbb5a2ef0fc5b7339c663ede74fe76"
+    },
+    {
+      "path": "evaluation/fdc_component_llm_falcon3_7b_test.json",
+      "size_bytes": 562,
+      "sha256": "cc67c1d2428a9919cb245a1d9b1834348f639209a2a0b6033aee744d6ae4ba65"
+    },
+    {
+      "path": "evaluation/fdc_component_llm_gpt4o_mini_test.json",
+      "size_bytes": 565,
+      "sha256": "c01ecbb6ac59f92d41446c2195940a0612d65e786c19d0a7cd46e72e0a74884e"
+    },
+    {
+      "path": "evaluation/fdc_component_llm_qwen3_8b_test.json",
+      "size_bytes": 560,
+      "sha256": "96d921ff0d233077b91515cf13f46e135ee7d2a899ff3472a1bfab6fef51db0e"
+    },
+    {
+      "path": "evaluation/fdc_component_tuning.json",
+      "size_bytes": 7935,
+      "sha256": "2eebc763b68a8cfee3f5172a3545fd5351e0f7ba4ed61caf5e328bb752fb826a"
+    },
+    {
+      "path": "evaluation/foodkg_food_recipe_embedding_test.json",
+      "size_bytes": 576,
+      "sha256": "d556d3d49f505c058b08493035216dfdb4a2d9e3b92206b2328150dedd2c71c8"
+    },
+    {
+      "path": "evaluation/foodkg_food_recipe_embedding_tuning.json",
+      "size_bytes": 6165,
+      "sha256": "c5941caec7de7385ddab8c6f7da34cd3c075f29e30f4367ca862e44671d7b3af"
+    },
+    {
+      "path": "evaluation/foodkg_food_recipe_lexical_test.json",
+      "size_bytes": 578,
+      "sha256": "cec4bc42883de8bbfa702716fd79483f3effcdb0c63890e2a697b23e4ffd45e8"
+    },
+    {
+      "path": "evaluation/foodkg_food_recipe_llm_falcon3_7b.json",
+      "size_bytes": 580,
+      "sha256": "d8d1c6ab3db392ca5ff68e7efaf2e64b2c7d42b036d0fa1ab6dc7895862d608d"
+    },
+    {
+      "path": "evaluation/foodkg_food_recipe_llm_qwen3_8b_test.json",
+      "size_bytes": 581,
+      "sha256": "d425acf50321ea80cadf940466d09e861d37cf1bb657dc218ed0b6c8731d5fb0"
+    },
+    {
+      "path": "evaluation/foodkg_food_recipe_tuning.json",
+      "size_bytes": 7827,
+      "sha256": "88148bf9797fcd380c3d1ba93076eab4737f4ccd4c440c6ed1d22b1504cc1a58"
+    },
+    {
+      "path": "evaluation/foodkg_ingredient_embedding_test.json",
+      "size_bytes": 581,
+      "sha256": "0fcd103f2d2cdd9d73a6d52e6fcc20348ddf039e961b91080df293103e7085af"
+    },
+    {
+      "path": "evaluation/foodkg_ingredient_embedding_tuning.json",
+      "size_bytes": 6317,
+      "sha256": "bcf8409ad25c2cd1fe94b4ec64d4db52e0dab668c38cd0cfa9c81cd707dd9399"
+    },
+    {
+      "path": "evaluation/foodkg_ingredient_lexical_test.json",
+      "size_bytes": 583,
+      "sha256": "a25423eeae92bd823b292e05d474020e11cc7c67aecf6fc676a8fd4ecb46b6fa"
+    },
+    {
+      "path": "evaluation/foodkg_ingredient_llm_falcon3_7b.json",
+      "size_bytes": 575,
+      "sha256": "b5e93ce15d0e4e7b39c5b3b276ca384b1a4056fdad2f34256c730f8c80c274be"
+    },
+    {
+      "path": "evaluation/foodkg_ingredient_llm_qwen3_8b_test.json",
+      "size_bytes": 574,
+      "sha256": "65abad2960f6b8228ae9f7b0fd25da1b2817c89235ae8416dae87e2176072503"
+    },
+    {
+      "path": "evaluation/foodkg_ingredient_tuning.json",
+      "size_bytes": 7920,
+      "sha256": "58926ef88f9f45b0cf21e3494c32c66956a041ad84f617d8467b811776bc3a47"
+    },
+    {
+      "path": "evaluation/foodon_food_class_llm_falcon3_7b.json",
+      "size_bytes": 566,
+      "sha256": "87ca72d639713ae9cdca284043b2b4cbad92610185ca855da475adc07c3ea140"
+    },
+    {
+      "path": "evaluation/foodon_food_contextual_test.json",
+      "size_bytes": 560,
+      "sha256": "d2d433b0af58c5827a91104c9cfdfac48cafb210561874b3f8aea952db1eeb5d"
+    },
+    {
+      "path": "evaluation/foodon_food_embedding_test.json",
+      "size_bytes": 556,
+      "sha256": "6ddf178a1a019a62c42028cfe32024ef7c486a04d27ec18c5ed6e16be3e6763a"
+    },
+    {
+      "path": "evaluation/foodon_food_embedding_tuning.json",
+      "size_bytes": 6096,
+      "sha256": "dc748c708db81a10f5cf04db74f7a02d893a76a63b6bf34944c1ce80596bcff7"
+    },
+    {
+      "path": "evaluation/foodon_food_lexical_test.json",
+      "size_bytes": 554,
+      "sha256": "74a41100ea6d72f24531d66aa09502482ed61d940b47fdeec54ef6187b9d635f"
+    },
+    {
+      "path": "evaluation/foodon_food_llm_context_qwen3_8b_test.json",
+      "size_bytes": 567,
+      "sha256": "fe2d330d4600350cdf2f1147355abf9538b7417fe70233ee40def8a356155a5e"
+    },
+    {
+      "path": "evaluation/foodon_food_llm_qwen3_8b_test.json",
+      "size_bytes": 555,
+      "sha256": "8de52fb608a650079544754db39ea232e1f2940f186346603e5772a14a2efc80"
+    },
+    {
+      "path": "evaluation/foodon_food_metrics.json",
+      "size_bytes": 479,
+      "sha256": "af2dbc61f3445a657fe716d7d5de4607d6036dacfc054749f1e9cda6169cab35"
+    },
+    {
+      "path": "evaluation/foodon_food_tuning.json",
+      "size_bytes": 7787,
+      "sha256": "9d6d3c4345ea1e8781d84fdf89116a2c4b6e60f6cf68a83a2a4ea2a2a289e7d1"
+    },
+    {
+      "path": "evaluation/foodon_ingredient_class_llm_falcon3_7b.json",
+      "size_bytes": 590,
+      "sha256": "fc13d32e43c48d80d098cf833195cb05226bb9d509112e5dbc879f4f002ad66a"
+    },
+    {
+      "path": "evaluation/foodon_ingredient_contextual_test.json",
+      "size_bytes": 581,
+      "sha256": "4c9554c52a7ca46fa67f31b489b3738553149d56d216065c3a6021fdd76fed02"
+    },
+    {
+      "path": "evaluation/foodon_ingredient_embedding_test.json",
+      "size_bytes": 574,
+      "sha256": "d5bd4a5177b8c6585008dbebb1dc0a05e24a53b5580cece38bda567e60c08585"
+    },
+    {
+      "path": "evaluation/foodon_ingredient_embedding_tuning.json",
+      "size_bytes": 6134,
+      "sha256": "786ee9df9a2bc4dd1c060759413f34196103e8fdecba4b1f60acff461fee573d"
+    },
+    {
+      "path": "evaluation/foodon_ingredient_lexical_test.json",
+      "size_bytes": 572,
+      "sha256": "3c96402f2f4b694b66459f7ba63bd85518cf89ceeb8792c818dba8f6db881ae1"
+    },
+    {
+      "path": "evaluation/foodon_ingredient_llm_context_qwen3_8b_test.json",
+      "size_bytes": 585,
+      "sha256": "57005da6a697877a81a8bad7742c4fdd167d5668be883542ba478002f7d9c14f"
+    },
+    {
+      "path": "evaluation/foodon_ingredient_llm_qwen3_8b_test.json",
+      "size_bytes": 576,
+      "sha256": "560e8de2ba2fefe5b0bc9f416910686606d3f4153451cb5e4caf3fcce181a47e"
+    },
+    {
+      "path": "evaluation/foodon_ingredient_tuning.json",
+      "size_bytes": 7830,
+      "sha256": "7caffdc4fd70d5417cab15629674e7dbb5c37b7be3b2189a87f5873a972497f6"
+    },
+    {
+      "path": "evaluation/ncit_component_ablation_no_definition_test.json",
+      "size_bytes": 577,
+      "sha256": "61f0a4ba5dba776f6f9874c638f973cc941764202b0f6aff265a8838e9320291"
+    },
+    {
+      "path": "evaluation/ncit_component_ablation_no_graph_context_test.json",
+      "size_bytes": 582,
+      "sha256": "fbc3bfccd02f24ac46359091953bfd70b8e97fbfe99fe14677404b5e123bf98f"
+    },
+    {
+      "path": "evaluation/ncit_component_ablation_no_hierarchy_test.json",
+      "size_bytes": 576,
+      "sha256": "97614ac6f790e9f679aa3172df0673373c46d57f963143bd083acb484072a1e3"
+    },
+    {
+      "path": "evaluation/ncit_component_ablation_no_type_test.json",
+      "size_bytes": 571,
+      "sha256": "093d94162eac95e7c47b31e0a9f59f8290edeeda8f1b8ea719e67b485d684a29"
+    },
+    {
+      "path": "evaluation/ncit_component_ablation_no_unit_test.json",
+      "size_bytes": 574,
+      "sha256": "5a782cb423b9e687e429447a4a7b63d683722400ad44663b37341839bba7b6b5"
+    },
+    {
+      "path": "evaluation/ncit_component_ablation_source_only_test.json",
+      "size_bytes": 578,
+      "sha256": "37db0078bdc9b973e8e6143d4a27a0d28a52bf1f50e2b92b0d6dfd5fbb29048b"
+    },
+    {
+      "path": "evaluation/ncit_component_ablation_target_only_test.json",
+      "size_bytes": 578,
+      "sha256": "c4fbe07bf0408a6417978ed185fb82a64df6501735a5b6cb454c01e7a2dc7e50"
+    },
+    {
+      "path": "evaluation/ncit_component_contextual_test.json",
+      "size_bytes": 572,
+      "sha256": "f1547efdef8e18ab43e1239cfdfa74e0a2b3a1f5e70478d139c5b0b733ac29cf"
+    },
+    {
+      "path": "evaluation/ncit_component_embedding_test.json",
+      "size_bytes": 567,
+      "sha256": "574fb0078f07e64b560e348f9625ef1c00cd5bb3d4e2de54afef413b826b8bbf"
+    },
+    {
+      "path": "evaluation/ncit_component_embedding_tuning.json",
+      "size_bytes": 6233,
+      "sha256": "84418ae7bedac207e8217d07d0a59a4971c5e40e7ff60e49ea1524067ef5d8e8"
+    },
+    {
+      "path": "evaluation/ncit_component_lexical_test.json",
+      "size_bytes": 566,
+      "sha256": "0051b285c3b37e24177557edc285c9099318444bd79748173dbad82a0ec88fd9"
+    },
+    {
+      "path": "evaluation/ncit_component_llm_context_falcon3_7b_test.json",
+      "size_bytes": 580,
+      "sha256": "8eb8847a958d7fe26e358c2a6cff860c6dfeceeaa6be096dbc6e9a76f9a6498b"
+    },
+    {
+      "path": "evaluation/ncit_component_llm_context_gpt4o_mini_test.json",
+      "size_bytes": 580,
+      "sha256": "ab3d214e44336c6c76fd50fd8aa4c79c4a256cb084bd2d1dfcffa17c650d7e0e"
+    },
+    {
+      "path": "evaluation/ncit_component_llm_context_qwen3_8b_test.json",
+      "size_bytes": 577,
+      "sha256": "5e3126a9d5bda34a76b4f2477bf810d5291cefdee38ccfa7a692d1b5d7da217d"
+    },
+    {
+      "path": "evaluation/ncit_component_llm_falcon3_7b_test.json",
+      "size_bytes": 567,
+      "sha256": "77ea11b84854ffc27bc0ccfcf4a48b1add7b972a6bbac808bfd33cb2ee6e4bd2"
+    },
+    {
+      "path": "evaluation/ncit_component_llm_gpt4o_mini_test.json",
+      "size_bytes": 567,
+      "sha256": "c53f920c370eba810d8ddee791fb48d7e470ff804b543911b937a86841575c30"
+    },
+    {
+      "path": "evaluation/ncit_component_llm_qwen3_8b_test.json",
+      "size_bytes": 565,
+      "sha256": "cc33486d6109093af3c927cf05c8f903b55f612b2728fc82871942b626b2b5a4"
+    },
+    {
+      "path": "evaluation/ncit_component_tuning.json",
+      "size_bytes": 7920,
+      "sha256": "07a9c2d3490a47df66fa2e19e4968c9230e61373a2cfda9f9879e7faa2807ac1"
+    },
+    {
+      "path": "experiments/agreement-sample.json",
+      "size_bytes": 1174,
+      "sha256": "6987cd56e8bb8bb2f77a20a37de0fcac18b7b76874cc7a5f9d45f5eb1bdf416d"
+    },
+    {
+      "path": "experiments/alignment-benchmark.json",
+      "size_bytes": 13481,
+      "sha256": "e8c34af561012fc4aaccf92b81c118a795dea98d2d46535f8d16b3e0e2e426f6"
+    }
+  ]
+}

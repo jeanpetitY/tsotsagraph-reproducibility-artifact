@@ -1,0 +1,22 @@
+[project]
+name = "assistant"
+version = "0.2.0"
+description = "Reproducible grounded QA experiments over TSOTSAGraph"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.116.1",
+    "python-dotenv>=1.2.2",
+    "qdrant-client==1.19.1",
+    "rdflib>=7.6.0",
+    "sentence-transformers==5.6.0",
+    "uvicorn>=0.35.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

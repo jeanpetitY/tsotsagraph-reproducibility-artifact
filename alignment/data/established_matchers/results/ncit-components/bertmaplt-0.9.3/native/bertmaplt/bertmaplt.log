@@ -1,0 +1,264 @@
+[Time: 00:00:00] - [PID: 359731] - [Model: bertmaplt] 
+Load the following configurations:
+{
+    "model": "bertmaplt",
+    "output_path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/results/ncit-components/bertmaplt-0.9.3/native",
+    "annotation_property_iris": [
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://www.w3.org/2004/02/skos/core#altLabel"
+    ],
+    "known_mappings": null,
+    "auxiliary_ontos": [],
+    "bert": {
+        "pretrained_path": "emilyalsentzer/Bio_ClinicalBERT",
+        "max_length_for_input": 128,
+        "num_epochs_for_training": 3.0,
+        "batch_size_for_training": 32,
+        "batch_size_for_prediction": 128,
+        "resume_training": null
+    },
+    "global_matching": {
+        "enabled": true,
+        "num_raw_candidates": 200,
+        "num_best_predictions": 10,
+        "mapping_extension_threshold": 0.9,
+        "mapping_filtered_threshold": 0.9995,
+        "for_oaei": false
+    }
+}
+[Time: 00:00:00] - [PID: 359731] - [Model: bertmaplt] 
+Save the configuration file at ${ARTIFACT_ROOT}/alignment/data/established_matchers/results/ncit-components/bertmaplt-0.9.3/native/bertmaplt/config.yaml.
+[Time: 00:00:08] - [PID: 359731] - [Model: bertmaplt] 
+No training needed; skip the construction of text semantics corpora.
+[Time: 00:00:08] - [PID: 359731] - [Model: bertmaplt] 
+No training needed; skip the construction of fine-tuning data.
+[Time: 00:00:08] - [PID: 359731] - [Model: bertmaplt] 
+No training needed; skip BERT fine-tuning.
+[Time: 00:00:09] - [PID: 359731] - [Model: bertmaplt] 
+Build inverted annotation index for candidate selection.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+Start global matching for each class in the source ontology.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+Load the existing mapping prediction file.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 0] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203158 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 1] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203159 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 2] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203160 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 3] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203162 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 4] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203164 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 5] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203165 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 6] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203169 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 7] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203170 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 8] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203171 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 9] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203172 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 10] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203173 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 11] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203174 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 12] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203176 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 13] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203177 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 14] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203184 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 15] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203185 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 16] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203186 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 17] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203188 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 18] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203190 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 19] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203200 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 20] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203613 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 21] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203616 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 22] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203617 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 23] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203896 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 24] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204339 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 25] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204342 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 26] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204343 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 27] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204348 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 28] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204349 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 29] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204350 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 30] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204351 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 31] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204352 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 32] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204354 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 33] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204356 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 34] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204357 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 35] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204358 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 36] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR691541 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 37] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693130 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 38] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693137 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 39] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693140 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 40] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693143 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 41] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707906 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 42] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707918 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 43] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707923 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 44] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707938 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 45] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707946 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 46] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708208 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 47] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708708 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 48] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708712 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 49] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710081 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 50] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710088 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 51] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710091 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 52] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR711393 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 53] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713212 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 54] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713215 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 55] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713221 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 56] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713224 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 57] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713231 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 58] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713234 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 59] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713237 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 60] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713247 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 61] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713255 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 62] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713258 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 63] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713279 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 64] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713290 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 65] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713316 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 66] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713337 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 67] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713340 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 68] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713347 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 69] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713351 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 70] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713356 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 71] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR714266 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 72] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715443 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 73] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715448 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 74] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715451 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 75] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715457 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 76] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715465 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 77] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715467 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 78] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR716986 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 79] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR717119 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 80] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR717489 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 81] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR719391 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 82] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722404 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 83] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722449 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 84] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722452 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 85] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722455 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 86] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722921 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 87] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722955 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 88] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723767 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 89] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723776 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 90] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723784 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 91] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723787 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 92] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR723790 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 93] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR725498 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 94] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR726284 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 95] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728427 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 96] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728430 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 97] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728435 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 98] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728438 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 99] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728441 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 100] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR728444 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 101] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729256 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 102] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729258 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 103] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729263 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 104] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729277 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 105] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR730262 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 106] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR734517 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 107] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR734526 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 108] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR735319 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+[Class 109] Skip matching https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR737269 as already computed.
+[Time: 00:00:35] - [PID: 359731] - [Model: bertmaplt] 
+Finished mapping prediction for each class in the source ontology.

@@ -1,0 +1,58 @@
+{
+  "device": "cpu",
+  "encoder": "ConceptLightweightEncoder",
+  "gold_used_during_generation": false,
+  "inputs": {
+    "entity-map.csv": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/entity-map.csv",
+      "sha256": "01f72ccbe176511fbc8c375ba53b82243b54e60e2b80d33a97244127e989cb99",
+      "size_bytes": 44793179
+    },
+    "manifest.json": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/manifest.json",
+      "sha256": "16a6e5b99cb2bef98cd7d2b6f1a8521d8fc29fbb21805fd0410475ca97e1b9e9",
+      "size_bytes": 2473
+    },
+    "reference.tsv": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/reference.tsv",
+      "sha256": "b0fa30f2a1da79b27bdf770f16e93537c6e54a67e9383a9e7e0e502aa3de0bef",
+      "size_bytes": 20532
+    },
+    "source-proxy.owl": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/source-proxy.owl",
+      "sha256": "54bf458ca87bc09c0984048004f5618011cd0e801442feba6e56d0fb7bd97f39",
+      "size_bytes": 29826
+    },
+    "target-proxy.owl": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/target-proxy.owl",
+      "sha256": "405dd88b83a409b917ea0532dfe6098a070f45a91eb77b402f996ffef872f8a3",
+      "size_bytes": 91946898
+    }
+  },
+  "method": "TFIDFRetrieval",
+  "metrics": {
+    "candidate_recall_at_k": 0.6129032258064516,
+    "coverage": 1.0,
+    "f1": 0.2955665024630542,
+    "gold_positive_count": 93,
+    "precision": 0.2727272727272727,
+    "predicted_count": 110,
+    "recall": 0.3225806451612903,
+    "source_count": 110,
+    "top1_accuracy": 0.2727272727272727,
+    "true_positive_count": 30
+  },
+  "peak_rss_mib": 2858.5234375,
+  "predictions": {
+    "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/results/ncit-components/ontoaligner-tfidf/predictions.jsonl",
+    "sha256": "a0d7528609ff99b43c821787c200063de63eb84662989c96bb6cd2417d3dcfc4",
+    "size_bytes": 95942
+  },
+  "retrieval_model": null,
+  "runtime_seconds": 90.42716431900044,
+  "schema_version": 1,
+  "system": "OntoAligner",
+  "system_version": "1.9.3",
+  "threshold": 0.5,
+  "top_k": 5
+}

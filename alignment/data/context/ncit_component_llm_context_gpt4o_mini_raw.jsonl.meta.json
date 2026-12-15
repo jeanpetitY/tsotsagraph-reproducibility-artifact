@@ -1,0 +1,15 @@
+{
+  "baseline_ranking_file": "data/context/ncit_component_llm_gpt4o_mini.jsonl",
+  "baseline_ranking_sha256": "7b9958a9fc66caacb28f8c97d500721597d0d3d29956bb446eaeca6c3f535239",
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "excluded_facets": [],
+  "input_sha256": "e725e0db6aafb467e32e72f739d04b736ed27cf0e60238270bc8f90b14c3fa9c",
+  "max_tokens": 256,
+  "max_value_chars": 240,
+  "max_values_per_facet": 12,
+  "model": "gpt-4o-mini-2024-07-18",
+  "prompt_version": "baseline-anchored-graph-context-v1",
+  "schema_version": 1,
+  "seed": 42,
+  "temperature": 0.0
+}

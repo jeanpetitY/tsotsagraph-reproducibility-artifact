@@ -1,0 +1,8 @@
+condition,label,accuracy,accuracy_ci95_low,accuracy_ci95_high,macro_f1,macro_f1_ci95_low,macro_f1_ci95_high,coverage,evidence_coverage,citation_validity,provenance_completeness,generation_error_count
+llm_only,LLM-only (closed book),0.07,0.03,0.12,0.107546,0.061149,0.162252,0.68,0.0,0.0,0.0,1
+semantic_rag,Semantic retrieval + LLM,0.64,0.54,0.73,0.749788,0.669271,0.823228,0.94,0.99,0.99,0.47,1
+kg_query_only,KG query-only,0.47,0.37,0.57,0.47,0.37,0.57,0.47,0.47,,0.45,0
+hybrid_kag,TSOTSAGraph-grounded hybrid KAG,0.48,0.38,0.58,0.489583,0.39,0.589167,0.49,0.49,0.49,0.49,0
+no_semantic,Hybrid KAG without semantic retrieval,0.47,0.37,0.57,0.47,0.37,0.57,0.47,0.47,0.47,0.45,0
+no_evidence,Hybrid KAG without RDF evidence,0.49,0.39,0.59,0.49,0.4,0.59,0.49,0.0,0.0,0.49,0
+no_provenance,Hybrid KAG without provenance,0.48,0.38,0.58,0.489583,0.39,0.589167,0.49,0.49,0.49,0.0,0

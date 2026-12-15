@@ -1,0 +1,85 @@
+{
+  "candidate_files": [
+    {
+      "path": "data/end_to_end/ncit-components/ncit_lexical_top10.jsonl",
+      "sha256": "5257f80b68ff30c2e4a592c6c4d3ec3596d801e66f2740e5137f96a4d38e1455"
+    },
+    {
+      "path": "data/end_to_end/ncit-components/ncit_dense_top10.jsonl",
+      "sha256": "31c9db542cc2f6fa0fab95efec663d7e923bede257f83d873fec558482c5a2f9"
+    },
+    {
+      "path": "data/end_to_end/ncit-components/ncit_union_top20.jsonl",
+      "sha256": "b2a20be9a703fc5f965f9f9431b84e37447a91ee0ddbbbc37396c6b5cdf8888c"
+    }
+  ],
+  "control_subject_count": 93,
+  "gold_file": "data/gold/ncit/ncit_component_reviewed.csv",
+  "gold_sha256": "d6c9c41e043b20f038dcfcb678ebca37ea5361f312b35db0bda9de2adf5da74b",
+  "methods": {
+    "ncit_dense_top10": {
+      "control_subject_count": 93,
+      "missed_subjects": [
+        "http://orkg.org/orkg/resource/R203160",
+        "http://orkg.org/orkg/resource/R203184",
+        "http://orkg.org/orkg/resource/R203185",
+        "http://orkg.org/orkg/resource/R707923",
+        "http://orkg.org/orkg/resource/R708208",
+        "http://orkg.org/orkg/resource/R710081",
+        "http://orkg.org/orkg/resource/R713279",
+        "http://orkg.org/orkg/resource/R713337",
+        "http://orkg.org/orkg/resource/R715443",
+        "http://orkg.org/orkg/resource/R715448",
+        "http://orkg.org/orkg/resource/R715451",
+        "http://orkg.org/orkg/resource/R716986",
+        "http://orkg.org/orkg/resource/R717489",
+        "http://orkg.org/orkg/resource/R722452",
+        "http://orkg.org/orkg/resource/R722921",
+        "http://orkg.org/orkg/resource/R722955",
+        "http://orkg.org/orkg/resource/R728430",
+        "http://orkg.org/orkg/resource/R728435",
+        "http://orkg.org/orkg/resource/R728441",
+        "http://orkg.org/orkg/resource/R730262"
+      ],
+      "mrr": 0.481631,
+      "recall_at_1": 0.354839,
+      "recall_at_10": 0.784946,
+      "recall_at_20": 0.784946,
+      "recall_at_5": 0.741935
+    },
+    "ncit_lexical_top10": {
+      "control_subject_count": 93,
+      "missed_subjects": [],
+      "mrr": 0.622222,
+      "recall_at_1": 0.354839,
+      "recall_at_10": 1.0,
+      "recall_at_20": 1.0,
+      "recall_at_5": 1.0
+    },
+    "ncit_union_top20": {
+      "control_subject_count": 93,
+      "missed_subjects": [],
+      "mrr": 0.632548,
+      "recall_at_1": 0.419355,
+      "recall_at_10": 1.0,
+      "recall_at_20": 1.0,
+      "recall_at_5": 0.913978
+    },
+    "union": {
+      "control_subject_count": 93,
+      "missed_subjects": [],
+      "mrr": 0.534878,
+      "recall_at_1": 0.268817,
+      "recall_at_10": 1.0,
+      "recall_at_20": 1.0,
+      "recall_at_5": 0.892473
+    }
+  },
+  "ranks": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "schema_version": 1
+}

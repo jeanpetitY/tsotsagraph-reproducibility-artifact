@@ -1,0 +1,15 @@
+{
+  "baseline_ranking_file": "data/context/ncit_component_llm_falcon3_7b.jsonl",
+  "baseline_ranking_sha256": "b8bb664bfd0420d9dfe344abd612c6a327c7ae4a9651a4b86f7550a8bae4b307",
+  "endpoint": "http://localhost:8765/v1/chat/completions",
+  "excluded_facets": [],
+  "input_sha256": "e725e0db6aafb467e32e72f739d04b736ed27cf0e60238270bc8f90b14c3fa9c",
+  "max_tokens": 256,
+  "max_value_chars": 240,
+  "max_values_per_facet": 12,
+  "model": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--tiiuae--Falcon3-7B-Instruct/snapshots/1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+  "prompt_version": "baseline-anchored-graph-context-v1",
+  "schema_version": 1,
+  "seed": 42,
+  "temperature": 0.0
+}

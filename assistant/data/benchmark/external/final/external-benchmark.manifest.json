@@ -1,0 +1,81 @@
+{
+  "protocol": "independent-external-qa-gold-v1",
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "seed": 42,
+  "development_ratio": 0.2,
+  "question_count": 300,
+  "split_counts": {
+    "development": 60,
+    "test": 240
+  },
+  "status_counts": {
+    "ambiguous": 11,
+    "answerable": 12,
+    "partially_answerable": 44,
+    "unsupported": 233
+  },
+  "category_counts": {
+    "cultural_context": 4,
+    "definition_taxonomy": 39,
+    "dietary_advice": 7,
+    "food_knowledge": 19,
+    "geographic_provenance": 24,
+    "ingredient_composition": 69,
+    "nutrient_comparison": 19,
+    "nutrient_composition": 52,
+    "nutrient_synonym": 4,
+    "nutrition_health": 18,
+    "preparation_processing": 37,
+    "recipe_nutrition_calculation": 8
+  },
+  "author_counts": {
+    "author-a": 150,
+    "author-b": 150
+  },
+  "inputs": {
+    "questions": {
+      "file": "external-questions.jsonl",
+      "size_bytes": 70399,
+      "sha256": "748994dd1e3874df8a7a50dc44d75438b8ebcf3f51e61e4a271dab059a414da6"
+    },
+    "annotations": {
+      "file": "external-gold-annotation.csv",
+      "size_bytes": 216091,
+      "sha256": "35d714c1a59a18959e45ceec368b9243c04a569be453edb577cc2e190441cc19"
+    }
+  },
+  "outputs": {
+    "benchmark": {
+      "file": "external-benchmark.jsonl",
+      "size_bytes": 317588,
+      "sha256": "6aa84c48fce507fe9a52901c2e8534d24c7e548bd2dbbbddba791dda350f676b"
+    },
+    "development": {
+      "file": "external-benchmark.development.jsonl",
+      "size_bytes": 58098,
+      "sha256": "017d35e36b6bebd1e6d34b4678701bfe32f164937d4ff7ab56c442fcd284c759"
+    },
+    "test": {
+      "file": "external-benchmark.test.jsonl",
+      "size_bytes": 259490,
+      "sha256": "b8c060b60f1cf213b4243ad84be6b2c66b4ee80fc4750ef4e1b5e686876d37c8"
+    },
+    "excluded": {
+      "file": "external-excluded.csv",
+      "size_bytes": 51,
+      "sha256": "9f70873d0cdaf7eca24b9e67e3e1c4b82b2f760b1863c8c69689c2900196dd6f"
+    },
+    "validation_report": {
+      "file": "external-validation-report.json",
+      "size_bytes": 959,
+      "sha256": "916bdd84cc19cc1442ffe7a037a4d77bb4804a9f57810435b21eeff640bb472a"
+    }
+  }
+}

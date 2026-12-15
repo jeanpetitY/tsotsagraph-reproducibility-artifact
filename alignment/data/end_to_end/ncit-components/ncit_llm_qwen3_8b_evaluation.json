@@ -1,0 +1,20 @@
+{
+  "input_file": "data/end_to_end/ncit-components/ncit_llm_qwen3_8b.jsonl",
+  "gold_file": "data/gold/ncit/ncit_component_reviewed.csv",
+  "reviewed_subject_count": 110,
+  "evaluable_subject_count": 93,
+  "negative_subject_count": 17,
+  "missing_subject_count": 0,
+  "prediction_count": 103,
+  "correct_prediction_count": 63,
+  "precision": 0.6117,
+  "recall": 0.6774,
+  "f1": 0.6429,
+  "coverage": 0.9364,
+  "hits_at_1": 0.6774,
+  "hits_at_5": 0.9247,
+  "mrr": 0.7806,
+  "missing_subjects": [],
+  "split_file": "data/splits/ncit_component_split.json",
+  "partition": "test"
+}

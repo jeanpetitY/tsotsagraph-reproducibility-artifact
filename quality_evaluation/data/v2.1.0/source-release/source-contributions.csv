@@ -1,0 +1,19 @@
+source_iri,label,relation_iri,food_links
+http://orkg.org/orkg/resource/R1696184,FAO West Africa,http://orkg.org/orkg/predicate/P183197,1025
+http://orkg.org/orkg/resource/R1910417,Nutritional composition of wild sour plum (Ximenia caffra subs caffra) fruit harvested in varying geographical regions and its potential role in human nutrition,http://orkg.org/orkg/predicate/P31,1
+http://orkg.org/orkg/resource/R266270,Nutritional composition of commonly consumed composite dishes from the Central Province of Cameroon,http://orkg.org/orkg/predicate/P31,31
+http://orkg.org/orkg/resource/R677109,"Amino acids, major carotenoids and vitamin A activity of some traditional sauces consumed in the Far North Region of Cameroon",http://orkg.org/orkg/predicate/P31,263
+http://orkg.org/orkg/resource/R677190,Concentration data for 25 elements in foodstuffs in Yaoundé: The Cameroonian Total Diet Study,http://orkg.org/orkg/predicate/P31,65
+http://orkg.org/orkg/resource/R677409,"Nutritional Composition of Five Varieties of Pap Commonly Consumed in Maroua (Far- North, Cameroon)",http://orkg.org/orkg/predicate/P31,40
+http://orkg.org/orkg/resource/R678678,Recipes and Proximate Composition of Some Traditional African Nightshade Dishes Consumed in the North West Region of Cameroon,http://orkg.org/orkg/predicate/P31,145
+http://orkg.org/orkg/resource/R684425,Composition of dishes consumed in Cameroon,http://orkg.org/orkg/predicate/P31,101
+http://orkg.org/orkg/resource/R693070,"Recipes, proximate and mineral compositions of some traditional sauces consumed in the Far North Region of Cameroon.",http://orkg.org/orkg/predicate/P31,265
+http://orkg.org/orkg/resource/R693088,Methods of Preparation and Nutritive Value of Some Dishes Consumed in the West Region of Cameroon,http://orkg.org/orkg/predicate/P31,80
+http://orkg.org/orkg/resource/R693096,Mineral content in some Cameroonian household foods eaten in Douala,http://orkg.org/orkg/predicate/P31,121
+http://orkg.org/orkg/resource/R693101,Nutrient content of some Cameroonian traditional dishes and their potential contribution to dietary reference intakes,http://orkg.org/orkg/predicate/P31,33
+http://orkg.org/orkg/resource/R693105,Methods of preparation and nutritional evaluation of dishes consumed in a malaria endemic zone in Cameroon (Ngali II),http://orkg.org/orkg/predicate/P31,100
+http://orkg.org/orkg/resource/R707890,Macronutrient Values of Local Meals of Some Cameroonian Traditional Communities Living in Yaounde,http://orkg.org/orkg/predicate/P31,108
+http://orkg.org/orkg/resource/R708562,Tanzania Food Composition Tables ,http://orkg.org/orkg/predicate/P31,83
+http://orkg.org/orkg/resource/R708567,West African food composition table / Table de composition des aliments d’Afrique de l’Ouest,http://orkg.org/orkg/predicate/P31,238
+http://orkg.org/orkg/resource/R713083,Nutritional Composition of Four Underexploited Wild Fruits in Mali,http://orkg.org/orkg/predicate/P31,1
+http://orkg.org/orkg/resource/wikidata:Q7866384,USDA,http://orkg.org/orkg/predicate/P183197,194

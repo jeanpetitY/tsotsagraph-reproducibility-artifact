@@ -1,0 +1,159 @@
+{
+  "agreement": {
+    "binary_cohen_kappa": 0.38734455010972946,
+    "binary_gwet_ac1": 0.3337476693598509,
+    "binary_match_agreement": 0.665,
+    "confidence_intervals_95": {
+      "binary_cohen_kappa": [
+        0.290096,
+        0.489898
+      ],
+      "binary_gwet_ac1": [
+        0.201977,
+        0.468974
+      ],
+      "binary_match_agreement": [
+        0.6,
+        0.73
+      ],
+      "exact_target_agreement": [
+        0.52,
+        0.66
+      ],
+      "outcome_agreement": [
+        0.6,
+        0.73
+      ],
+      "relation_agreement_on_same_target": [
+        1.0,
+        1.0
+      ],
+      "relation_cohen_kappa_on_same_target": null
+    },
+    "exact_target_agreement": 0.59,
+    "first_match_prevalence": 0.305,
+    "outcome_agreement": 0.665,
+    "relation_agreement_on_same_target": 1.0,
+    "relation_cohen_kappa_on_same_target": null,
+    "second_match_prevalence": 0.62
+  },
+  "annotator_a_outcomes": {
+    "accepted_candidate": 60,
+    "missing_candidate": 1,
+    "no_suitable_target": 139
+  },
+  "annotator_b_outcomes": {
+    "accepted_candidate": 116,
+    "missing_candidate": 8,
+    "no_suitable_target": 76
+  },
+  "bootstrap_samples": 10000,
+  "candidate_pair_count": 3948,
+  "disagreement_count": 82,
+  "final": {
+    "accepted_candidate_count": 71,
+    "accepted_link_count": 74,
+    "accepted_link_yield": 0.37,
+    "associative_link_count": 0,
+    "candidate_pair_yield": 0.017983789260385005,
+    "candidate_union_coverage": 0.9594594594594594,
+    "confidence_intervals_95": {
+      "accepted_link_yield": [
+        0.305,
+        0.435
+      ],
+      "candidate_union_coverage": [
+        0.909091,
+        1.0
+      ],
+      "dense_mrr": [
+        0.317921,
+        0.482088
+      ],
+      "dense_recall_at_1": [
+        0.148148,
+        0.342466
+      ],
+      "dense_recall_at_10": [
+        0.833333,
+        0.969231
+      ],
+      "dense_recall_at_5": [
+        0.479452,
+        0.701493
+      ],
+      "lexical_mrr": [
+        0.016339,
+        0.100564
+      ],
+      "lexical_recall_at_1": [
+        0.0,
+        0.070423
+      ],
+      "lexical_recall_at_10": [
+        0.051282,
+        0.202536
+      ],
+      "lexical_recall_at_5": [
+        0.025974,
+        0.148649
+      ],
+      "primary_alignment_yield": [
+        0.305,
+        0.435
+      ]
+    },
+    "method_overlap": {
+      "both": 5,
+      "dense_only": 62,
+      "lexical_only": 4,
+      "neither": 3
+    },
+    "methods": {
+      "dense": {
+        "mrr": 0.40006435006435004,
+        "recall_at_1": 0.24324324324324326,
+        "recall_at_10": 0.9054054054054054,
+        "recall_at_5": 0.5945945945945946,
+        "retrieved_final_targets": 67
+      },
+      "lexical": {
+        "mrr": 0.05292792792792793,
+        "recall_at_1": 0.02702702702702703,
+        "recall_at_10": 0.12162162162162163,
+        "recall_at_5": 0.08108108108108109,
+        "retrieved_final_targets": 9
+      }
+    },
+    "missing_candidate_count": 3,
+    "no_suitable_target_count": 126,
+    "primary_alignment_link_count": 74,
+    "primary_alignment_yield": 0.37,
+    "relation_counts": {
+      "skos:closeMatch": 74
+    },
+    "source_count": 200
+  },
+  "provenance": {
+    "adjudication": {
+      "path": "data/end_to_end/evaluation/foodkg/adjudication.csv",
+      "sha256": "4f40189d5e0a9064791e621d5d551defe022fc8b74c2f0ee1623780047de5dd9"
+    },
+    "annotator_a": {
+      "path": "data/end_to_end/review/foodkg/foodkg_blind_review_annotator_a.csv",
+      "sha256": "83959764c7a94d4204ad8777a4eec26f65c21c0f08940da55f7b78a4e51c4875"
+    },
+    "annotator_b": {
+      "path": "data/end_to_end/review/foodkg/foodkg_blind_review_annotator_b.csv",
+      "sha256": "691a709bbc5a69f170fcf41ab9dacd68a1f8bfde88a5d8275c6831a46f86f666"
+    },
+    "candidate_union": {
+      "path": "data/end_to_end/review/foodkg/foodkg_candidate_union.jsonl",
+      "sha256": "a2a9323c3ce295ae44dbdba82cfdaee87d9119cadee9048e9bcb73f210247f3f"
+    }
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "source_count": 200,
+  "target": "foodkg"
+}

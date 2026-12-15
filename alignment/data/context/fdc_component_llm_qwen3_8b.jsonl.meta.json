@@ -1,0 +1,10 @@
+{
+  "endpoint": "http://localhost:8765/v1/chat/completions",
+  "input_sha256": "99517af64c0c41687ffbdf9ccff10a5bfa9e3c431fc84e7f712c5e0b1da52c8e",
+  "max_tokens": 128,
+  "model": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+  "prompt_version": "label-alias-choice-v1",
+  "schema_version": 1,
+  "seed": 42,
+  "temperature": 0.0
+}

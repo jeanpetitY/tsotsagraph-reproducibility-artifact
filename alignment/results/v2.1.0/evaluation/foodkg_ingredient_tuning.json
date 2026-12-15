@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "input_file": "data/context/foodkg_ingredient_context.jsonl",
+  "gold_file": "data/reviewed/foodkg/foodkg_ingredient_reviewed.csv",
+  "split_file": "data/splits/foodkg_ingredient_split.json",
+  "tuned_partition": "development",
+  "objective": "f1",
+  "configuration_count": 6600,
+  "context_available_candidate_count": 0,
+  "context_eligible": false,
+  "best_overall": {
+    "parameters": {
+      "lexical_weight": 1.0,
+      "alias_weight": 0.0,
+      "context_weight": 0.0,
+      "accept_threshold": 92.0,
+      "abstain_threshold": 70.0,
+      "min_margin": 1.0
+    },
+    "metrics": {
+      "reviewed_subject_count": 284,
+      "evaluable_subject_count": 281,
+      "negative_subject_count": 3,
+      "prediction_count": 151,
+      "correct_prediction_count": 149,
+      "precision": 0.9868,
+      "recall": 0.5302,
+      "f1": 0.6898,
+      "coverage": 0.5317,
+      "hits_at_1": 0.5302,
+      "hits_at_5": 1.0,
+      "mrr": 0.7651
+    }
+  },
+  "best_contextual": null,
+  "best_lexical": {
+    "parameters": {
+      "lexical_weight": 1.0,
+      "alias_weight": 0.0,
+      "context_weight": 0.0,
+      "accept_threshold": 92.0,
+      "abstain_threshold": 70.0,
+      "min_margin": 1.0
+    },
+    "metrics": {
+      "reviewed_subject_count": 284,
+      "evaluable_subject_count": 281,
+      "negative_subject_count": 3,
+      "prediction_count": 151,
+      "correct_prediction_count": 149,
+      "precision": 0.9868,
+      "recall": 0.5302,
+      "f1": 0.6898,
+      "coverage": 0.5317,
+      "hits_at_1": 0.5302,
+      "hits_at_5": 1.0,
+      "mrr": 0.7651
+    }
+  },
+  "top_configurations": [
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 70.0,
+        "min_margin": 1.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    },
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 75.0,
+        "min_margin": 1.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    },
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 80.0,
+        "min_margin": 1.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    },
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 85.0,
+        "min_margin": 1.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    },
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 70.0,
+        "min_margin": 2.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    },
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 75.0,
+        "min_margin": 2.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    },
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 80.0,
+        "min_margin": 2.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    },
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 85.0,
+        "min_margin": 2.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    },
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 70.0,
+        "min_margin": 3.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    },
+    {
+      "parameters": {
+        "lexical_weight": 1.0,
+        "alias_weight": 0.0,
+        "context_weight": 0.0,
+        "accept_threshold": 92.0,
+        "abstain_threshold": 75.0,
+        "min_margin": 3.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 284,
+        "evaluable_subject_count": 281,
+        "negative_subject_count": 3,
+        "prediction_count": 151,
+        "correct_prediction_count": 149,
+        "precision": 0.9868,
+        "recall": 0.5302,
+        "f1": 0.6898,
+        "coverage": 0.5317,
+        "hits_at_1": 0.5302,
+        "hits_at_5": 1.0,
+        "mrr": 0.7651
+      }
+    }
+  ]
+}

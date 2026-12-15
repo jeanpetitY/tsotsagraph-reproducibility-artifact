@@ -1,0 +1,198 @@
+{
+  "adjudicated": {
+    "correct": 189,
+    "correctness": 0.945,
+    "correctness_wilson_95": [
+      0.904213,
+      0.969015
+    ],
+    "incorrect": 11,
+    "total": 200,
+    "unverifiable": 0,
+    "verifiability": 1.0,
+    "verifiability_wilson_95": [
+      0.981155,
+      1.0
+    ],
+    "verifiable": 200
+  },
+  "adjudicated_by_stratum": {
+    "fao": {
+      "correct": 100,
+      "correctness": 1.0,
+      "correctness_wilson_95": [
+        0.963007,
+        1.0
+      ],
+      "incorrect": 0,
+      "total": 100,
+      "unverifiable": 0,
+      "verifiability": 1.0,
+      "verifiability_wilson_95": [
+        0.963007,
+        1.0
+      ],
+      "verifiable": 100
+    },
+    "scholarly": {
+      "correct": 89,
+      "correctness": 0.89,
+      "correctness_wilson_95": [
+        0.813687,
+        0.937458
+      ],
+      "incorrect": 11,
+      "total": 100,
+      "unverifiable": 0,
+      "verifiability": 1.0,
+      "verifiability_wilson_95": [
+        0.963007,
+        1.0
+      ],
+      "verifiable": 100
+    }
+  },
+  "agreement": {
+    "cohen_kappa": 0.466667,
+    "disagreements": 4,
+    "gwet_ac1": 0.893475,
+    "overlap": 40,
+    "raw_agreement": 0.9
+  },
+  "annotator_a": {
+    "correct": 190,
+    "correctness": 0.95,
+    "correctness_wilson_95": [
+      0.910422,
+      0.972617
+    ],
+    "incorrect": 10,
+    "total": 200,
+    "unverifiable": 0,
+    "verifiability": 1.0,
+    "verifiability_wilson_95": [
+      0.981155,
+      1.0
+    ],
+    "verifiable": 200
+  },
+  "by_stratum": {
+    "fao": {
+      "correct": 100,
+      "correctness": 1.0,
+      "correctness_wilson_95": [
+        0.963007,
+        1.0
+      ],
+      "incorrect": 0,
+      "total": 100,
+      "unverifiable": 0,
+      "verifiability": 1.0,
+      "verifiability_wilson_95": [
+        0.963007,
+        1.0
+      ],
+      "verifiable": 100
+    },
+    "scholarly": {
+      "correct": 90,
+      "correctness": 0.9,
+      "correctness_wilson_95": [
+        0.825634,
+        0.944771
+      ],
+      "incorrect": 10,
+      "total": 100,
+      "unverifiable": 0,
+      "verifiability": 1.0,
+      "verifiability_wilson_95": [
+        0.963007,
+        1.0
+      ],
+      "verifiable": 100
+    }
+  },
+  "field_accuracy": {
+    "basis_decision": {
+      "accuracy": 1.0,
+      "correct": 100,
+      "eligible": 100,
+      "incorrect": 0,
+      "wilson_95": [
+        0.963007,
+        1.0
+      ]
+    },
+    "component_identity_decision": {
+      "accuracy": 1.0,
+      "correct": 200,
+      "eligible": 200,
+      "incorrect": 0,
+      "wilson_95": [
+        0.981155,
+        1.0
+      ]
+    },
+    "food_identity_decision": {
+      "accuracy": 1.0,
+      "correct": 200,
+      "eligible": 200,
+      "incorrect": 0,
+      "wilson_95": [
+        0.981155,
+        1.0
+      ]
+    },
+    "preparation_decision": {
+      "accuracy": 1.0,
+      "correct": 110,
+      "eligible": 110,
+      "incorrect": 0,
+      "wilson_95": [
+        0.966256,
+        1.0
+      ]
+    },
+    "unit_decision": {
+      "accuracy": 0.955,
+      "correct": 191,
+      "eligible": 200,
+      "incorrect": 9,
+      "wilson_95": [
+        0.916703,
+        0.976147
+      ]
+    },
+    "value_decision": {
+      "accuracy": 0.99,
+      "correct": 198,
+      "eligible": 200,
+      "incorrect": 2,
+      "wilson_95": [
+        0.964278,
+        0.997253
+      ]
+    }
+  },
+  "generated_at": "2026-10-12T15:33:16.710519+00:00",
+  "inputs": {
+    "adjudications": {
+      "path": "${ARTIFACT_ROOT}/quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-disagreements.csv",
+      "sha256": "76334bc3087784156d1986e913c883d1f643e1ecde765ee6aa3b453b443a3c5b"
+    },
+    "annotator_a": {
+      "path": "${ARTIFACT_ROOT}/quality_evaluation/data/v2.1.0/factual-audit/annotator-a.csv",
+      "sha256": "a875e87ddf11e95271669ab29e49e9f781e7166f1e38912281658d94cdb67a4b"
+    },
+    "annotator_b": {
+      "path": "${ARTIFACT_ROOT}/quality_evaluation/data/v2.1.0/factual-audit/annotator-b.csv",
+      "sha256": "feb1832b9cd9f478228928c7481f3e0ed0617bb33927979eb4bd7b2a0c0b3e4b"
+    }
+  },
+  "known_errors": {
+    "count": 11,
+    "errata_file": "data/v2.1.0/factual-audit/evaluation/factual-audit-errata.csv",
+    "immutable_release_modified": false
+  },
+  "schema_version": 1
+}

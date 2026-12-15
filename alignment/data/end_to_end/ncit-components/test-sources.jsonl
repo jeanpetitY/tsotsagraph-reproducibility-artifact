@@ -1,0 +1,110 @@
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203158", "subject_kind": "component", "subject_label": "energy"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203159", "subject_kind": "component", "subject_label": "water"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203160", "subject_kind": "component", "subject_label": "protein"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203162", "subject_kind": "component", "subject_label": "lipids"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203164", "subject_kind": "component", "subject_label": "carbohydrates"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203165", "subject_kind": "component", "subject_label": "ash"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203169", "subject_kind": "component", "subject_label": "calcium"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203170", "subject_kind": "component", "subject_label": "magnesium"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203171", "subject_kind": "component", "subject_label": "iron"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203172", "subject_kind": "component", "subject_label": "phosphorus"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203173", "subject_kind": "component", "subject_label": "zinc"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203174", "subject_kind": "component", "subject_label": "copper"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203176", "subject_kind": "component", "subject_label": "manganese"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203177", "subject_kind": "component", "subject_label": "vitamin A"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203184", "subject_kind": "component", "subject_label": "vitamin D"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203185", "subject_kind": "component", "subject_label": "vitamin E"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203186", "subject_kind": "component", "subject_label": "vitamin K"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203188", "subject_kind": "component", "subject_label": "vitamin B 2"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203190", "subject_kind": "component", "subject_label": "vitamin B 6"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203200", "subject_kind": "component", "subject_label": "dietary fiber"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203613", "subject_kind": "component", "subject_label": "Beta-carotene"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203616", "subject_kind": "component", "subject_label": "Riboﬂavin"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203617", "subject_kind": "component", "subject_label": "Vitamin B6"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R203896", "subject_kind": "component", "subject_label": "Fibre"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204339", "subject_kind": "component", "subject_label": "tryptophan"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204342", "subject_kind": "component", "subject_label": "Leucine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204343", "subject_kind": "component", "subject_label": "Lysine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204348", "subject_kind": "component", "subject_label": "Glutamic acid"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204349", "subject_kind": "component", "subject_label": "Valine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204350", "subject_kind": "component", "subject_label": "Phenylalanine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204351", "subject_kind": "component", "subject_label": "Methionine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204352", "subject_kind": "component", "subject_label": "Aspartic acid"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204354", "subject_kind": "component", "subject_label": "Tyrosine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204356", "subject_kind": "component", "subject_label": "Alanine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204357", "subject_kind": "component", "subject_label": "Serine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R204358", "subject_kind": "component", "subject_label": "Glycine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R691541", "subject_kind": "component", "subject_label": "Zinc"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R693130", "subject_kind": "component", "subject_label": "Copper"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R693137", "subject_kind": "component", "subject_label": "Magnesium"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R693140", "subject_kind": "component", "subject_label": "Phytate"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R693143", "subject_kind": "component", "subject_label": "Iron"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R707906", "subject_kind": "component", "subject_label": "Moisture"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R707918", "subject_kind": "component", "subject_label": "Ash"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R707923", "subject_kind": "component", "subject_label": "Proteins"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R707938", "subject_kind": "component", "subject_label": "Lipids"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R707946", "subject_kind": "component", "subject_label": "Carbohydrates"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R708208", "subject_kind": "component", "subject_label": "Proteins"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R708708", "subject_kind": "component", "subject_label": "MFP_Protein"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R708712", "subject_kind": "component", "subject_label": "Energy"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R710081", "subject_kind": "component", "subject_label": "Fiber"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R710088", "subject_kind": "component", "subject_label": "Sucrose"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R710091", "subject_kind": "component", "subject_label": "Phytic_Acid"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R711393", "subject_kind": "component", "subject_label": "lipids"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713212", "subject_kind": "component", "subject_label": "Calcium"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713215", "subject_kind": "component", "subject_label": "Carbohydrates"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713221", "subject_kind": "component", "subject_label": "Energy"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713224", "subject_kind": "component", "subject_label": "Energy"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713231", "subject_kind": "component", "subject_label": "Iron"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713234", "subject_kind": "component", "subject_label": "Magnesium"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713237", "subject_kind": "component", "subject_label": "Manganese"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713247", "subject_kind": "component", "subject_label": "Omega-3 fatty acid"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713255", "subject_kind": "component", "subject_label": "Omega-6 fatty acid"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713258", "subject_kind": "component", "subject_label": "Phosphorus"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713279", "subject_kind": "component", "subject_label": "protein"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713290", "subject_kind": "component", "subject_label": "Riboflavin"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713316", "subject_kind": "component", "subject_label": "Thiamin"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713337", "subject_kind": "component", "subject_label": "Vitamin A"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713340", "subject_kind": "component", "subject_label": "Vitamin B-6"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713347", "subject_kind": "component", "subject_label": "Vitamin K"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713351", "subject_kind": "component", "subject_label": "Water"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R713356", "subject_kind": "component", "subject_label": "Zinc"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R714266", "subject_kind": "component", "subject_label": "Ash"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R715443", "subject_kind": "component", "subject_label": "Vitamin_A"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R715448", "subject_kind": "component", "subject_label": "Vitamin_D"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R715451", "subject_kind": "component", "subject_label": "Vitamin_E"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R715457", "subject_kind": "component", "subject_label": "Riboflavin"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R715465", "subject_kind": "component", "subject_label": "Vitamin_B6,"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R715467", "subject_kind": "component", "subject_label": "Folate"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R716986", "subject_kind": "component", "subject_label": "Protein"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R717119", "subject_kind": "component", "subject_label": "Thiamin"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R717489", "subject_kind": "component", "subject_label": "Phophorus"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R719391", "subject_kind": "component", "subject_label": "Ash"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R722404", "subject_kind": "component", "subject_label": "P"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R722449", "subject_kind": "component", "subject_label": "Mg"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R722452", "subject_kind": "component", "subject_label": "Ca"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R722455", "subject_kind": "component", "subject_label": "Ashes"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R722921", "subject_kind": "component", "subject_label": "Protein"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R722955", "subject_kind": "component", "subject_label": "Vitamin A"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R723767", "subject_kind": "component", "subject_label": "Ash"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R723776", "subject_kind": "component", "subject_label": "Na"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R723784", "subject_kind": "component", "subject_label": "Zn"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R723787", "subject_kind": "component", "subject_label": "Cu"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R723790", "subject_kind": "component", "subject_label": "Mn"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R725498", "subject_kind": "component", "subject_label": "Cysteine"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R726284", "subject_kind": "component", "subject_label": "Aspartic acid"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R728427", "subject_kind": "component", "subject_label": "Cr"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R728430", "subject_kind": "component", "subject_label": "Co"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R728435", "subject_kind": "component", "subject_label": "Li"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R728438", "subject_kind": "component", "subject_label": "Mn"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R728441", "subject_kind": "component", "subject_label": "Ni"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R728444", "subject_kind": "component", "subject_label": "V"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R729256", "subject_kind": "component", "subject_label": "Cobalt"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R729258", "subject_kind": "component", "subject_label": "Chromium"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R729263", "subject_kind": "component", "subject_label": "Molybdenum"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R729277", "subject_kind": "component", "subject_label": "Lithium"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R730262", "subject_kind": "component", "subject_label": "Ni"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R734517", "subject_kind": "component", "subject_label": "Carbohydrate"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R734526", "subject_kind": "component", "subject_label": "Phosphorus"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R735319", "subject_kind": "component", "subject_label": "Vitamin B6"}
+{"aliases": [], "cohort": "split_test", "subject_iri": "http://orkg.org/orkg/resource/R737269", "subject_kind": "component", "subject_label": "Fer"}

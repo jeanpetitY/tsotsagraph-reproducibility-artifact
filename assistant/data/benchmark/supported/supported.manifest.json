@@ -1,0 +1,37 @@
+{
+  "protocol": "fact-conditioned-independent-human-authoring-v1",
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "private_key": {
+    "path": "data/benchmark/supported-authoring/private-gold-key.jsonl",
+    "sha256": "ee046a6a2fd5603954ab90a2a404db8a87343de94133332e43aa8cdc478f336a"
+  },
+  "completed_packets": {
+    "author-a": {
+      "path": "data/benchmark/supported-authoring/completed/author-a.csv",
+      "sha256": "004c24523860bb328c93ae15321963d3225596e1e2eadeca876f435540f2691e"
+    },
+    "author-b": {
+      "path": "data/benchmark/supported-authoring/completed/author-b.csv",
+      "sha256": "c2f91e5858d1ff4e1a4400adf88425fe4df757439f1e3172ab213b4854be774c"
+    }
+  },
+  "benchmark": {
+    "path": "data/benchmark/supported/supported.test.jsonl",
+    "sha256": "16730fa48cd9caba306a00b3c77b2b2d69180cc1a4831ef925a05da73e275668",
+    "question_count": 100,
+    "category_counts": {
+      "food_composition": 20,
+      "geographic_provenance": 20,
+      "ingredient_relation": 20,
+      "nutrient_comparison": 20,
+      "nutrient_lookup": 20
+    }
+  }
+}

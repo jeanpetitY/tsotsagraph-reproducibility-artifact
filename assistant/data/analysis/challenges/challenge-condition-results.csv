@@ -1,0 +1,4 @@
+condition,label,clean_accuracy,noisy_accuracy,robustness_drop,noisy_coverage,appropriate_abstention_rate
+kg_query,KG query-only,0.97,0.53,0.44,0.56,1.0
+semantic_rag,Semantic RAG,0.72,0.7,0.02,0.96,0.96
+hybrid_kag,Hybrid KAG,0.99,0.8,0.19,0.86,1.0

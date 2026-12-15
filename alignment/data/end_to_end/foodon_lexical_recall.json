@@ -1,0 +1,35 @@
+{
+  "candidate_files": [
+    {
+      "path": "data/end_to_end/foodon_lexical_top10.jsonl",
+      "sha256": "75f46c21089acacc990bf2a64bf648d4a6c5161b3e58d3e1ac89ed3decf8b5b9"
+    }
+  ],
+  "control_subject_count": 35,
+  "gold_file": "data/gold/foodon/foodon_food_class_reviewed.csv",
+  "gold_sha256": "9b1b78154c0f8bfee2000748f3bd82a5dbdca16131645ffd5c056623577e6b7b",
+  "methods": {
+    "foodon_lexical_top10": {
+      "control_subject_count": 35,
+      "missed_subjects": [],
+      "mrr": 1.0,
+      "recall_at_1": 1.0,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0
+    },
+    "union": {
+      "control_subject_count": 35,
+      "missed_subjects": [],
+      "mrr": 1.0,
+      "recall_at_1": 1.0,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0
+    }
+  },
+  "ranks": [
+    1,
+    5,
+    10
+  ],
+  "schema_version": 1
+}

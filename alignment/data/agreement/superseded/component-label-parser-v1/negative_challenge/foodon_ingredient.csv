@@ -1,0 +1,4 @@
+item_id,task,subject_iri,subject_label,subject_kind,target_iri,target_label,annotator_status,annotator_relation,annotator_note
+b12d1f6735428ba5,FoodOn ingredients,http://orkg.org/orkg/resource/R1686332,bitter,ingredient,http://purl.obolibrary.org/obo/FOODON_03302713,bitters,,,
+a916ae85a11df3e8,FoodOn ingredients,http://orkg.org/orkg/resource/R1645314,sweet,ingredient,http://purl.obolibrary.org/obo/FOODON_03316428,sweets,,,
+9d59882ee60be168,FoodOn ingredients,http://orkg.org/orkg/resource/R1670471,spreadable,ingredient,http://purl.obolibrary.org/obo/FOODON_03309576,table spread,,,

@@ -1,0 +1,154 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "index": null,
+  "benchmark": {
+    "file": "benchmark.development.jsonl",
+    "sha256": "4b98220421a3fb9657780edce1996f4be682c1d1eff0253b9ee9f07c66e70307",
+    "question_count": 96
+  },
+  "model": {
+    "endpoint": "http://127.0.0.1:8765/v1/chat/completions",
+    "name": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 1024,
+    "workers": 4,
+    "thinking": false,
+    "embedding_device": "cpu",
+    "max_graph_evidence": 12,
+    "ablation": "no-semantic",
+    "system_prompt_sha256": "70f3753cfff15374b62027bd9a9981ada2fc993f546e9631c7261ab4456777d1"
+  },
+  "protocol": {
+    "condition": "hybrid_kag_ablation_no_semantic",
+    "ablation": "no-semantic",
+    "stages": [
+      "semantic_food_candidates",
+      "generated_graph_query",
+      "llm_verbalization"
+    ],
+    "top_k": 10,
+    "max_graph_evidence": 12,
+    "graph_evidence_selection": "first_n_in_deterministic_graph_order",
+    "semantic_retrieval_used": false,
+    "graph_evidence_exposed": true,
+    "provenance_exposed": true,
+    "gold_sparql_exposed_to_system": false,
+    "gold_metadata_used_only_for_scoring": true,
+    "system_prompt": "You verbalize a structured TSOTSAGraph query result without changing it.\nReturn one JSON object and no prose outside it, with these keys:\nanswer: always a JSON list of strings, or an empty list when abstaining;\nunit: a string or null;\nfood_iris: the supplied resolved food IRIs;\nanswer_entity_iris: the supplied answer entity IRIs;\nevidence_point_ids: identifiers of the supplied graph triples supporting the answer;\nabstained: a boolean;\nabstention_reason: a short string or null.\nCopy list answers exactly. For a numeric answer, put only its number as one string in answer and preserve the separate unit. Never add facts not present in the structured graph result. If the graph result abstains, abstain with the same reason."
+  },
+  "overall": {
+    "question_count": 96,
+    "answered_count": 95,
+    "coverage": 0.989583,
+    "answer_accuracy": 0.979167,
+    "conditional_answer_accuracy": 0.989474,
+    "macro_answer_precision": 0.984954,
+    "macro_answer_recall": 0.982292,
+    "macro_answer_f1": 0.983225,
+    "citation_coverage": 0.989583,
+    "citation_validity": 0.989583,
+    "retrieval_provenance_completeness": 0.947917,
+    "abstention_reasons": {
+      "no_graph_answer": 1
+    },
+    "kg_stage_accuracy": 0.979167,
+    "kg_stage_macro_f1": 0.983225
+  },
+  "by_category": {
+    "food_composition": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.95,
+      "conditional_answer_accuracy": 0.95,
+      "macro_answer_precision": 0.977778,
+      "macro_answer_recall": 0.965,
+      "macro_answer_f1": 0.969481,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.95,
+      "abstention_reasons": {},
+      "kg_stage_accuracy": 0.95,
+      "kg_stage_macro_f1": 0.969481
+    },
+    "geographic_provenance": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 1.0,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 1.0,
+      "macro_answer_recall": 1.0,
+      "macro_answer_f1": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.85,
+      "abstention_reasons": {},
+      "kg_stage_accuracy": 1.0,
+      "kg_stage_macro_f1": 1.0
+    },
+    "ingredient_relation": {
+      "question_count": 16,
+      "answered_count": 15,
+      "coverage": 0.9375,
+      "answer_accuracy": 0.9375,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 0.9375,
+      "macro_answer_recall": 0.9375,
+      "macro_answer_f1": 0.9375,
+      "citation_coverage": 0.9375,
+      "citation_validity": 0.9375,
+      "retrieval_provenance_completeness": 0.9375,
+      "abstention_reasons": {
+        "no_graph_answer": 1
+      },
+      "kg_stage_accuracy": 0.9375,
+      "kg_stage_macro_f1": 0.9375
+    },
+    "nutrient_comparison": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 1.0,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 1.0,
+      "macro_answer_recall": 1.0,
+      "macro_answer_f1": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 1.0,
+      "abstention_reasons": {},
+      "kg_stage_accuracy": 1.0,
+      "kg_stage_macro_f1": 1.0
+    },
+    "nutrient_lookup": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 1.0,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 1.0,
+      "macro_answer_recall": 1.0,
+      "macro_answer_f1": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 1.0,
+      "abstention_reasons": {},
+      "kg_stage_accuracy": 1.0,
+      "kg_stage_macro_f1": 1.0
+    }
+  },
+  "files": {
+    "predictions": "data/runs/hybrid-kag/ablations/no-semantic.development.predictions.jsonl",
+    "summary": "data/runs/hybrid-kag/ablations/no-semantic.development.summary.json",
+    "predictions_sha256": "ef796b3555e9815f21a486f2e92ea701429d9ed1eeb8d57529614f68da92ce44"
+  }
+}

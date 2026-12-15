@@ -1,0 +1,743 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns="http://knowledgeweb.semanticweb.org/heterogeneity/alignment"
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+
+<Alignment>
+<xml>yes</xml>
+<level>0</level>
+<type>??</type>
+<onto1>http://logmap-tests/oaei/source.owl</onto1>
+<onto2>http://logmap-tests/oaei/target.owl</onto2>
+<uri1>http://logmap-tests/oaei/source.owl</uri1>
+<uri2>http://logmap-tests/oaei/target.owl</uri2>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713255"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C2563"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR725498"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29609"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR691541"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C80210"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204356"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122091"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713347"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C943"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715451"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C942"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204350"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29601"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204348"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74739"/>
+		<measure rdf:datatype="xsd:float">0.61</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204357"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29613"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729277"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C189505"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203176"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68266"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203200"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68492"/>
+		<measure rdf:datatype="xsd:float">0.61</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715457"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C808"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713340"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1334"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713224"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C126942"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203185"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74906"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR734517"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C344"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203176"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C624"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR708712"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C48058"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713212"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64488"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR725498"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C172518"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713351"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C65147"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713247"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C493"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713337"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74895"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204357"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122149"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729258"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C370"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693143"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68256"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203186"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74907"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203613"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68305"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707906"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C206328"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713237"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68266"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707923"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C17021"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204343"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122134"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR737269"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C18406"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203185"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C942"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204349"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122160"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203159"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C90377"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204354"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122159"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715465"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74901"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715448"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C941"/>
+		<measure rdf:datatype="xsd:float">0.61</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203170"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64840"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713231"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74679"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203169"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C331"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204339"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C154739"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729277"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1318"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204352"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29608"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR711393"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74949"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729277"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C95186"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR719391"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C39320"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713234"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68264"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729256"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68247"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203184"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74905"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203158"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C126946"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713316"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68505"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR710081"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C49952"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204352"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122097"/>
+		<measure rdf:datatype="xsd:float">0.61</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713237"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C624"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR726284"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29608"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR722921"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C47946"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204358"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C524"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204350"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C81280"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204358"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122122"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713258"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C47934"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204351"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122238"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715451"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74906"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR713356"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C948"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707906"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C210204"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729263"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C666"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203173"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68295"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204343"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29171"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR726284"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122097"/>
+		<measure rdf:datatype="xsd:float">0.61</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR707938"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C616"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR715457"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C74898"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693130"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C391"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204349"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29604"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729263"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68272"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204342"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29599"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203613"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1016"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204354"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C915"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR734526"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C64857"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204356"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29605"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR693137"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29239"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204351"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29600"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203172"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C68277"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729256"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C210287"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204342"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C122133"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203171"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C598"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR729256"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C382"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204348"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C1115"/>
+		<measure rdf:datatype="xsd:float">0.61</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR203200"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C172469"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+<map>
+	<Cell>
+		<entity1 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/source/http%3A%2F%2Forkg.org%2Forkg%2Fresource%2FR204339"/>
+		<entity2 rdf:resource="https://w3id.org/tsotsa/experiment/alignment-proxy/target/http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C29603"/>
+		<measure rdf:datatype="xsd:float">0.51</measure>
+		<relation>=</relation>
+	</Cell>
+</map>
+</Alignment>
+</rdf:RDF>

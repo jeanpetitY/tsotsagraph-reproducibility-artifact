@@ -1,0 +1,25 @@
+{
+  "carried_decisions": 42,
+  "current_disagreements": 42,
+  "disagreements_file": "data/agreement/evaluation/disagreements.csv",
+  "disagreements_sha256": "ab7437307b93319c2453c25783f157359ca94625814707251c5b146c0f7a5469",
+  "identity_columns": [
+    "task",
+    "subject_iri",
+    "subject_label",
+    "stratum",
+    "first_target",
+    "second_target",
+    "first_relation",
+    "second_relation",
+    "disagreement_type"
+  ],
+  "method": "strict disagreement-identity carry-forward",
+  "output_file": "data/agreement/evaluation/adjudicated_disagreements.csv",
+  "output_sha256": "331ec9ff89ea2f4a197f5119b70c6db1727678f561c7d0cd8f3490c94b6d67e6",
+  "pending_decisions": 0,
+  "previous_adjudication_file": "data/agreement/superseded/pre-freeze-foodkg-ingredient-draft/evaluation/adjudicated_disagreements.csv",
+  "previous_adjudication_sha256": "12cfeb079c8a2733673b05262e0db26d3e0a856ebe6966b5e041770787c4c4b7",
+  "schema_version": 1,
+  "strict_identity_matches": 42
+}

@@ -1,0 +1,26 @@
+{
+  "reference_condition": "hybrid_kag",
+  "conditions": [
+    {
+      "id": "kg_query",
+      "label": "KG query-only",
+      "robustness_predictions": "data/runs/kg-query/robustness.predictions.jsonl",
+      "abstention_predictions": "data/runs/kg-query/abstention.predictions.jsonl",
+      "summary": "data/runs/kg-query/challenges.summary.json"
+    },
+    {
+      "id": "semantic_rag",
+      "label": "Semantic RAG",
+      "robustness_predictions": "data/runs/semantic-llm/robustness.predictions.jsonl",
+      "abstention_predictions": "data/runs/semantic-llm/abstention.predictions.jsonl",
+      "summary": "data/runs/semantic-llm/challenges.summary.json"
+    },
+    {
+      "id": "hybrid_kag",
+      "label": "Hybrid KAG",
+      "robustness_predictions": "data/runs/hybrid-kag/robustness.predictions.jsonl",
+      "abstention_predictions": "data/runs/hybrid-kag/abstention.predictions.jsonl",
+      "summary": "data/runs/hybrid-kag/challenges.summary.json"
+    }
+  ]
+}

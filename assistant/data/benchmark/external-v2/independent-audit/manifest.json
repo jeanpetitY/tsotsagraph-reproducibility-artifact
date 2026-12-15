@@ -1,0 +1,42 @@
+{
+  "protocol": "external-qa-independent-answerability-audit-v1",
+  "seed": 42,
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "source_annotations": {
+    "sha256": "9b62529cbaa8802c809f9bed7714567dc6deab4a3dbfbbe7f7600d522529865b",
+    "row_count": 237
+  },
+  "question_split": {
+    "sha256": "5ddd7e4f58c3cb4098acfd3732be0d328e8f908d4a2cd85483c84fff7eb846cd",
+    "row_count": 237
+  },
+  "selection": {
+    "all_positive_labels_included": true,
+    "requested_unsupported_count": 50,
+    "requested_ambiguous_count": 25,
+    "sample_count": 100,
+    "hidden_status_counts": {
+      "ambiguous": 25,
+      "answerable": 22,
+      "partially_answerable": 3,
+      "unsupported": 50
+    }
+  },
+  "outputs": {
+    "blind_form": {
+      "file": "external-qa-answerability-blind.csv",
+      "sha256": "e420146195e6131becf9eea73345c7173a7eb91cd2efa89c1481d0c8079cb8ce"
+    },
+    "guidelines": {
+      "file": "ANNOTATION_GUIDELINES.md",
+      "sha256": "39ce6a254bddc3bdf2cd0f7526f1d8befda46a6143197828e36926f43e57301a"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "experiment": "accepted-component-mapping-terminology-qa-ablation",
+  "inputs": {
+    "baseline": {
+      "path": "data/runs/external/kg-query/test.predictions.jsonl",
+      "sha256": "ff513bbe725345224de25d19a1fedf44f67172618d3678074a57e2c11e0f23fb"
+    },
+    "mapping_enabled": {
+      "path": "data/runs/external/kg-query-mappings/test.predictions.jsonl",
+      "sha256": "ff513bbe725345224de25d19a1fedf44f67172618d3678074a57e2c11e0f23fb"
+    },
+    "mapping_terms": [
+      {
+        "path": "../alignment/source/ncit/ncit_terms.jsonl",
+        "sha256": "6f4bfd69a110e2041bc1953c1e4a0d5d8654b4fab14adc869e594dc3a08446c6"
+      },
+      {
+        "path": "../alignment/source/chebi/chebi_terms.jsonl",
+        "sha256": "bc9838abd2a94f4650b53514745c90330fc244ad0040dfca235604d4260972c9"
+      },
+      {
+        "path": "../alignment/source/fdc/nutrients.csv",
+        "sha256": "20879071b3a996eb3190c8767030781011712d3d5f22f7655d9e1e58cff16c03"
+      }
+    ]
+  },
+  "question_count": 240,
+  "changed_prediction_count": 0,
+  "changed_prediction_ids": [],
+  "changed_full_row_count": 0,
+  "all_predictions_identical": true,
+  "all_rows_identical": true,
+  "interpretation": "The frozen external questions do not exercise terminology supplied through the accepted component mappings; no downstream mapping benefit is claimed."
+}

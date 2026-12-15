@@ -1,0 +1,1176 @@
+{
+  "schema_version": 1,
+  "release": "v2.1.0",
+  "description": "Machine-verifiable evidence registry for central claims in the anonymous WebConf manuscript.",
+  "claims": [
+    {
+      "id": "release-version",
+      "manuscript": "Abstract and Experimental Setup",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "select": ["version"],
+      "expected": "v2.1.0"
+    },
+    {
+      "id": "release-triples",
+      "manuscript": "Abstract; Table 3",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "select": ["statistics", "layers", "final_triples"],
+      "expected": 994965
+    },
+    {
+      "id": "source-triples",
+      "manuscript": "Table 3",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "select": ["statistics", "layers", "orkg_source_triples"],
+      "expected": 476099
+    },
+    {
+      "id": "generated-triples",
+      "manuscript": "Table 3",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "select": ["statistics", "layers", "generated_triples"],
+      "expected": 578698
+    },
+    {
+      "id": "primary-foods",
+      "manuscript": "Abstract; Sections 1 and 5.1",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "select": ["statistics", "final", "food_stats", "food_entities", "food_resources"],
+      "expected": 1834
+    },
+    {
+      "id": "wafct-foods",
+      "manuscript": "Abstract; Sections 1, 3.1, and 5.1",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "select": ["statistics", "normalization", "fao_west_africa_foods"],
+      "expected": 1026
+    },
+    {
+      "id": "foods-with-geography",
+      "manuscript": "Section 5.1",
+      "source": "download/releases/v2.1.0/manifest.json",
+      "select": ["statistics", "final", "food_stats", "food_entities", "source", "with_geographical_area"],
+      "expected": 1635
+    },
+    {
+      "id": "release-checksum",
+      "manuscript": "Reproducibility artifact",
+      "source": "download/releases/v2.1.0/tsotsa_food_kg_v2.1.0.ttl",
+      "kind": "file_sha256",
+      "expected": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8"
+    },
+    {
+      "id": "wafct-component-observations",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["neighbourhood_richness", "component_observation_links"],
+      "expected": 49787
+    },
+    {
+      "id": "wafct-ingredient-links",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["neighbourhood_richness", "ingredient_links"],
+      "expected": 3729
+    },
+    {
+      "id": "foodon-end-to-end-yield",
+      "manuscript": "Abstract; Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["end_to_end_sample_estimates", "foodon", "primary_alignment_yield"],
+      "expected": 0.865
+    },
+    {
+      "id": "foodkg-end-to-end-yield",
+      "manuscript": "Abstract; Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["end_to_end_sample_estimates", "foodkg", "primary_alignment_yield"],
+      "expected": 0.37
+    },
+    {
+      "id": "shacl-conforms",
+      "manuscript": "Abstract; Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "select": ["dimensions", "shacl", "conforms"],
+      "expected": true
+    },
+    {
+      "id": "quality-issue-count",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "select": ["issue_count"],
+      "expected": 0
+    },
+    {
+      "id": "factual-audit-correct",
+      "manuscript": "Abstract; Table 3",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "select": ["adjudicated", "correct"],
+      "expected": 189
+    },
+    {
+      "id": "factual-audit-total",
+      "manuscript": "Abstract; Table 3",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "select": ["adjudicated", "total"],
+      "expected": 200
+    },
+    {
+      "id": "factual-audit-correctness",
+      "manuscript": "Abstract; Section 5.2",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "select": ["adjudicated", "correctness"],
+      "expected": 0.945
+    },
+    {
+      "id": "factual-audit-fao-correct",
+      "manuscript": "Section 5.2",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "select": ["adjudicated_by_stratum", "fao", "correct"],
+      "expected": 100
+    },
+    {
+      "id": "factual-audit-scholarly-correct",
+      "manuscript": "Section 5.2",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "select": ["adjudicated_by_stratum", "scholarly", "correct"],
+      "expected": 89
+    },
+    {
+      "id": "factual-audit-ac1",
+      "manuscript": "Table 3; Section 5.2",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "select": ["agreement", "gwet_ac1"],
+      "expected": 0.893475
+    },
+    {
+      "id": "factual-audit-known-errors",
+      "manuscript": "Section 5.2; Limitations",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "select": ["known_errors", "count"],
+      "expected": 11
+    },
+    {
+      "id": "factual-audit-release-remains-immutable",
+      "manuscript": "Limitations",
+      "source": "quality_evaluation/data/v2.1.0/factual-audit/evaluation/factual-audit-report.json",
+      "select": ["known_errors", "immutable_release_modified"],
+      "expected": false
+    },
+    {
+      "id": "source-numeric-value-unit-pairs",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "select": ["capabilities", "numeric_value_unit_pairs", "source"],
+      "expected": 6516
+    },
+    {
+      "id": "release-numeric-value-unit-pairs",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "select": ["capabilities", "numeric_value_unit_pairs", "release"],
+      "expected": 64214
+    },
+    {
+      "id": "release-reviewed-links",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "select": ["capabilities", "reviewed_external_link_assertions", "release"],
+      "expected": 2164
+    },
+    {
+      "id": "ncit-blind-audit-agreements",
+      "manuscript": "Abstract; Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/evaluation/agreement.json",
+      "select": ["agreement", "agreed_pairs"],
+      "expected": 127
+    },
+    {
+      "id": "ncit-blind-audit-pairs",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/evaluation/agreement.json",
+      "select": ["pair_count"],
+      "expected": 134
+    },
+    {
+      "id": "ncit-blind-audit-kappa",
+      "manuscript": "Abstract; Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/evaluation/agreement.json",
+      "select": ["agreement", "cohen_kappa"],
+      "expected": 0.8633847946402563
+    },
+    {
+      "id": "ncit-context-f1",
+      "manuscript": "Abstract; Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["systems", {"find": {"system": "proposed-context"}}, "f1"],
+      "expected": 0.8095238095238095
+    },
+    {
+      "id": "ncit-label-only-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["systems", {"find": {"system": "qwen-label-only-control"}}, "f1"],
+      "expected": 0.6538461538461539
+    },
+    {
+      "id": "ncit-equal-call-no-rdf-f1",
+      "manuscript": "Abstract; Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/complete-vocabulary-no-graph-equal-call-test-evaluation.json",
+      "select": ["f1"],
+      "expected": 0.6794
+    },
+    {
+      "id": "ncit-equal-call-context-corrections",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/complete-vocabulary-equal-call-control-comparison.json",
+      "select": ["paired_on_gold_positive_sources", "context_corrections"],
+      "expected": 14
+    },
+    {
+      "id": "ncit-equal-call-context-regressions",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/complete-vocabulary-equal-call-control-comparison.json",
+      "select": ["paired_on_gold_positive_sources", "context_regressions"],
+      "expected": 0
+    },
+    {
+      "id": "ncit-equal-call-context-p-value",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/complete-vocabulary-equal-call-control-comparison.json",
+      "select": ["paired_on_gold_positive_sources", "mcnemar_exact_two_sided_p"],
+      "expected": 0.0001220703125
+    },
+    {
+      "id": "ncit-ontoaligner-sbert-f1",
+      "manuscript": "Abstract; Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["systems", {"find": {"system": "ontoaligner-sbert"}}, "f1"],
+      "expected": 0.5953488372093023
+    },
+    {
+      "id": "ncit-context-label-corrections",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["paired_against_proposed_on_gold_positive_sources", {"find": {"baseline": "qwen-label-only-control"}}, "proposed_corrections"],
+      "expected": 17
+    },
+    {
+      "id": "ncit-context-label-regressions",
+      "manuscript": "Abstract; Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["paired_against_proposed_on_gold_positive_sources", {"find": {"baseline": "qwen-label-only-control"}}, "proposed_regressions"],
+      "expected": 0
+    },
+    {
+      "id": "ncit-context-label-p-value",
+      "manuscript": "Abstract; Section 5.3",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["paired_against_proposed_on_gold_positive_sources", {"find": {"baseline": "qwen-label-only-control"}}, "mcnemar_exact_two_sided_p"],
+      "expected": 0.0000152587890625
+    },
+    {
+      "id": "derived-qa-test-size",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["protocol", "question_count"],
+      "expected": 384
+    },
+    {
+      "id": "derived-qa-hybrid-accuracy",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "hybrid_kag", "accuracy"],
+      "expected": 0.992188
+    },
+    {
+      "id": "derived-qa-kg-accuracy",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "kg_query_only", "accuracy"],
+      "expected": 0.966146
+    },
+    {
+      "id": "derived-qa-rag-accuracy",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "semantic_rag", "accuracy"],
+      "expected": 0.705729
+    },
+    {
+      "id": "external-qa-test-size",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["protocol", "question_count"],
+      "expected": 237
+    },
+    {
+      "id": "mapping-qa-ablation-size",
+      "manuscript": "Section 5.4; Limitations",
+      "source": "assistant/data/analysis/external-mapping-ablation.json",
+      "select": ["question_count"],
+      "expected": 240
+    },
+    {
+      "id": "mapping-qa-ablation-changes",
+      "manuscript": "Section 5.4; Limitations",
+      "source": "assistant/data/analysis/external-mapping-ablation.json",
+      "select": ["changed_prediction_count"],
+      "expected": 0
+    },
+    {
+      "id": "mapping-qa-ablation-identical",
+      "manuscript": "Section 5.4; Limitations",
+      "source": "assistant/data/analysis/external-mapping-ablation.json",
+      "select": ["all_predictions_identical"],
+      "expected": true
+    },
+    {
+      "id": "external-qa-kg-supported-f1",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "kg_query_only", "supported_macro_f1", "value"],
+      "expected": 0.56
+    },
+    {
+      "id": "external-qa-hybrid-supported-f1",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "hybrid_kag", "supported_macro_f1", "value"],
+      "expected": 0.56
+    },
+    {
+      "id": "external-qa-rag-exact",
+      "manuscript": "Abstract; Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "semantic_rag", "supported_answer_exact_accuracy", "value"],
+      "expected": 0.12
+    },
+    {
+      "id": "external-qa-kg-behavior",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "kg_query_only", "behavior_accuracy", "value"],
+      "expected": 0.818565
+    },
+    {
+      "id": "external-qa-always-abstain-behavior",
+      "manuscript": "Table 5; Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "always_abstain", "behavior_accuracy", "value"],
+      "expected": 0.776371
+    },
+    {
+      "id": "external-qa-kg-abstention",
+      "manuscript": "Abstract; Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "kg_query_only", "grounded_abstention_accuracy", "value"],
+      "expected": 0.967391
+    },
+    {
+      "id": "qa-known-error-contamination",
+      "manuscript": "Section 5.2; Limitations",
+      "source": "assistant/data/analysis/quality-overlap/qa-known-errors-overlap.json",
+      "select": ["qa_gold_contaminated"],
+      "expected": false
+    },
+    {
+      "id": "source-contribution-count",
+      "manuscript": "Section 3.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "select": ["source_contributions", "contribution_count"],
+      "expected": 16
+    },
+    {
+      "id": "source-contribution-food-links",
+      "manuscript": "Section 3.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "select": ["source_contributions", "contribution_food_link_count"],
+      "expected": 1675
+    },
+    {
+      "id": "source-scope-cameroon-contributions",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "select": ["groups", "cameroon_scholarly", "contribution_count"],
+      "expected": 12
+    },
+    {
+      "id": "source-scope-cameroon-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "select": ["groups", "cameroon_scholarly", "food_link_count"],
+      "expected": 1352
+    },
+    {
+      "id": "source-scope-tanzania-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "select": ["groups", "tanzania_table", "food_link_count"],
+      "expected": 83
+    },
+    {
+      "id": "source-scope-historical-west-africa-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "select": ["groups", "historical_west_africa_table", "food_link_count"],
+      "expected": 238
+    },
+    {
+      "id": "source-scope-mali-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "select": ["groups", "mali_scholarly", "food_link_count"],
+      "expected": 1
+    },
+    {
+      "id": "source-scope-other-links",
+      "manuscript": "Section 5.1",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-scope-summary.json",
+      "select": ["groups", "other_scholarly", "food_link_count"],
+      "expected": 1
+    },
+    {
+      "id": "wafct-common-name-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["descriptive_coverage", "common_name", "coverage"],
+      "expected": 1.0
+    },
+    {
+      "id": "wafct-component-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["descriptive_coverage", "food_component", "coverage"],
+      "expected": 1.0
+    },
+    {
+      "id": "wafct-ingredient-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["descriptive_coverage", "ingredient", "coverage"],
+      "expected": 0.9990253411306043
+    },
+    {
+      "id": "wafct-geographic-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["descriptive_coverage", "geographical_area", "coverage"],
+      "expected": 0.9990253411306043
+    },
+    {
+      "id": "wafct-scientific-name-coverage",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["descriptive_coverage", "scientific_name", "coverage"],
+      "expected": 0.8216374269005848
+    },
+    {
+      "id": "wafct-unique-ingredients",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["neighbourhood_richness", "unique_ingredient_resources"],
+      "expected": 661
+    },
+    {
+      "id": "wafct-historical-foodon-links",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["historical_mapping_lower_bounds", "foodon", "accepted_subject_count"],
+      "expected": 35
+    },
+    {
+      "id": "wafct-historical-foodkg-links",
+      "manuscript": "Table 2",
+      "source": "alignment/data/evaluation/rq1/rq1-coverage-report.json",
+      "select": ["historical_mapping_lower_bounds", "foodkg", "accepted_subject_count"],
+      "expected": 5
+    },
+    {
+      "id": "release-object-properties",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "select": ["capabilities", "declared_object_properties", "release"],
+      "expected": 26
+    },
+    {
+      "id": "release-datatype-properties",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "select": ["capabilities", "declared_datatype_properties", "release"],
+      "expected": 14
+    },
+    {
+      "id": "release-named-individuals",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "select": ["capabilities", "declared_named_individuals", "release"],
+      "expected": 59834
+    },
+    {
+      "id": "release-provenance-subjects",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/source-release/source-release-audit.json",
+      "select": ["capabilities", "standard_provenance_subjects", "release"],
+      "expected": 72130
+    },
+    {
+      "id": "release-labeled-resources",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "select": ["dimensions", "labels", "resources_with_label"],
+      "expected": 78213
+    },
+    {
+      "id": "release-label-population",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "select": ["dimensions", "labels", "resource_count"],
+      "expected": 78214
+    },
+    {
+      "id": "release-disjointness-conflicts",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "select": ["dimensions", "disjointness", "explicit_conflict_count"],
+      "expected": 0
+    },
+    {
+      "id": "release-primary-food-provenance",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "select": ["dimensions", "provenance", "direct_entity_provenance", "food", "coverage"],
+      "expected": 1.0
+    },
+    {
+      "id": "release-component-provenance",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "select": ["dimensions", "provenance", "direct_entity_provenance", "food_component", "coverage"],
+      "expected": 0.997278
+    },
+    {
+      "id": "release-ingredient-provenance",
+      "manuscript": "Table 3",
+      "source": "quality_evaluation/data/v2.1.0/linked/quality-report.json",
+      "select": ["dimensions", "provenance", "direct_entity_provenance", "food_ingredient", "coverage"],
+      "expected": 0.97898
+    },
+    {
+      "id": "candidate-foodon-food-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "FoodOn foods"}}, "methods", {"find": {"name": "lexical"}}, "metrics", "f1"],
+      "expected": 0.9963
+    },
+    {
+      "id": "candidate-foodon-ingredient-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "FoodOn ingredients"}}, "methods", {"find": {"name": "lexical"}}, "metrics", "f1"],
+      "expected": 0.9971
+    },
+    {
+      "id": "candidate-foodkg-food-lexical-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "FoodKG foods"}}, "methods", {"find": {"name": "lexical"}}, "metrics", "f1"],
+      "expected": 0.9333
+    },
+    {
+      "id": "candidate-foodkg-ingredient-lexical-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "FoodKG ingredients"}}, "methods", {"find": {"name": "lexical"}}, "metrics", "f1"],
+      "expected": 0.7809
+    },
+    {
+      "id": "candidate-foodkg-ingredient-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "FoodKG ingredients"}}, "methods", {"find": {"name": "llm-qwen3-8b"}}, "metrics", "f1"],
+      "expected": 0.9983
+    },
+    {
+      "id": "candidate-fdc-lexical-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "FDC components"}}, "methods", {"find": {"name": "lexical"}}, "metrics", "f1"],
+      "expected": 0.9393
+    },
+    {
+      "id": "candidate-fdc-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "FDC components"}}, "methods", {"find": {"name": "llm-qwen3-8b"}}, "metrics", "f1"],
+      "expected": 0.9959
+    },
+    {
+      "id": "candidate-chebi-lexical-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "ChEBI components"}}, "methods", {"find": {"name": "lexical"}}, "metrics", "f1"],
+      "expected": 0.6735
+    },
+    {
+      "id": "candidate-chebi-e5-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "ChEBI components"}}, "methods", {"find": {"name": "embedding"}}, "metrics", "f1"],
+      "expected": 0.8325
+    },
+    {
+      "id": "candidate-chebi-label-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "ChEBI components"}}, "methods", {"find": {"name": "llm-qwen3-8b"}}, "metrics", "f1"],
+      "expected": 0.8763
+    },
+    {
+      "id": "candidate-chebi-context-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "ChEBI components"}}, "methods", {"find": {"name": "llm-context-qwen3-8b"}}, "metrics", "f1"],
+      "expected": 0.8821
+    },
+    {
+      "id": "candidate-ncit-label-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "NCIT components"}}, "methods", {"find": {"name": "llm-qwen3-8b"}}, "metrics", "f1"],
+      "expected": 0.6631
+    },
+    {
+      "id": "candidate-ncit-context-qwen-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "NCIT components"}}, "methods", {"find": {"name": "llm-context-qwen3-8b"}}, "metrics", "f1"],
+      "expected": 0.8187
+    },
+    {
+      "id": "candidate-ncit-label-gpt-f1",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "NCIT components"}}, "methods", {"find": {"name": "llm-gpt-4o-mini"}}, "metrics", "f1"],
+      "expected": 0.6243
+    },
+    {
+      "id": "candidate-ncit-context-gpt-f1",
+      "manuscript": "Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "NCIT components"}}, "methods", {"find": {"name": "llm-context-gpt-4o-mini"}}, "metrics", "f1"],
+      "expected": 0.8432
+    },
+    {
+      "id": "candidate-ncit-no-graph-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "NCIT components"}}, "methods", {"find": {"name": "ablation-no-graph-context"}}, "metrics", "f1"],
+      "expected": 0.6809
+    },
+    {
+      "id": "candidate-ncit-source-only-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "NCIT components"}}, "methods", {"find": {"name": "ablation-source-only"}}, "metrics", "f1"],
+      "expected": 0.6911
+    },
+    {
+      "id": "candidate-ncit-no-hierarchy-f1",
+      "manuscript": "Figure 2; Section 5.3",
+      "source": "alignment/data/evaluation/benchmark/benchmark.json",
+      "select": ["tasks", {"find": {"name": "NCIT components"}}, "methods", {"find": {"name": "ablation-no-hierarchy"}}, "metrics", "f1"],
+      "expected": 0.7396
+    },
+    {
+      "id": "ncit-bertmaplt-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["systems", {"find": {"system": "bertmaplt"}}, "f1"],
+      "expected": 0.348314606741573
+    },
+    {
+      "id": "ncit-logmap-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["systems", {"find": {"system": "logmap"}}, "f1"],
+      "expected": 0.34444444444444444
+    },
+    {
+      "id": "ncit-olala-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["systems", {"find": {"system": "olala-qwen3"}}, "f1"],
+      "expected": 0.5116279069767442
+    },
+    {
+      "id": "ncit-ontoaligner-fuzzy-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["systems", {"find": {"system": "ontoaligner-fuzzy"}}, "f1"],
+      "expected": 0.46511627906976744
+    },
+    {
+      "id": "ncit-ontoaligner-tfidf-f1",
+      "manuscript": "Table 4",
+      "source": "alignment/data/end_to_end/ncit-components/output-audit/final-results-with-label-control/results.json",
+      "select": ["systems", {"find": {"system": "ontoaligner-tfidf"}}, "f1"],
+      "expected": 0.4465116279069767
+    },
+    {
+      "id": "derived-qa-llm-accuracy",
+      "manuscript": "Table 5; Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "llm_only", "accuracy"],
+      "expected": 0.122396
+    },
+    {
+      "id": "derived-qa-hybrid-macro-f1",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "hybrid_kag", "macro_f1"],
+      "expected": 0.994683
+    },
+    {
+      "id": "derived-qa-hybrid-coverage",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "hybrid_kag", "coverage"],
+      "expected": 0.994792
+    },
+    {
+      "id": "derived-qa-hybrid-provenance",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "hybrid_kag", "provenance_completeness"],
+      "expected": 0.992188
+    },
+    {
+      "id": "derived-qa-llm-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "llm_only", "evidence_coverage"],
+      "expected": 0.0
+    },
+    {
+      "id": "derived-qa-rag-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "semantic_rag", "evidence_coverage"],
+      "expected": 0.986979
+    },
+    {
+      "id": "derived-qa-kg-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "kg_query_only", "evidence_coverage"],
+      "expected": 0.96875
+    },
+    {
+      "id": "derived-qa-hybrid-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "hybrid_kag", "evidence_coverage"],
+      "expected": 0.994792
+    },
+    {
+      "id": "derived-qa-hybrid-vs-kg-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["pairwise_comparisons", {"find": {"comparator": "kg_query_only"}}, "holm_adjusted_p_value"],
+      "expected": 0.01904296875
+    },
+    {
+      "id": "derived-qa-no-semantic-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "no_semantic", "accuracy"],
+      "expected": 0.963542
+    },
+    {
+      "id": "derived-qa-no-evidence-citation",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "no_evidence", "citation_coverage"],
+      "expected": 0.0
+    },
+    {
+      "id": "derived-qa-no-evidence-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "no_evidence", "accuracy"],
+      "expected": 0.994792
+    },
+    {
+      "id": "derived-qa-no-evidence-discordant",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["pairwise_comparisons", {"find": {"comparator": "no_evidence"}}, "discordant_pairs"],
+      "expected": 1
+    },
+    {
+      "id": "derived-qa-no-evidence-adjusted-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["pairwise_comparisons", {"find": {"comparator": "no_evidence"}}, "holm_adjusted_p_value"],
+      "expected": 1.0
+    },
+    {
+      "id": "derived-qa-no-provenance-score",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "no_provenance", "provenance_completeness"],
+      "expected": 0.0
+    },
+    {
+      "id": "derived-qa-no-provenance-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["conditions", "no_provenance", "accuracy"],
+      "expected": 0.994792
+    },
+    {
+      "id": "derived-qa-no-provenance-discordant",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/final-test/qa-results-analysis.json",
+      "select": ["pairwise_comparisons", {"find": {"comparator": "no_provenance"}}, "discordant_pairs"],
+      "expected": 1
+    },
+    {
+      "id": "external-qa-kg-macro-status",
+      "manuscript": "Table 5; Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "kg_query_only", "macro_status_behavior_accuracy"],
+      "expected": 0.567605
+    },
+    {
+      "id": "external-qa-hybrid-behavior",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "hybrid_kag", "behavior_accuracy", "value"],
+      "expected": 0.683544
+    },
+    {
+      "id": "external-qa-hybrid-abstention",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "hybrid_kag", "grounded_abstention_accuracy", "value"],
+      "expected": 0.798913
+    },
+    {
+      "id": "external-qa-rag-behavior",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "semantic_rag", "behavior_accuracy", "value"],
+      "expected": 0.324895
+    },
+    {
+      "id": "external-qa-rag-abstention",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["conditions", "semantic_rag", "grounded_abstention_accuracy", "value"],
+      "expected": 0.315217
+    },
+    {
+      "id": "external-qa-hybrid-vs-rag-exact-p",
+      "manuscript": "Abstract; Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["pairwise_comparisons", {"find": {"comparator": "semantic_rag"}}, "metrics", "supported_exact", "holm_adjusted_p_value"],
+      "expected": 0.001953125
+    },
+    {
+      "id": "external-qa-hybrid-vs-kg-behavior-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/external-v2-test/external-qa-analysis.json",
+      "select": ["pairwise_comparisons", {"find": {"comparator": "kg_query_only"}}, "metrics", "behavior", "holm_adjusted_p_value"],
+      "expected": 1.2223608791828156e-08
+    },
+    {
+      "id": "robustness-kg-clean",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "select": ["conditions", "kg_query", "clean_accuracy"],
+      "expected": 0.97
+    },
+    {
+      "id": "robustness-kg-noisy",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "select": ["conditions", "kg_query", "noisy_accuracy"],
+      "expected": 0.53
+    },
+    {
+      "id": "robustness-rag-noisy",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "select": ["conditions", "semantic_rag", "noisy_accuracy"],
+      "expected": 0.7
+    },
+    {
+      "id": "robustness-hybrid-clean",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "select": ["conditions", "hybrid_kag", "clean_accuracy"],
+      "expected": 0.99
+    },
+    {
+      "id": "robustness-hybrid-noisy",
+      "manuscript": "Section 5.5",
+      "source": "assistant/data/analysis/challenges/challenge-analysis.json",
+      "select": ["conditions", "hybrid_kag", "noisy_accuracy"],
+      "expected": 0.8
+    },
+    {
+      "id": "external-audit-count",
+      "manuscript": "Sections 4.4 and 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "select": ["evaluated_count"],
+      "expected": 100
+    },
+    {
+      "id": "external-audit-four-class-agreement",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "select": ["multiclass", "observed_agreement"],
+      "expected": 0.91
+    },
+    {
+      "id": "external-audit-four-class-kappa",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "select": ["multiclass", "cohen_kappa"],
+      "expected": 0.8624063598838099
+    },
+    {
+      "id": "external-audit-four-class-ac1",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "select": ["multiclass", "gwet_ac1"],
+      "expected": 0.8849570719444385
+    },
+    {
+      "id": "external-audit-support-agreement",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "select": ["supported_vs_other", "observed_agreement"],
+      "expected": 0.95
+    },
+    {
+      "id": "external-audit-support-kappa",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "select": ["supported_vs_other", "cohen_kappa"],
+      "expected": 0.8749999999999999
+    },
+    {
+      "id": "external-audit-supported-count",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "select": ["supported_vs_other", "by_reference_status", "supported", "count"],
+      "expected": 25
+    },
+    {
+      "id": "external-audit-supported-confirmed",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "select": ["supported_vs_other", "by_reference_status", "supported", "agreement_count"],
+      "expected": 25
+    },
+    {
+      "id": "external-audit-poststratified-four-class-agreement",
+      "manuscript": "Reproducibility artifact",
+      "source": "assistant/data/benchmark/external-v2/independent-audit/agreement.json",
+      "select": ["poststratified", "multiclass_exact", "observed_agreement"],
+      "expected": 0.9039662447257384
+    },
+    {
+      "id": "supported-human-question-count",
+      "manuscript": "Sections 4.4 and 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["protocol", "question_count"],
+      "expected": 100
+    },
+    {
+      "id": "supported-human-llm-accuracy",
+      "manuscript": "Abstract; Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "llm_only", "accuracy"],
+      "expected": 0.07
+    },
+    {
+      "id": "supported-human-llm-f1",
+      "manuscript": "Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "llm_only", "macro_f1"],
+      "expected": 0.107546
+    },
+    {
+      "id": "supported-human-rag-accuracy",
+      "manuscript": "Abstract; Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "semantic_rag", "accuracy"],
+      "expected": 0.64
+    },
+    {
+      "id": "supported-human-rag-accuracy-ci",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "semantic_rag", "accuracy_ci95"],
+      "expected": [0.54, 0.73]
+    },
+    {
+      "id": "supported-human-rag-f1",
+      "manuscript": "Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "semantic_rag", "macro_f1"],
+      "expected": 0.749788
+    },
+    {
+      "id": "supported-human-rag-coverage",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "semantic_rag", "coverage"],
+      "expected": 0.94
+    },
+    {
+      "id": "supported-human-rag-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "semantic_rag", "evidence_coverage"],
+      "expected": 0.99
+    },
+    {
+      "id": "supported-human-kg-accuracy",
+      "manuscript": "Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "kg_query_only", "accuracy"],
+      "expected": 0.47
+    },
+    {
+      "id": "supported-human-kg-provenance",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "kg_query_only", "provenance_completeness"],
+      "expected": 0.45
+    },
+    {
+      "id": "supported-human-llm-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "llm_only", "evidence_coverage"],
+      "expected": 0.0
+    },
+    {
+      "id": "supported-human-kg-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "kg_query_only", "evidence_coverage"],
+      "expected": 0.47
+    },
+    {
+      "id": "supported-human-hybrid-accuracy",
+      "manuscript": "Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "hybrid_kag", "accuracy"],
+      "expected": 0.48
+    },
+    {
+      "id": "supported-human-hybrid-f1",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "hybrid_kag", "macro_f1"],
+      "expected": 0.489583
+    },
+    {
+      "id": "supported-human-hybrid-coverage",
+      "manuscript": "Abstract; Section 5.4; Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "hybrid_kag", "coverage"],
+      "expected": 0.49
+    },
+    {
+      "id": "supported-human-hybrid-evidence",
+      "manuscript": "Table 5",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "hybrid_kag", "evidence_coverage"],
+      "expected": 0.49
+    },
+    {
+      "id": "supported-human-no-semantic-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "no_semantic", "accuracy"],
+      "expected": 0.47
+    },
+    {
+      "id": "supported-human-no-evidence-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "no_evidence", "accuracy"],
+      "expected": 0.49
+    },
+    {
+      "id": "supported-human-no-evidence-citation",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "no_evidence", "citation_coverage"],
+      "expected": 0.0
+    },
+    {
+      "id": "supported-human-no-provenance-accuracy",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "no_provenance", "accuracy"],
+      "expected": 0.48
+    },
+    {
+      "id": "supported-human-no-provenance-score",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/qa-results-analysis.json",
+      "select": ["conditions", "no_provenance", "provenance_completeness"],
+      "expected": 0.0
+    },
+    {
+      "id": "supported-human-h1-difference",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "select": ["comparisons", {"find": {"hypothesis": "H1"}}, "accuracy_difference"],
+      "expected": -0.16
+    },
+    {
+      "id": "supported-human-h1-adjusted-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "select": ["comparisons", {"find": {"hypothesis": "H1"}}, "holm_adjusted_p_value"],
+      "expected": 0.03904094556492055
+    },
+    {
+      "id": "supported-human-h2-difference",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "select": ["comparisons", {"find": {"hypothesis": "H2"}}, "accuracy_difference"],
+      "expected": 0.4
+    },
+    {
+      "id": "supported-human-h2-adjusted-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "select": ["comparisons", {"find": {"hypothesis": "H2"}}, "holm_adjusted_p_value"],
+      "expected": 4.541497844456899e-09
+    },
+    {
+      "id": "supported-human-h3-difference",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "select": ["comparisons", {"find": {"hypothesis": "H3"}}, "accuracy_difference"],
+      "expected": 0.01
+    },
+    {
+      "id": "supported-human-h3-adjusted-p",
+      "manuscript": "Section 5.4",
+      "source": "assistant/data/analysis/supported-human-test/confirmatory-comparisons.json",
+      "select": ["comparisons", {"find": {"hypothesis": "H3"}}, "holm_adjusted_p_value"],
+      "expected": 1.0
+    }
+  ]
+}

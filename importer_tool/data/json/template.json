@@ -1,0 +1,119 @@
+[
+    {
+        "template_name": "Food and contribution template",
+        "template_info": {
+            "classes": ["C77010", "C77009","Contribution", "C133000"],
+            "properties": [
+                {
+                    "id": "P62073",
+                    "label": "food component"
+                },
+                {
+                    "id": "P6003",
+                    "label": "has ingredient"
+                },
+                {
+                    "id": "P20080",
+                    "label": "sample"
+                },
+                {
+                    "id": "P142024",
+                    "label": "common name"
+                },
+                {
+                    "id": "P142020",
+                    "label": "local name"
+                },
+                {
+                    "id": "P62002",
+                    "label": "food group"
+                },
+                {
+                    "id": "P135009",
+                    "label": "geographical area"
+                },
+                {
+                    "id": "P142023",
+                    "label": "scientific name"
+                }
+            ]
+        },
+        "sub_templates": [
+            {
+                "template_name": "Food component template",
+                "template_info": {
+                    "classes": ["C34009"],
+                    "properties": [
+                        {
+                            "id": "P62093",
+                            "label": "food component name "
+                        },
+                        {
+                            "id": "P5086",
+                            "label": "value"
+                        }
+                    ]
+                }
+            },
+            {
+                "template_name": "Food group template",
+                "template_info": {
+                    "classes": ["C34000"],
+                    "properties": [
+                        {
+                            "id": "P142024",
+                            "label": "common name"
+                        }
+                    ]
+                }
+            },
+            {
+                "template_name": "Food ingredient template",
+                "template_info": {
+                    "classes": ["C77007"],
+                    "properties": [
+                        {
+                            "id": "P142024",
+                            "label": "common name"
+                        }
+                    ]
+                }
+            },
+            {
+                "template_name": "Geographical area template",
+                "template_info": {
+                    "classes": ["C86012"],
+                    "properties": [
+                        {
+                            "id": "P142024",
+                            "label": "common name"
+                        }
+                    ]
+                }
+            },
+            {
+                "template_name": "Scientific name template",
+                "template_info": {
+                    "classes": ["C86010"],
+                    "properties": [
+                        {
+                            "id": "P142024",
+                            "label": "common name"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "dataset_info": {
+            "dataset_resource": {
+                "id": "R1696184",
+                "label": "FAO west africa"
+            },
+            "dataset_class": "C14025",
+            "dataset_name": "FAO",
+            "has_contribution": "P183197"
+        }
+    }
+]

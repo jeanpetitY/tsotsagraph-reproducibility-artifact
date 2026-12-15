@@ -1,0 +1,55 @@
+{
+  "agreement": {
+    "agreed_pairs": 127,
+    "annotator_a_accepted": 35,
+    "annotator_b_accepted": 34,
+    "cohen_kappa": 0.8633847946402563,
+    "confidence_intervals_95": {
+      "cohen_kappa": [
+        0.7522063854207103,
+        0.9482036913561463
+      ],
+      "observed_agreement": [
+        0.90625,
+        0.9797297297297297
+      ]
+    },
+    "observed_agreement": 0.9477611940298507
+  },
+  "bootstrap_samples": 10000,
+  "bootstrap_unit": "source resource",
+  "disagreement_count": 7,
+  "disagreements": {
+    "path": "data/end_to_end/ncit-components/output-audit/evaluation/disagreements.csv",
+    "sha256": "9338a8b3600446cc380f18e1d01f00e15887589cc7c9e5c514135e3aad03d3e7",
+    "size_bytes": 2225
+  },
+  "pair_count": 134,
+  "provenance": {
+    "annotator_a": {
+      "path": "data/end_to_end/ncit-components/output-audit/novel-output-review-annotator-a.csv",
+      "sha256": "c89d000ec9e30f83dec49bb1f3edbc89ef84accf2b370f34de2e07f222c2838d",
+      "size_bytes": 33128
+    },
+    "annotator_b": {
+      "path": "data/end_to_end/ncit-components/output-audit/novel-output-review-annotator-b.csv",
+      "sha256": "5c42588a2bb284ef3f1fdfcfdaccf53643af21b2c6af20a2e54c99a7e37df175",
+      "size_bytes": 24944
+    },
+    "manifest": {
+      "path": "data/end_to_end/ncit-components/output-audit/manifest.json",
+      "sha256": "7d8fa7bfcd7b946fb57bad861bb8655c9122fd3a5277e51177dee7e22c1f3c2a",
+      "size_bytes": 4024
+    },
+    "pool": {
+      "path": "data/end_to_end/ncit-components/output-audit/novel-output-pool.jsonl",
+      "sha256": "7c7a3087b29eb316618b0d17562042af68b8b930ad4824f72f48fbe5d4d1f2c8",
+      "size_bytes": 109304
+    }
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "source_count": 61,
+  "study": "method-blind incremental matcher-output audit",
+  "unit": "source-target pair"
+}

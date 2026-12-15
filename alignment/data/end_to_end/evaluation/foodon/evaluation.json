@@ -1,0 +1,159 @@
+{
+  "agreement": {
+    "binary_cohen_kappa": 0.6723613386379593,
+    "binary_gwet_ac1": 0.9112576064908724,
+    "binary_match_agreement": 0.93,
+    "confidence_intervals_95": {
+      "binary_cohen_kappa": [
+        0.496063,
+        0.819425
+      ],
+      "binary_gwet_ac1": [
+        0.858398,
+        0.955361
+      ],
+      "binary_match_agreement": [
+        0.895,
+        0.965
+      ],
+      "exact_target_agreement": [
+        0.64,
+        0.77
+      ],
+      "outcome_agreement": [
+        0.87,
+        0.95
+      ],
+      "relation_agreement_on_same_target": [
+        1.0,
+        1.0
+      ],
+      "relation_cohen_kappa_on_same_target": null
+    },
+    "exact_target_agreement": 0.705,
+    "first_match_prevalence": 0.845,
+    "outcome_agreement": 0.91,
+    "relation_agreement_on_same_target": 1.0,
+    "relation_cohen_kappa_on_same_target": null,
+    "second_match_prevalence": 0.915
+  },
+  "annotator_a_outcomes": {
+    "accepted_candidate": 156,
+    "missing_candidate": 13,
+    "no_suitable_target": 31
+  },
+  "annotator_b_outcomes": {
+    "accepted_candidate": 173,
+    "missing_candidate": 10,
+    "no_suitable_target": 17
+  },
+  "bootstrap_samples": 10000,
+  "candidate_pair_count": 3831,
+  "disagreement_count": 59,
+  "final": {
+    "accepted_candidate_count": 160,
+    "accepted_link_count": 173,
+    "accepted_link_yield": 0.865,
+    "associative_link_count": 0,
+    "candidate_pair_yield": 0.041764552336204644,
+    "candidate_union_coverage": 0.9248554913294798,
+    "confidence_intervals_95": {
+      "accepted_link_yield": [
+        0.815,
+        0.91
+      ],
+      "candidate_union_coverage": [
+        0.883721,
+        0.961749
+      ],
+      "dense_mrr": [
+        0.378669,
+        0.492906
+      ],
+      "dense_recall_at_1": [
+        0.217877,
+        0.351963
+      ],
+      "dense_recall_at_10": [
+        0.783133,
+        0.891429
+      ],
+      "dense_recall_at_5": [
+        0.557471,
+        0.701754
+      ],
+      "lexical_mrr": [
+        0.098126,
+        0.185396
+      ],
+      "lexical_recall_at_1": [
+        0.046784,
+        0.130178
+      ],
+      "lexical_recall_at_10": [
+        0.212644,
+        0.345029
+      ],
+      "lexical_recall_at_5": [
+        0.14881,
+        0.270115
+      ],
+      "primary_alignment_yield": [
+        0.815,
+        0.91
+      ]
+    },
+    "method_overlap": {
+      "both": 33,
+      "dense_only": 112,
+      "lexical_only": 15,
+      "neither": 13
+    },
+    "methods": {
+      "dense": {
+        "mrr": 0.4347830076153776,
+        "recall_at_1": 0.2832369942196532,
+        "recall_at_10": 0.838150289017341,
+        "recall_at_5": 0.630057803468208,
+        "retrieved_final_targets": 145
+      },
+      "lexical": {
+        "mrr": 0.13937517203413158,
+        "recall_at_1": 0.08670520231213873,
+        "recall_at_10": 0.2774566473988439,
+        "recall_at_5": 0.20809248554913296,
+        "retrieved_final_targets": 48
+      }
+    },
+    "missing_candidate_count": 13,
+    "no_suitable_target_count": 27,
+    "primary_alignment_link_count": 173,
+    "primary_alignment_yield": 0.865,
+    "relation_counts": {
+      "rdf:type": 173
+    },
+    "source_count": 200
+  },
+  "provenance": {
+    "adjudication": {
+      "path": "data/end_to_end/evaluation/foodon/adjudication.csv",
+      "sha256": "beb8bf20cd96c5d98ec144881da224a532190e218e74f1b0ccb18dbc83fb3b4d"
+    },
+    "annotator_a": {
+      "path": "data/end_to_end/review/foodon/foodon_blind_review_annotator_a.csv",
+      "sha256": "00514a8013eeb89261ebe9f586c61bcbcd281d5e58a85147898250691369a403"
+    },
+    "annotator_b": {
+      "path": "data/end_to_end/review/foodon/foodon_blind_review_annotator_b.csv",
+      "sha256": "7393a17262830be478d542f161cbd1a30ed3308ccd15f67af2c6b2bcd78fb7f7"
+    },
+    "candidate_union": {
+      "path": "data/end_to_end/review/foodon/foodon_candidate_union.jsonl",
+      "sha256": "4785cb3ae1bb812ff765005a9b61c03931def90fa2a3571eedd92d4be86ba843"
+    }
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "source_count": 200,
+  "target": "foodon"
+}

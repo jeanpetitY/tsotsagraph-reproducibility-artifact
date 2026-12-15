@@ -1,0 +1,23 @@
+[project]
+name = "tsotsa-quality-evaluation"
+version = "0.1.0"
+description = "Reproducible intrinsic quality evaluation for immutable TSOTSAGraph releases"
+readme = "README.md"
+authors = [
+    { name = "Anonymous contributor", email = "anonymous@example.invalid" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pyshacl>=0.30,<1",
+    "rdflib>=7.6,<8",
+]
+
+[project.scripts]
+tsotsa-quality-evaluation = "tsotsa_quality_evaluation.cli:main"
+tsotsa-snapshot-diff = "tsotsa_quality_evaluation.snapshot_cli:main"
+tsotsa-factual-audit = "tsotsa_quality_evaluation.audit_cli:main"
+tsotsa-source-release-audit = "tsotsa_quality_evaluation.source_release_cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.1,<0.12.0"]
+build-backend = "uv_build"

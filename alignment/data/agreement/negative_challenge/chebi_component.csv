@@ -1,0 +1,11 @@
+item_id,task,subject_iri,subject_label,subject_kind,target_iri,target_label,annotator_status,annotator_relation,annotator_note
+43e947e2ace25987,ChEBI components,http://orkg.org/orkg/resource/R707918,Ash,component,http://purl.obolibrary.org/obo/CHEBI_29763,arsanediyl group,,,
+fb5b105d4417414b,ChEBI components,http://orkg.org/orkg/resource/R707918,Ash,component,http://purl.obolibrary.org/obo/CHEBI_29764,arsanylidene group,,,
+77ea896a9bae37fc,ChEBI components,http://orkg.org/orkg/resource/R707918,Ash,component,http://purl.obolibrary.org/obo/CHEBI_33104,hydridoarsenic(2.) (triplet),,,
+adc1281f61b26780,ChEBI components,http://orkg.org/orkg/resource/R714266,Ash,component,http://purl.obolibrary.org/obo/CHEBI_29763,arsanediyl group,,,
+52a1c1a9394049b9,ChEBI components,http://orkg.org/orkg/resource/R714266,Ash,component,http://purl.obolibrary.org/obo/CHEBI_29764,arsanylidene group,,,
+c6b9d290922a4aff,ChEBI components,http://orkg.org/orkg/resource/R714266,Ash,component,http://purl.obolibrary.org/obo/CHEBI_33104,hydridoarsenic(2.) (triplet),,,
+9bc3147f88927e68,ChEBI components,http://orkg.org/orkg/resource/R203165,ash,component,http://purl.obolibrary.org/obo/CHEBI_29763,arsanediyl group,,,
+ca1f635251593759,ChEBI components,http://orkg.org/orkg/resource/R203165,ash,component,http://purl.obolibrary.org/obo/CHEBI_29764,arsanylidene group,,,
+16df23afb71662f8,ChEBI components,http://orkg.org/orkg/resource/R203165,ash,component,http://purl.obolibrary.org/obo/CHEBI_33104,hydridoarsenic(2.) (triplet),,,
+dbcb6bfc6d4e8c32,ChEBI components,http://orkg.org/orkg/resource/R735212,ß-carotene,component,http://purl.obolibrary.org/obo/CHEBI_23042,carotene,,,

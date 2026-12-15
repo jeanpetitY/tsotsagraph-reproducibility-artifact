@@ -1,0 +1,109 @@
+{
+  "ambiguity_definition": {
+    "default_interpretation": "exact lexical tie",
+    "feature": "top-two frozen lexical candidate score margin",
+    "requires_at_least_two_candidates": true,
+    "threshold": 0.0,
+    "uses_gold": false
+  },
+  "bootstrap_samples": 10000,
+  "interaction": {
+    "accuracy_delta_difference": 0.0,
+    "confidence_interval_95": {
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  },
+  "partition": "test",
+  "provenance": {
+    "baseline": {
+      "path": "data/context/foodon_ingredient_llm_qwen3_8b.jsonl",
+      "sha256": "6375e382a943614929db9b32cc171b6ea81dba61a4e9cafecd898fabafd215ed",
+      "size_bytes": 423912
+    },
+    "candidates": {
+      "path": "data/candidates/foodon_ingredient_class_candidates.jsonl",
+      "sha256": "b3f995f41adf5f8277fc44382c576ce3884b7a0aebabee838acd14d2777ac553",
+      "size_bytes": 182790
+    },
+    "gold": {
+      "path": "data/gold/foodon/foodon_ingredient_class_reviewed.csv",
+      "sha256": "e2f06329f6a4bc8082517107e4d9b0dad3da7543f8a3e10692aff46074bc5704",
+      "size_bytes": 107667
+    },
+    "method": {
+      "path": "data/context/foodon_ingredient_llm_context_qwen3_8b_test.jsonl",
+      "sha256": "2d7dc01c77131c12ccef4846d264d1652c1e775d4e5aae7f25ca6d7666cb6288",
+      "size_bytes": 724597
+    },
+    "split": {
+      "path": "data/splits/foodon_ingredient_split.json",
+      "sha256": "e3efbfc31047d3accfb4a91d9e4339e37b4d745a8468c96dc3dcd5a5583ec99c",
+      "size_bytes": 28930
+    }
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "strata": {
+    "ambiguous": {
+      "accuracy_delta": 0.0,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "baseline": {
+        "accuracy": 1.0,
+        "coverage": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "mcnemar_exact_p": 1.0,
+      "method": {
+        "accuracy": 1.0,
+        "coverage": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "subject_count": 1,
+      "transitions": {
+        "correction": 0,
+        "regression": 0,
+        "stable_correct": 1,
+        "stable_error": 0
+      }
+    },
+    "non_ambiguous": {
+      "accuracy_delta": 0.0,
+      "accuracy_delta_ci_95": {
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "baseline": {
+        "accuracy": 0.9942857142857143,
+        "coverage": 1.0,
+        "f1": 0.9971,
+        "precision": 0.9943,
+        "recall": 1.0
+      },
+      "mcnemar_exact_p": 1.0,
+      "method": {
+        "accuracy": 0.9942857142857143,
+        "coverage": 1.0,
+        "f1": 0.9971,
+        "precision": 0.9943,
+        "recall": 1.0
+      },
+      "subject_count": 525,
+      "transitions": {
+        "correction": 0,
+        "regression": 0,
+        "stable_correct": 522,
+        "stable_error": 3
+      }
+    }
+  },
+  "subject_count": 526,
+  "task": "foodon-ingredient"
+}

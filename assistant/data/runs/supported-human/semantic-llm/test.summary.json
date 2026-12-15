@@ -1,0 +1,158 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "index": {
+    "url": "http://127.0.0.1:6333",
+    "collection": "tsotsa-food-kg-v2-1-0",
+    "status": "green",
+    "points_count": 10610,
+    "indexed_vectors_count": 11387,
+    "dimension": 1024,
+    "release": "v2.1.0"
+  },
+  "benchmark": {
+    "file": "supported.test.jsonl",
+    "sha256": "16730fa48cd9caba306a00b3c77b2b2d69180cc1a4831ef925a05da73e275668",
+    "question_count": 100
+  },
+  "model": {
+    "endpoint": "http://127.0.0.1:8765/v1/chat/completions",
+    "name": "${ANONYMOUS_HOME}/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 1024,
+    "workers": 4,
+    "thinking": false,
+    "embedding_device": "cpu",
+    "system_prompt_sha256": "50fbb335685c813cc4eb53268f89a3e162ebfef754d67434e1d20ff63435008a"
+  },
+  "protocol": {
+    "condition": "semantic_retrieval_plus_llm",
+    "prediction_input": [
+      "natural_language_question",
+      "qdrant_evidence"
+    ],
+    "top_k": 10,
+    "gold_sparql_exposed_to_system": false,
+    "gold_metadata_used_only_for_scoring": true,
+    "system_prompt": "You answer food and nutrition questions using only the supplied TSOTSAGraph evidence.\nReturn one JSON object and no prose outside it, with these keys:\nanswer: always a JSON list of strings, or an empty list when abstaining;\nunit: a string or null;\nfood_iris: a list of food IRIs used;\nanswer_entity_iris: a list containing only the entity IRI or IRIs selected as the answer;\nevidence_point_ids: a list of evidence point identifiers used;\nabstained: a boolean;\nabstention_reason: a short string or null.\nFirst resolve the exact food named in the question from food_label, rdf_label, and aliases. Treat similarly named foods with another food_iri as distractors. You may combine chunks only when they have the same food_iri. For component or ingredient questions, copy only the requested names into answer; never include their values or units and never join the list into one string. For a numeric nutrient lookup, put only the numeric value as one string in answer and put its unit in unit. For comparison questions, put only the winning food name in answer and only its IRI in answer_entity_iris. Preserve names and units exactly as stated in the evidence. If the exact requested evidence is insufficient, abstain instead of guessing."
+  },
+  "overall": {
+    "question_count": 100,
+    "answered_count": 94,
+    "coverage": 0.94,
+    "answer_accuracy": 0.64,
+    "conditional_answer_accuracy": 0.680851,
+    "macro_answer_precision": 0.771427,
+    "macro_answer_recall": 0.764684,
+    "macro_answer_f1": 0.749788,
+    "citation_coverage": 0.99,
+    "citation_validity": 0.99,
+    "retrieval_provenance_completeness": 0.47,
+    "generation_error_count": 1,
+    "abstention_reasons": {
+      "Insufficient evidence to compare zinc content between the two foods.": 1,
+      "Insufficient evidence to determine the energy (kJ) difference between the two foods.": 1,
+      "Insufficient evidence to determine the higher vitamin E level per 100 g.": 1,
+      "Insufficient evidence to determine which food has more available carbohydrate per 100 g.": 1,
+      "The evidence does not provide the total saturated fatty acids content for either food.": 1,
+      "generation_error": 1
+    }
+  },
+  "by_category": {
+    "food_composition": {
+      "question_count": 20,
+      "answered_count": 19,
+      "coverage": 0.95,
+      "answer_accuracy": 0.2,
+      "conditional_answer_accuracy": 0.210526,
+      "macro_answer_precision": 0.727968,
+      "macro_answer_recall": 0.523418,
+      "macro_answer_f1": 0.570607,
+      "citation_coverage": 0.95,
+      "citation_validity": 0.95,
+      "retrieval_provenance_completeness": 0.15,
+      "generation_error_count": 1,
+      "abstention_reasons": {
+        "generation_error": 1
+      }
+    },
+    "geographic_provenance": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.6,
+      "conditional_answer_accuracy": 0.6,
+      "macro_answer_precision": 0.729167,
+      "macro_answer_recall": 0.9,
+      "macro_answer_f1": 0.778333,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.9,
+      "generation_error_count": 0,
+      "abstention_reasons": {}
+    },
+    "ingredient_relation": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 1.0,
+      "conditional_answer_accuracy": 1.0,
+      "macro_answer_precision": 1.0,
+      "macro_answer_recall": 1.0,
+      "macro_answer_f1": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.95,
+      "generation_error_count": 0,
+      "abstention_reasons": {}
+    },
+    "nutrient_comparison": {
+      "question_count": 20,
+      "answered_count": 15,
+      "coverage": 0.75,
+      "answer_accuracy": 0.55,
+      "conditional_answer_accuracy": 0.733333,
+      "macro_answer_precision": 0.55,
+      "macro_answer_recall": 0.55,
+      "macro_answer_f1": 0.55,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.25,
+      "generation_error_count": 0,
+      "abstention_reasons": {
+        "Insufficient evidence to compare zinc content between the two foods.": 1,
+        "Insufficient evidence to determine the energy (kJ) difference between the two foods.": 1,
+        "Insufficient evidence to determine the higher vitamin E level per 100 g.": 1,
+        "Insufficient evidence to determine which food has more available carbohydrate per 100 g.": 1,
+        "The evidence does not provide the total saturated fatty acids content for either food.": 1
+      }
+    },
+    "nutrient_lookup": {
+      "question_count": 20,
+      "answered_count": 20,
+      "coverage": 1.0,
+      "answer_accuracy": 0.85,
+      "conditional_answer_accuracy": 0.85,
+      "macro_answer_precision": 0.85,
+      "macro_answer_recall": 0.85,
+      "macro_answer_f1": 0.85,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "retrieval_provenance_completeness": 0.1,
+      "generation_error_count": 0,
+      "abstention_reasons": {}
+    }
+  },
+  "files": {
+    "predictions": "data/runs/supported-human/semantic-llm/test.predictions.jsonl",
+    "summary": "data/runs/supported-human/semantic-llm/test.summary.json",
+    "predictions_sha256": "ca6eeca21d92428085fc50d95123a23f5a08451083ca2a2c05ac3183000657bc"
+  }
+}

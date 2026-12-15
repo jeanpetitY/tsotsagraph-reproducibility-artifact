@@ -1,0 +1,1606 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tsotsa: <https://tsotsa.org/vocab/> .
+@prefix tsotsa-align: <https://tsotsa.org/alignment/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tsotsa-align:R203159-CHEBI_15377 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203159>,
+        <http://purl.obolibrary.org/obo/CHEBI_15377> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203160-CHEBI_36080 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203160>,
+        <http://purl.obolibrary.org/obo/CHEBI_36080> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203162-CHEBI_18059 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203162>,
+        <http://purl.obolibrary.org/obo/CHEBI_18059> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203164-CHEBI_16646 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203164>,
+        <http://purl.obolibrary.org/obo/CHEBI_16646> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203167-CHEBI_26708 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203167>,
+        <http://purl.obolibrary.org/obo/CHEBI_26708> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203168-CHEBI_26216 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203168>,
+        <http://purl.obolibrary.org/obo/CHEBI_26216> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203169-CHEBI_22984 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203169>,
+        <http://purl.obolibrary.org/obo/CHEBI_22984> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203170-CHEBI_25107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203170>,
+        <http://purl.obolibrary.org/obo/CHEBI_25107> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203171-CHEBI_18248 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203171>,
+        <http://purl.obolibrary.org/obo/CHEBI_18248> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203172-CHEBI_28659 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203172>,
+        <http://purl.obolibrary.org/obo/CHEBI_28659> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203173-CHEBI_27363 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203173>,
+        <http://purl.obolibrary.org/obo/CHEBI_27363> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203174-CHEBI_28694 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203174>,
+        <http://purl.obolibrary.org/obo/CHEBI_28694> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203176-CHEBI_18291 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203176>,
+        <http://purl.obolibrary.org/obo/CHEBI_18291> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203177-CHEBI_12777 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203177>,
+        <http://purl.obolibrary.org/obo/CHEBI_12777> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203178-CHEBI_50211 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203178>,
+        <http://purl.obolibrary.org/obo/CHEBI_50211> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203184-CHEBI_27300 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203184>,
+        <http://purl.obolibrary.org/obo/CHEBI_27300> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203185-CHEBI_33234 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203185>,
+        <http://purl.obolibrary.org/obo/CHEBI_33234> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203186-CHEBI_28384 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203186>,
+        <http://purl.obolibrary.org/obo/CHEBI_28384> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203188-CHEBI_176838 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203188>,
+        <http://purl.obolibrary.org/obo/CHEBI_176838> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203190-CHEBI_27306 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203190>,
+        <http://purl.obolibrary.org/obo/CHEBI_27306> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203194-CHEBI_176783 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203194>,
+        <http://purl.obolibrary.org/obo/CHEBI_176783> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203197-CHEBI_16113 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203197>,
+        <http://purl.obolibrary.org/obo/CHEBI_16113> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203611-CHEBI_27568 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203611>,
+        <http://purl.obolibrary.org/obo/CHEBI_27568> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203613-CHEBI_17579 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203613>,
+        <http://purl.obolibrary.org/obo/CHEBI_17579> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203615-CHEBI_26948 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203615>,
+        <http://purl.obolibrary.org/obo/CHEBI_26948> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203616-CHEBI_17015 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203616>,
+        <http://purl.obolibrary.org/obo/CHEBI_17015> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203617-CHEBI_27306 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203617>,
+        <http://purl.obolibrary.org/obo/CHEBI_27306> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R203619-CHEBI_176843 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R203619>,
+        <http://purl.obolibrary.org/obo/CHEBI_176843> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204339-CHEBI_27897 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204339>,
+        <http://purl.obolibrary.org/obo/CHEBI_27897> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204340-CHEBI_26986 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204340>,
+        <http://purl.obolibrary.org/obo/CHEBI_26986> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204341-CHEBI_24898 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204341>,
+        <http://purl.obolibrary.org/obo/CHEBI_24898> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204342-CHEBI_25017 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204342>,
+        <http://purl.obolibrary.org/obo/CHEBI_25017> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204343-CHEBI_25094 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204343>,
+        <http://purl.obolibrary.org/obo/CHEBI_25094> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204344-CHEBI_17376 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204344>,
+        <http://purl.obolibrary.org/obo/CHEBI_17376> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204345-CHEBI_27570 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204345>,
+        <http://purl.obolibrary.org/obo/CHEBI_27570> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204346-CHEBI_26271 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204346>,
+        <http://purl.obolibrary.org/obo/CHEBI_26271> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204348-CHEBI_18237 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204348>,
+        <http://purl.obolibrary.org/obo/CHEBI_18237> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204349-CHEBI_27266 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204349>,
+        <http://purl.obolibrary.org/obo/CHEBI_27266> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204350-CHEBI_28044 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204350>,
+        <http://purl.obolibrary.org/obo/CHEBI_28044> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204351-CHEBI_16811 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204351>,
+        <http://purl.obolibrary.org/obo/CHEBI_16811> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204352-CHEBI_22660 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204352>,
+        <http://purl.obolibrary.org/obo/CHEBI_22660> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204354-CHEBI_18186 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204354>,
+        <http://purl.obolibrary.org/obo/CHEBI_18186> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204355-CHEBI_29016 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204355>,
+        <http://purl.obolibrary.org/obo/CHEBI_29016> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204356-CHEBI_16449 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204356>,
+        <http://purl.obolibrary.org/obo/CHEBI_16449> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204357-CHEBI_17822 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204357>,
+        <http://purl.obolibrary.org/obo/CHEBI_17822> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R204358-CHEBI_15428 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R204358>,
+        <http://purl.obolibrary.org/obo/CHEBI_15428> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R691541-CHEBI_27363 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R691541>,
+        <http://purl.obolibrary.org/obo/CHEBI_27363> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693130-CHEBI_28694 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693130>,
+        <http://purl.obolibrary.org/obo/CHEBI_28694> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693137-CHEBI_25107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693137>,
+        <http://purl.obolibrary.org/obo/CHEBI_25107> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693140-CHEBI_17401 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693140>,
+        <http://purl.obolibrary.org/obo/CHEBI_17401> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R693143-CHEBI_18248 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R693143>,
+        <http://purl.obolibrary.org/obo/CHEBI_18248> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707923-CHEBI_36080 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707923>,
+        <http://purl.obolibrary.org/obo/CHEBI_36080> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707938-CHEBI_18059 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707938>,
+        <http://purl.obolibrary.org/obo/CHEBI_18059> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R707946-CHEBI_16646 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R707946>,
+        <http://purl.obolibrary.org/obo/CHEBI_16646> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R708208-CHEBI_36080 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R708208>,
+        <http://purl.obolibrary.org/obo/CHEBI_36080> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710075-CHEBI_16113 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710075>,
+        <http://purl.obolibrary.org/obo/CHEBI_16113> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710088-CHEBI_17992 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710088>,
+        <http://purl.obolibrary.org/obo/CHEBI_17992> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R710091-CHEBI_17401 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Phytic acid is the established name for myo-inositol hexakisphosphate." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R710091>,
+        <http://purl.obolibrary.org/obo/CHEBI_17401> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R711393-CHEBI_18059 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R711393>,
+        <http://purl.obolibrary.org/obo/CHEBI_18059> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713212-CHEBI_22984 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713212>,
+        <http://purl.obolibrary.org/obo/CHEBI_22984> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713215-CHEBI_16646 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713215>,
+        <http://purl.obolibrary.org/obo/CHEBI_16646> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713218-CHEBI_16113 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713218>,
+        <http://purl.obolibrary.org/obo/CHEBI_16113> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713231-CHEBI_18248 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713231>,
+        <http://purl.obolibrary.org/obo/CHEBI_18248> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713234-CHEBI_25107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713234>,
+        <http://purl.obolibrary.org/obo/CHEBI_25107> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713237-CHEBI_18291 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713237>,
+        <http://purl.obolibrary.org/obo/CHEBI_18291> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713240-CHEBI_15940 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713240>,
+        <http://purl.obolibrary.org/obo/CHEBI_15940> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713247-CHEBI_25681 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713247>,
+        <http://purl.obolibrary.org/obo/CHEBI_25681> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713255-CHEBI_36009 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713255>,
+        <http://purl.obolibrary.org/obo/CHEBI_36009> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713258-CHEBI_28659 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713258>,
+        <http://purl.obolibrary.org/obo/CHEBI_28659> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713267-CHEBI_26216 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713267>,
+        <http://purl.obolibrary.org/obo/CHEBI_26216> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713279-CHEBI_36080 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713279>,
+        <http://purl.obolibrary.org/obo/CHEBI_36080> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713290-CHEBI_17015 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713290>,
+        <http://purl.obolibrary.org/obo/CHEBI_17015> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713297-CHEBI_27568 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713297>,
+        <http://purl.obolibrary.org/obo/CHEBI_27568> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713306-CHEBI_26708 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713306>,
+        <http://purl.obolibrary.org/obo/CHEBI_26708> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713316-CHEBI_18385 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713316>,
+        <http://purl.obolibrary.org/obo/CHEBI_18385> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713337-CHEBI_12777 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713337>,
+        <http://purl.obolibrary.org/obo/CHEBI_12777> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713340-CHEBI_27306 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713340>,
+        <http://purl.obolibrary.org/obo/CHEBI_27306> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713343-CHEBI_176783 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713343>,
+        <http://purl.obolibrary.org/obo/CHEBI_176783> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713347-CHEBI_28384 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713347>,
+        <http://purl.obolibrary.org/obo/CHEBI_28384> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713351-CHEBI_15377 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713351>,
+        <http://purl.obolibrary.org/obo/CHEBI_15377> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R713356-CHEBI_27363 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R713356>,
+        <http://purl.obolibrary.org/obo/CHEBI_27363> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715443-CHEBI_12777 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715443>,
+        <http://purl.obolibrary.org/obo/CHEBI_12777> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715448-CHEBI_27300 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715448>,
+        <http://purl.obolibrary.org/obo/CHEBI_27300> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715451-CHEBI_33234 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715451>,
+        <http://purl.obolibrary.org/obo/CHEBI_33234> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715454-CHEBI_176783 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715454>,
+        <http://purl.obolibrary.org/obo/CHEBI_176783> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715457-CHEBI_17015 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715457>,
+        <http://purl.obolibrary.org/obo/CHEBI_17015> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715462-CHEBI_15940 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715462>,
+        <http://purl.obolibrary.org/obo/CHEBI_15940> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715465-CHEBI_27306 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715465>,
+        <http://purl.obolibrary.org/obo/CHEBI_27306> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715467-CHEBI_67011 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "Generic folates class selected during semantic review." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715467>,
+        <http://purl.obolibrary.org/obo/CHEBI_67011> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715469-CHEBI_176843 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715469>,
+        <http://purl.obolibrary.org/obo/CHEBI_176843> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R715471-CHEBI_7916 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    skos:note "The generic TSOTSA component is typed with the general ChEBI pantothenic-acid class." ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R715471>,
+        <http://purl.obolibrary.org/obo/CHEBI_7916> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R716986-CHEBI_36080 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R716986>,
+        <http://purl.obolibrary.org/obo/CHEBI_36080> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717119-CHEBI_18385 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717119>,
+        <http://purl.obolibrary.org/obo/CHEBI_18385> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717489-CHEBI_28659 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717489>,
+        <http://purl.obolibrary.org/obo/CHEBI_28659> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R717513-CHEBI_26216 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R717513>,
+        <http://purl.obolibrary.org/obo/CHEBI_26216> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722404-CHEBI_28659 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722404>,
+        <http://purl.obolibrary.org/obo/CHEBI_28659> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722408-CHEBI_26216 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722408>,
+        <http://purl.obolibrary.org/obo/CHEBI_26216> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722449-CHEBI_25107 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722449>,
+        <http://purl.obolibrary.org/obo/CHEBI_25107> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722452-CHEBI_22984 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722452>,
+        <http://purl.obolibrary.org/obo/CHEBI_22984> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722921-CHEBI_36080 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722921>,
+        <http://purl.obolibrary.org/obo/CHEBI_36080> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R722955-CHEBI_12777 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R722955>,
+        <http://purl.obolibrary.org/obo/CHEBI_12777> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723144-CHEBI_28659 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723144>,
+        <http://purl.obolibrary.org/obo/CHEBI_28659> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723776-CHEBI_26708 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723776>,
+        <http://purl.obolibrary.org/obo/CHEBI_26708> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723781-CHEBI_18248 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723781>,
+        <http://purl.obolibrary.org/obo/CHEBI_18248> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723784-CHEBI_27363 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723784>,
+        <http://purl.obolibrary.org/obo/CHEBI_27363> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723787-CHEBI_28694 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723787>,
+        <http://purl.obolibrary.org/obo/CHEBI_28694> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R723790-CHEBI_18291 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R723790>,
+        <http://purl.obolibrary.org/obo/CHEBI_18291> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R724278-CHEBI_28659 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R724278>,
+        <http://purl.obolibrary.org/obo/CHEBI_28659> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R725498-CHEBI_15356 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R725498>,
+        <http://purl.obolibrary.org/obo/CHEBI_15356> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R725762-CHEBI_28838 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R725762>,
+        <http://purl.obolibrary.org/obo/CHEBI_28838> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R726284-CHEBI_22660 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R726284>,
+        <http://purl.obolibrary.org/obo/CHEBI_22660> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728427-CHEBI_28073 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728427>,
+        <http://purl.obolibrary.org/obo/CHEBI_28073> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728430-CHEBI_27638 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728430>,
+        <http://purl.obolibrary.org/obo/CHEBI_27638> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728435-CHEBI_30145 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728435>,
+        <http://purl.obolibrary.org/obo/CHEBI_30145> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728438-CHEBI_18291 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728438>,
+        <http://purl.obolibrary.org/obo/CHEBI_18291> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728441-CHEBI_28112 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728441>,
+        <http://purl.obolibrary.org/obo/CHEBI_28112> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728444-CHEBI_27698 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728444>,
+        <http://purl.obolibrary.org/obo/CHEBI_27698> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R728471-CHEBI_28685 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R728471>,
+        <http://purl.obolibrary.org/obo/CHEBI_28685> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729256-CHEBI_27638 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729256>,
+        <http://purl.obolibrary.org/obo/CHEBI_27638> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729258-CHEBI_28073 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729258>,
+        <http://purl.obolibrary.org/obo/CHEBI_28073> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729263-CHEBI_28685 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729263>,
+        <http://purl.obolibrary.org/obo/CHEBI_28685> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729277-CHEBI_30145 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729277>,
+        <http://purl.obolibrary.org/obo/CHEBI_30145> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729287-CHEBI_28112 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729287>,
+        <http://purl.obolibrary.org/obo/CHEBI_28112> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R729363-CHEBI_27698 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R729363>,
+        <http://purl.obolibrary.org/obo/CHEBI_27698> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R730262-CHEBI_28112 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R730262>,
+        <http://purl.obolibrary.org/obo/CHEBI_28112> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R734351-CHEBI_18248 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734351>,
+        <http://purl.obolibrary.org/obo/CHEBI_18248> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R734517-CHEBI_16646 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734517>,
+        <http://purl.obolibrary.org/obo/CHEBI_16646> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R734526-CHEBI_28659 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R734526>,
+        <http://purl.obolibrary.org/obo/CHEBI_28659> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R735319-CHEBI_27306 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735319>,
+        <http://purl.obolibrary.org/obo/CHEBI_27306> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R735342-CHEBI_27300 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R735342>,
+        <http://purl.obolibrary.org/obo/CHEBI_27300> ;
+    tsotsa:confidence 94.74 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737269-CHEBI_18248 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737269>,
+        <http://purl.obolibrary.org/obo/CHEBI_18248> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737277-CHEBI_28659 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737277>,
+        <http://purl.obolibrary.org/obo/CHEBI_28659> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+tsotsa-align:R737303-CHEBI_28694 a prov:Entity ;
+    dcterms:source <https://tsotsa.org/graph/food-kg> ;
+    prov:wasDerivedFrom <http://orkg.org/orkg/resource/R737303>,
+        <http://purl.obolibrary.org/obo/CHEBI_28694> ;
+    tsotsa:confidence 100.0 ;
+    tsotsa:matchMethod "normalized-label-fuzzy:chebi" ;
+    tsotsa:matchRelation "rdf:type" ;
+    tsotsa:reviewStatus "accepted" ;
+    tsotsa:subjectKind "component" .
+
+<http://orkg.org/orkg/resource/R203159> a <http://purl.obolibrary.org/obo/CHEBI_15377> .
+
+<http://orkg.org/orkg/resource/R203160> a <http://purl.obolibrary.org/obo/CHEBI_36080> .
+
+<http://orkg.org/orkg/resource/R203162> a <http://purl.obolibrary.org/obo/CHEBI_18059> .
+
+<http://orkg.org/orkg/resource/R203164> a <http://purl.obolibrary.org/obo/CHEBI_16646> .
+
+<http://orkg.org/orkg/resource/R203167> a <http://purl.obolibrary.org/obo/CHEBI_26708> .
+
+<http://orkg.org/orkg/resource/R203168> a <http://purl.obolibrary.org/obo/CHEBI_26216> .
+
+<http://orkg.org/orkg/resource/R203169> a <http://purl.obolibrary.org/obo/CHEBI_22984> .
+
+<http://orkg.org/orkg/resource/R203170> a <http://purl.obolibrary.org/obo/CHEBI_25107> .
+
+<http://orkg.org/orkg/resource/R203171> a <http://purl.obolibrary.org/obo/CHEBI_18248> .
+
+<http://orkg.org/orkg/resource/R203172> a <http://purl.obolibrary.org/obo/CHEBI_28659> .
+
+<http://orkg.org/orkg/resource/R203173> a <http://purl.obolibrary.org/obo/CHEBI_27363> .
+
+<http://orkg.org/orkg/resource/R203174> a <http://purl.obolibrary.org/obo/CHEBI_28694> .
+
+<http://orkg.org/orkg/resource/R203176> a <http://purl.obolibrary.org/obo/CHEBI_18291> .
+
+<http://orkg.org/orkg/resource/R203177> a <http://purl.obolibrary.org/obo/CHEBI_12777> .
+
+<http://orkg.org/orkg/resource/R203178> a <http://purl.obolibrary.org/obo/CHEBI_50211> .
+
+<http://orkg.org/orkg/resource/R203184> a <http://purl.obolibrary.org/obo/CHEBI_27300> .
+
+<http://orkg.org/orkg/resource/R203185> a <http://purl.obolibrary.org/obo/CHEBI_33234> .
+
+<http://orkg.org/orkg/resource/R203186> a <http://purl.obolibrary.org/obo/CHEBI_28384> .
+
+<http://orkg.org/orkg/resource/R203188> a <http://purl.obolibrary.org/obo/CHEBI_176838> .
+
+<http://orkg.org/orkg/resource/R203190> a <http://purl.obolibrary.org/obo/CHEBI_27306> .
+
+<http://orkg.org/orkg/resource/R203194> a <http://purl.obolibrary.org/obo/CHEBI_176783> .
+
+<http://orkg.org/orkg/resource/R203197> a <http://purl.obolibrary.org/obo/CHEBI_16113> .
+
+<http://orkg.org/orkg/resource/R203611> a <http://purl.obolibrary.org/obo/CHEBI_27568> .
+
+<http://orkg.org/orkg/resource/R203613> a <http://purl.obolibrary.org/obo/CHEBI_17579> .
+
+<http://orkg.org/orkg/resource/R203615> a <http://purl.obolibrary.org/obo/CHEBI_26948> .
+
+<http://orkg.org/orkg/resource/R203616> a <http://purl.obolibrary.org/obo/CHEBI_17015> .
+
+<http://orkg.org/orkg/resource/R203617> a <http://purl.obolibrary.org/obo/CHEBI_27306> .
+
+<http://orkg.org/orkg/resource/R203619> a <http://purl.obolibrary.org/obo/CHEBI_176843> .
+
+<http://orkg.org/orkg/resource/R204339> a <http://purl.obolibrary.org/obo/CHEBI_27897> .
+
+<http://orkg.org/orkg/resource/R204340> a <http://purl.obolibrary.org/obo/CHEBI_26986> .
+
+<http://orkg.org/orkg/resource/R204341> a <http://purl.obolibrary.org/obo/CHEBI_24898> .
+
+<http://orkg.org/orkg/resource/R204342> a <http://purl.obolibrary.org/obo/CHEBI_25017> .
+
+<http://orkg.org/orkg/resource/R204343> a <http://purl.obolibrary.org/obo/CHEBI_25094> .
+
+<http://orkg.org/orkg/resource/R204344> a <http://purl.obolibrary.org/obo/CHEBI_17376> .
+
+<http://orkg.org/orkg/resource/R204345> a <http://purl.obolibrary.org/obo/CHEBI_27570> .
+
+<http://orkg.org/orkg/resource/R204346> a <http://purl.obolibrary.org/obo/CHEBI_26271> .
+
+<http://orkg.org/orkg/resource/R204348> a <http://purl.obolibrary.org/obo/CHEBI_18237> .
+
+<http://orkg.org/orkg/resource/R204349> a <http://purl.obolibrary.org/obo/CHEBI_27266> .
+
+<http://orkg.org/orkg/resource/R204350> a <http://purl.obolibrary.org/obo/CHEBI_28044> .
+
+<http://orkg.org/orkg/resource/R204351> a <http://purl.obolibrary.org/obo/CHEBI_16811> .
+
+<http://orkg.org/orkg/resource/R204352> a <http://purl.obolibrary.org/obo/CHEBI_22660> .
+
+<http://orkg.org/orkg/resource/R204354> a <http://purl.obolibrary.org/obo/CHEBI_18186> .
+
+<http://orkg.org/orkg/resource/R204355> a <http://purl.obolibrary.org/obo/CHEBI_29016> .
+
+<http://orkg.org/orkg/resource/R204356> a <http://purl.obolibrary.org/obo/CHEBI_16449> .
+
+<http://orkg.org/orkg/resource/R204357> a <http://purl.obolibrary.org/obo/CHEBI_17822> .
+
+<http://orkg.org/orkg/resource/R204358> a <http://purl.obolibrary.org/obo/CHEBI_15428> .
+
+<http://orkg.org/orkg/resource/R691541> a <http://purl.obolibrary.org/obo/CHEBI_27363> .
+
+<http://orkg.org/orkg/resource/R693130> a <http://purl.obolibrary.org/obo/CHEBI_28694> .
+
+<http://orkg.org/orkg/resource/R693137> a <http://purl.obolibrary.org/obo/CHEBI_25107> .
+
+<http://orkg.org/orkg/resource/R693140> a <http://purl.obolibrary.org/obo/CHEBI_17401> .
+
+<http://orkg.org/orkg/resource/R693143> a <http://purl.obolibrary.org/obo/CHEBI_18248> .
+
+<http://orkg.org/orkg/resource/R707923> a <http://purl.obolibrary.org/obo/CHEBI_36080> .
+
+<http://orkg.org/orkg/resource/R707938> a <http://purl.obolibrary.org/obo/CHEBI_18059> .
+
+<http://orkg.org/orkg/resource/R707946> a <http://purl.obolibrary.org/obo/CHEBI_16646> .
+
+<http://orkg.org/orkg/resource/R708208> a <http://purl.obolibrary.org/obo/CHEBI_36080> .
+
+<http://orkg.org/orkg/resource/R710075> a <http://purl.obolibrary.org/obo/CHEBI_16113> .
+
+<http://orkg.org/orkg/resource/R710088> a <http://purl.obolibrary.org/obo/CHEBI_17992> .
+
+<http://orkg.org/orkg/resource/R710091> a <http://purl.obolibrary.org/obo/CHEBI_17401> .
+
+<http://orkg.org/orkg/resource/R711393> a <http://purl.obolibrary.org/obo/CHEBI_18059> .
+
+<http://orkg.org/orkg/resource/R713212> a <http://purl.obolibrary.org/obo/CHEBI_22984> .
+
+<http://orkg.org/orkg/resource/R713215> a <http://purl.obolibrary.org/obo/CHEBI_16646> .
+
+<http://orkg.org/orkg/resource/R713218> a <http://purl.obolibrary.org/obo/CHEBI_16113> .
+
+<http://orkg.org/orkg/resource/R713231> a <http://purl.obolibrary.org/obo/CHEBI_18248> .
+
+<http://orkg.org/orkg/resource/R713234> a <http://purl.obolibrary.org/obo/CHEBI_25107> .
+
+<http://orkg.org/orkg/resource/R713237> a <http://purl.obolibrary.org/obo/CHEBI_18291> .
+
+<http://orkg.org/orkg/resource/R713240> a <http://purl.obolibrary.org/obo/CHEBI_15940> .
+
+<http://orkg.org/orkg/resource/R713247> a <http://purl.obolibrary.org/obo/CHEBI_25681> .
+
+<http://orkg.org/orkg/resource/R713255> a <http://purl.obolibrary.org/obo/CHEBI_36009> .
+
+<http://orkg.org/orkg/resource/R713258> a <http://purl.obolibrary.org/obo/CHEBI_28659> .
+
+<http://orkg.org/orkg/resource/R713267> a <http://purl.obolibrary.org/obo/CHEBI_26216> .
+
+<http://orkg.org/orkg/resource/R713279> a <http://purl.obolibrary.org/obo/CHEBI_36080> .
+
+<http://orkg.org/orkg/resource/R713290> a <http://purl.obolibrary.org/obo/CHEBI_17015> .
+
+<http://orkg.org/orkg/resource/R713297> a <http://purl.obolibrary.org/obo/CHEBI_27568> .
+
+<http://orkg.org/orkg/resource/R713306> a <http://purl.obolibrary.org/obo/CHEBI_26708> .
+
+<http://orkg.org/orkg/resource/R713316> a <http://purl.obolibrary.org/obo/CHEBI_18385> .
+
+<http://orkg.org/orkg/resource/R713337> a <http://purl.obolibrary.org/obo/CHEBI_12777> .
+
+<http://orkg.org/orkg/resource/R713340> a <http://purl.obolibrary.org/obo/CHEBI_27306> .
+
+<http://orkg.org/orkg/resource/R713343> a <http://purl.obolibrary.org/obo/CHEBI_176783> .
+
+<http://orkg.org/orkg/resource/R713347> a <http://purl.obolibrary.org/obo/CHEBI_28384> .
+
+<http://orkg.org/orkg/resource/R713351> a <http://purl.obolibrary.org/obo/CHEBI_15377> .
+
+<http://orkg.org/orkg/resource/R713356> a <http://purl.obolibrary.org/obo/CHEBI_27363> .
+
+<http://orkg.org/orkg/resource/R715443> a <http://purl.obolibrary.org/obo/CHEBI_12777> .
+
+<http://orkg.org/orkg/resource/R715448> a <http://purl.obolibrary.org/obo/CHEBI_27300> .
+
+<http://orkg.org/orkg/resource/R715451> a <http://purl.obolibrary.org/obo/CHEBI_33234> .
+
+<http://orkg.org/orkg/resource/R715454> a <http://purl.obolibrary.org/obo/CHEBI_176783> .
+
+<http://orkg.org/orkg/resource/R715457> a <http://purl.obolibrary.org/obo/CHEBI_17015> .
+
+<http://orkg.org/orkg/resource/R715462> a <http://purl.obolibrary.org/obo/CHEBI_15940> .
+
+<http://orkg.org/orkg/resource/R715465> a <http://purl.obolibrary.org/obo/CHEBI_27306> .
+
+<http://orkg.org/orkg/resource/R715467> a <http://purl.obolibrary.org/obo/CHEBI_67011> .
+
+<http://orkg.org/orkg/resource/R715469> a <http://purl.obolibrary.org/obo/CHEBI_176843> .
+
+<http://orkg.org/orkg/resource/R715471> a <http://purl.obolibrary.org/obo/CHEBI_7916> .
+
+<http://orkg.org/orkg/resource/R716986> a <http://purl.obolibrary.org/obo/CHEBI_36080> .
+
+<http://orkg.org/orkg/resource/R717119> a <http://purl.obolibrary.org/obo/CHEBI_18385> .
+
+<http://orkg.org/orkg/resource/R717489> a <http://purl.obolibrary.org/obo/CHEBI_28659> .
+
+<http://orkg.org/orkg/resource/R717513> a <http://purl.obolibrary.org/obo/CHEBI_26216> .
+
+<http://orkg.org/orkg/resource/R722404> a <http://purl.obolibrary.org/obo/CHEBI_28659> .
+
+<http://orkg.org/orkg/resource/R722408> a <http://purl.obolibrary.org/obo/CHEBI_26216> .
+
+<http://orkg.org/orkg/resource/R722449> a <http://purl.obolibrary.org/obo/CHEBI_25107> .
+
+<http://orkg.org/orkg/resource/R722452> a <http://purl.obolibrary.org/obo/CHEBI_22984> .
+
+<http://orkg.org/orkg/resource/R722921> a <http://purl.obolibrary.org/obo/CHEBI_36080> .
+
+<http://orkg.org/orkg/resource/R722955> a <http://purl.obolibrary.org/obo/CHEBI_12777> .
+
+<http://orkg.org/orkg/resource/R723144> a <http://purl.obolibrary.org/obo/CHEBI_28659> .
+
+<http://orkg.org/orkg/resource/R723776> a <http://purl.obolibrary.org/obo/CHEBI_26708> .
+
+<http://orkg.org/orkg/resource/R723781> a <http://purl.obolibrary.org/obo/CHEBI_18248> .
+
+<http://orkg.org/orkg/resource/R723784> a <http://purl.obolibrary.org/obo/CHEBI_27363> .
+
+<http://orkg.org/orkg/resource/R723787> a <http://purl.obolibrary.org/obo/CHEBI_28694> .
+
+<http://orkg.org/orkg/resource/R723790> a <http://purl.obolibrary.org/obo/CHEBI_18291> .
+
+<http://orkg.org/orkg/resource/R724278> a <http://purl.obolibrary.org/obo/CHEBI_28659> .
+
+<http://orkg.org/orkg/resource/R725498> a <http://purl.obolibrary.org/obo/CHEBI_15356> .
+
+<http://orkg.org/orkg/resource/R725762> a <http://purl.obolibrary.org/obo/CHEBI_28838> .
+
+<http://orkg.org/orkg/resource/R726284> a <http://purl.obolibrary.org/obo/CHEBI_22660> .
+
+<http://orkg.org/orkg/resource/R728427> a <http://purl.obolibrary.org/obo/CHEBI_28073> .
+
+<http://orkg.org/orkg/resource/R728430> a <http://purl.obolibrary.org/obo/CHEBI_27638> .
+
+<http://orkg.org/orkg/resource/R728435> a <http://purl.obolibrary.org/obo/CHEBI_30145> .
+
+<http://orkg.org/orkg/resource/R728438> a <http://purl.obolibrary.org/obo/CHEBI_18291> .
+
+<http://orkg.org/orkg/resource/R728441> a <http://purl.obolibrary.org/obo/CHEBI_28112> .
+
+<http://orkg.org/orkg/resource/R728444> a <http://purl.obolibrary.org/obo/CHEBI_27698> .
+
+<http://orkg.org/orkg/resource/R728471> a <http://purl.obolibrary.org/obo/CHEBI_28685> .
+
+<http://orkg.org/orkg/resource/R729256> a <http://purl.obolibrary.org/obo/CHEBI_27638> .
+
+<http://orkg.org/orkg/resource/R729258> a <http://purl.obolibrary.org/obo/CHEBI_28073> .
+
+<http://orkg.org/orkg/resource/R729263> a <http://purl.obolibrary.org/obo/CHEBI_28685> .
+
+<http://orkg.org/orkg/resource/R729277> a <http://purl.obolibrary.org/obo/CHEBI_30145> .
+
+<http://orkg.org/orkg/resource/R729287> a <http://purl.obolibrary.org/obo/CHEBI_28112> .
+
+<http://orkg.org/orkg/resource/R729363> a <http://purl.obolibrary.org/obo/CHEBI_27698> .
+
+<http://orkg.org/orkg/resource/R730262> a <http://purl.obolibrary.org/obo/CHEBI_28112> .
+
+<http://orkg.org/orkg/resource/R734351> a <http://purl.obolibrary.org/obo/CHEBI_18248> .
+
+<http://orkg.org/orkg/resource/R734517> a <http://purl.obolibrary.org/obo/CHEBI_16646> .
+
+<http://orkg.org/orkg/resource/R734526> a <http://purl.obolibrary.org/obo/CHEBI_28659> .
+
+<http://orkg.org/orkg/resource/R735319> a <http://purl.obolibrary.org/obo/CHEBI_27306> .
+
+<http://orkg.org/orkg/resource/R735342> a <http://purl.obolibrary.org/obo/CHEBI_27300> .
+
+<http://orkg.org/orkg/resource/R737269> a <http://purl.obolibrary.org/obo/CHEBI_18248> .
+
+<http://orkg.org/orkg/resource/R737277> a <http://purl.obolibrary.org/obo/CHEBI_28659> .
+
+<http://orkg.org/orkg/resource/R737303> a <http://purl.obolibrary.org/obo/CHEBI_28694> .
+

@@ -1,0 +1,15 @@
+{
+  "baseline_ranking_file": "data/context/chebi_component_llm_gpt4o_mini.jsonl",
+  "baseline_ranking_sha256": "549af64639a31d01e8138ff34ed55a69028f3c81873ff1b96cca36b9eb5220c6",
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "excluded_facets": [],
+  "input_sha256": "5e031bb48f370b9fb6ff3218c5878faa414f32e68bff9fea4d9f91fd4555710a",
+  "max_tokens": 256,
+  "max_value_chars": 240,
+  "max_values_per_facet": 12,
+  "model": "gpt-4o-mini-2024-07-18",
+  "prompt_version": "baseline-anchored-graph-context-v1",
+  "schema_version": 1,
+  "seed": 42,
+  "temperature": 0.0
+}

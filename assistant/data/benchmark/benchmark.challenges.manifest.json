@@ -1,0 +1,46 @@
+{
+  "release": {
+    "release_version": "v2.1.0",
+    "graph_file": "tsotsa_food_kg_v2.1.0.ttl",
+    "manifest_file": "manifest.json",
+    "size_bytes": 41076522,
+    "sha256": "23a0af9ba8a849a4349e417aa64e3a4f781b7babeb4831bd15d36ec8dd4ea0d8",
+    "triple_count": 994965
+  },
+  "seed": 42,
+  "source_benchmark": {
+    "file": "benchmark.test.jsonl",
+    "sha256": "c8f4c7d0ea461205793a29266d3928f18c254c6cc0bda82f33838fc87f0eafc1"
+  },
+  "robustness": {
+    "file": "benchmark.robustness.jsonl",
+    "sha256": "dcbf0e96f7179c197449a8efb65742803a1316e017f66d82209a9f30b9538b93",
+    "case_count": 100,
+    "perturbation_counts": {
+      "entity_typo": 31,
+      "missing_space": 21,
+      "case_noise": 23,
+      "grammatical_noise": 25
+    },
+    "category_counts": {
+      "food_composition": 20,
+      "geographic_provenance": 20,
+      "ingredient_relation": 20,
+      "nutrient_comparison": 20,
+      "nutrient_lookup": 20
+    }
+  },
+  "abstention": {
+    "file": "benchmark.abstention.jsonl",
+    "sha256": "80144415353a3f0ec4b224fc22567a253a6a94898bbdb23f830cdfc8eab297c3",
+    "case_count": 50,
+    "challenge_type": "unsupported_relation"
+  },
+  "validation": {
+    "valid": true,
+    "issue_count": 0,
+    "issues": [],
+    "robustness_case_count": 100,
+    "abstention_case_count": 50
+  }
+}

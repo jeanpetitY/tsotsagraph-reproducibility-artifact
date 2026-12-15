@@ -1,0 +1,13 @@
+condition,perturbation,case_count,clean_accuracy,noisy_accuracy,coverage
+kg_query,case_noise,23,1.0,1.0,1.0
+kg_query,entity_typo,31,0.935484,0.0,0.064516
+kg_query,grammatical_noise,25,1.0,0.8,0.8
+kg_query,missing_space,21,0.952381,0.47619,0.52381
+semantic_rag,case_noise,23,0.608696,0.608696,0.913043
+semantic_rag,entity_typo,31,0.774194,0.741935,1.0
+semantic_rag,grammatical_noise,25,0.72,0.68,1.0
+semantic_rag,missing_space,21,0.761905,0.761905,0.904762
+hybrid_kag,case_noise,23,1.0,1.0,1.0
+hybrid_kag,entity_typo,31,0.967742,0.612903,0.774194
+hybrid_kag,grammatical_noise,25,1.0,0.8,0.8
+hybrid_kag,missing_space,21,1.0,0.857143,0.904762

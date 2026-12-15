@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "input_file": "data/context/ncit_component_embedding.jsonl",
+  "input_sha256": "70e6f333c96111f5b1b9440ce7bc6b9ac05e3f6f1f1c103f1bbf3971772457aa",
+  "gold_file": "data/gold/ncit/ncit_component_reviewed.csv",
+  "split_file": "data/splits/ncit_component_split.json",
+  "tuned_partition": "development",
+  "objective": "f1",
+  "configuration_count": 30,
+  "best": {
+    "parameters": {
+      "accept_threshold": 0.7,
+      "min_margin": 0.01
+    },
+    "metrics": {
+      "reviewed_subject_count": 42,
+      "evaluable_subject_count": 36,
+      "negative_subject_count": 6,
+      "missing_subject_count": 0,
+      "prediction_count": 20,
+      "correct_prediction_count": 17,
+      "precision": 0.85,
+      "recall": 0.4722,
+      "f1": 0.6071,
+      "coverage": 0.4762,
+      "hits_at_1": 0.5278,
+      "hits_at_5": 1.0,
+      "mrr": 0.7245
+    }
+  },
+  "top_configurations": [
+    {
+      "parameters": {
+        "accept_threshold": 0.7,
+        "min_margin": 0.01
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 20,
+        "correct_prediction_count": 17,
+        "precision": 0.85,
+        "recall": 0.4722,
+        "f1": 0.6071,
+        "coverage": 0.4762,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    },
+    {
+      "parameters": {
+        "accept_threshold": 0.75,
+        "min_margin": 0.01
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 20,
+        "correct_prediction_count": 17,
+        "precision": 0.85,
+        "recall": 0.4722,
+        "f1": 0.6071,
+        "coverage": 0.4762,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    },
+    {
+      "parameters": {
+        "accept_threshold": 0.8,
+        "min_margin": 0.01
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 20,
+        "correct_prediction_count": 17,
+        "precision": 0.85,
+        "recall": 0.4722,
+        "f1": 0.6071,
+        "coverage": 0.4762,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    },
+    {
+      "parameters": {
+        "accept_threshold": 0.85,
+        "min_margin": 0.01
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 15,
+        "correct_prediction_count": 13,
+        "precision": 0.8667,
+        "recall": 0.3611,
+        "f1": 0.5098,
+        "coverage": 0.3571,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    },
+    {
+      "parameters": {
+        "accept_threshold": 0.7,
+        "min_margin": 0.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 42,
+        "correct_prediction_count": 19,
+        "precision": 0.4524,
+        "recall": 0.5278,
+        "f1": 0.4872,
+        "coverage": 1.0,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    },
+    {
+      "parameters": {
+        "accept_threshold": 0.75,
+        "min_margin": 0.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 42,
+        "correct_prediction_count": 19,
+        "precision": 0.4524,
+        "recall": 0.5278,
+        "f1": 0.4872,
+        "coverage": 1.0,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    },
+    {
+      "parameters": {
+        "accept_threshold": 0.8,
+        "min_margin": 0.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 42,
+        "correct_prediction_count": 19,
+        "precision": 0.4524,
+        "recall": 0.5278,
+        "f1": 0.4872,
+        "coverage": 1.0,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    },
+    {
+      "parameters": {
+        "accept_threshold": 0.85,
+        "min_margin": 0.0
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 30,
+        "correct_prediction_count": 15,
+        "precision": 0.5,
+        "recall": 0.4167,
+        "f1": 0.4545,
+        "coverage": 0.7143,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    },
+    {
+      "parameters": {
+        "accept_threshold": 0.7,
+        "min_margin": 0.02
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 8,
+        "correct_prediction_count": 6,
+        "precision": 0.75,
+        "recall": 0.1667,
+        "f1": 0.2727,
+        "coverage": 0.1905,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    },
+    {
+      "parameters": {
+        "accept_threshold": 0.75,
+        "min_margin": 0.02
+      },
+      "metrics": {
+        "reviewed_subject_count": 42,
+        "evaluable_subject_count": 36,
+        "negative_subject_count": 6,
+        "missing_subject_count": 0,
+        "prediction_count": 8,
+        "correct_prediction_count": 6,
+        "precision": 0.75,
+        "recall": 0.1667,
+        "f1": 0.2727,
+        "coverage": 0.1905,
+        "hits_at_1": 0.5278,
+        "hits_at_5": 1.0,
+        "mrr": 0.7245
+      }
+    }
+  ]
+}

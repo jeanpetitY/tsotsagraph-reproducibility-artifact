@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "protocol": "complete-vocabulary-equal-second-call-no-rdf-v1",
+  "inputs": {
+    "context": {
+      "path": "data/end_to_end/ncit-components/ncit_context_qwen3_8b_test.jsonl",
+      "sha256": "4afd92ff5d44c2465ae3521209fda1e6902da503b0c49b2108221583b4235215"
+    },
+    "control": {
+      "path": "data/end_to_end/ncit-components/ncit_no_graph_equal_call_qwen3_8b_test.jsonl",
+      "sha256": "c2e15c2fcdc457326e1fad7ea5d659de41a5be21087a4bea72bf0e0b37f09893"
+    },
+    "gold": {
+      "path": "data/end_to_end/ncit-components/output-audit/evaluation/ncit_component_extended_gold_with_label_control.csv",
+      "sha256": "6f84ad69db3a3c7080d2d23c24fed7a9618fee25e4f91840ccadf594d7aeb8de"
+    }
+  },
+  "shared_source_count": 110,
+  "gold_positive_source_count": 105,
+  "unjudged_control_prediction_count": 1,
+  "unjudged_control_predictions": [
+    {
+      "subject_iri": "http://orkg.org/orkg/resource/R722404",
+      "subject_label": "P",
+      "target_iri": "http://purl.obolibrary.org/obo/NCIT_C47934",
+      "target_label": "Phosphorus",
+      "evaluation_policy": "counted_as_incorrect"
+    }
+  ],
+  "unjudged_policy": "Previously unjudged predictions are conservatively counted as incorrect.",
+  "paired_on_gold_positive_sources": {
+    "context_correct": 85,
+    "control_correct": 71,
+    "context_corrections": 14,
+    "context_regressions": 0,
+    "accuracy_delta": 0.13333333333333333,
+    "accuracy_delta_bootstrap_ci_95": [
+      0.0761904761904762,
+      0.2
+    ],
+    "mcnemar_exact_two_sided_p": 0.0001220703125
+  },
+  "bootstrap": {
+    "unit": "source",
+    "samples": 10000,
+    "seed": 42
+  }
+}

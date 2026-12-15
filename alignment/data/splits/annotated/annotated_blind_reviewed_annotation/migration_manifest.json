@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-09-15T16:07:34.900538+00:00",
+  "purpose": "Migrate independent annotations to the corrected component-label sample.",
+  "blind_manifest": "alignment/data/agreement/manifest.json",
+  "blind_manifest_sha256": "3e0b8580585d77ddb1bc03a24138d0c9bc96a3e199a58f00a7c228078d42b6c8",
+  "superseded_annotations": "alignment/data/agreement/superseded/component-label-parser-v1/second-annotator",
+  "consensus_note_prefix": "consensus post-parser correction",
+  "policy": {
+    "independent": "Copied only when the complete source candidate group and displayed labels were unchanged.",
+    "consensus": "Completed from the expert-reviewed gold file after parser correction and excluded from independent agreement."
+  },
+  "tasks": [
+    {
+      "slug": "foodon_food",
+      "annotation_file": "alignment/data/splits/annotated/annotated_blind_reviewed_annotation/foodon_food.csv",
+      "annotation_sha256": "fc44583ca790de530b5c83318c5abf09bd7fa43c8a9dd0100d1b24e79f85b90a",
+      "rows": 51,
+      "sources": 50,
+      "independent_sources": 50,
+      "consensus_sources": 0,
+      "pending_rows": 0
+    },
+    {
+      "slug": "foodon_ingredient",
+      "annotation_file": "alignment/data/splits/annotated/annotated_blind_reviewed_annotation/foodon_ingredient.csv",
+      "annotation_sha256": "d5eaf41b040022498455448f715e4e48135fb4c9602662644fbfef564013e9d2",
+      "rows": 101,
+      "sources": 100,
+      "independent_sources": 100,
+      "consensus_sources": 0,
+      "pending_rows": 0
+    },
+    {
+      "slug": "foodkg_food",
+      "annotation_file": "alignment/data/splits/annotated/annotated_blind_reviewed_annotation/foodkg_food.csv",
+      "annotation_sha256": "b40aec0fc93774ac079f9efbb3ee8bdddf0f0de01311925d327cad5239c5c375",
+      "rows": 134,
+      "sources": 50,
+      "independent_sources": 50,
+      "consensus_sources": 0,
+      "pending_rows": 0
+    },
+    {
+      "slug": "foodkg_ingredient",
+      "annotation_file": "alignment/data/splits/annotated/annotated_blind_reviewed_annotation/foodkg_ingredient.csv",
+      "annotation_sha256": "fb3813d96a94122b5eb8752a0858638b4568257486c221d8f91b44c7dfdfcf84",
+      "rows": 214,
+      "sources": 150,
+      "independent_sources": 150,
+      "consensus_sources": 0,
+      "pending_rows": 0,
+      "pre_freeze_revision": "alignment/data/agreement/revised/revision-manifest.json"
+    },
+    {
+      "slug": "fdc_component",
+      "annotation_file": "alignment/data/splits/annotated/annotated_blind_reviewed_annotation/fdc_component.csv",
+      "annotation_sha256": "86990e015e10edaa0c378e7d989d23ba783d4917ad3eb1012e4007ec18dac49c",
+      "rows": 82,
+      "sources": 50,
+      "independent_sources": 44,
+      "consensus_sources": 6,
+      "pending_rows": 0
+    },
+    {
+      "slug": "chebi_component",
+      "annotation_file": "alignment/data/splits/annotated/annotated_blind_reviewed_annotation/chebi_component.csv",
+      "annotation_sha256": "35cd9b719f86455994ae3ef76b318cf0c589469964b5ea3f3d8a8ae2001e0a71",
+      "rows": 107,
+      "sources": 50,
+      "independent_sources": 45,
+      "consensus_sources": 5,
+      "pending_rows": 0
+    },
+    {
+      "slug": "ncit_component",
+      "annotation_file": "alignment/data/splits/annotated/annotated_blind_reviewed_annotation/ncit_component.csv",
+      "annotation_sha256": "f6e5fc819aadc7f65bb4ff1188efe3d6f61dfda94dda2fa23f08bc7774ba7dc2",
+      "rows": 136,
+      "sources": 50,
+      "independent_sources": 45,
+      "consensus_sources": 5,
+      "pending_rows": 0
+    }
+  ],
+  "totals": {
+    "rows": 825,
+    "sources": 500,
+    "independent_sources": 484,
+    "consensus_sources": 16,
+    "pending_rows": 0
+  }
+}

@@ -1,0 +1,9 @@
+scope,sampled_sources,population_sources,exact_target_agreement,binary_match_agreement,binary_cohen_kappa,binary_gwet_ac1,relation_agreement,relation_cohen_kappa
+FoodOn foods,50,193.0,0.9211,0.9211,0.1073,0.9137,1.0000,NA
+FoodOn ingredients,100,603.0,0.9290,0.9290,0.1470,0.9228,1.0000,NA
+FoodKG foods,50,102.0,0.4902,0.4902,0.1311,0.0616,1.0000,NA
+FoodKG ingredients,150,921.0,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000
+FDC components,44,168.0,0.9754,0.9754,0.0000,0.9748,0.9210,0.7022
+ChEBI components,45,139.0,1.0000,1.0000,1.0000,1.0000,1.0000,NA
+NCIT components,45,148.0,0.9547,0.9773,0.9094,0.9698,1.0000,NA
+Overall (post-stratified),484,2274.0,0.9468,0.9483,0.6275,0.9401,0.9937,0.9900

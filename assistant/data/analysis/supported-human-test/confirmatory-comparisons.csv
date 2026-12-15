@@ -1,0 +1,4 @@
+hypothesis,reference,comparator,preregistered_direction,accuracy_difference,accuracy_difference_ci95,reference_correct_comparator_wrong,reference_wrong_comparator_correct,discordant_pairs,p_value,holm_adjusted_p_value,significant_at_0_05,hypothesis_supported
+H1,hybrid_kag,semantic_rag,greater,-0.16,"[-0.29, -0.04]",13,29,42,0.019520472782460274,0.03904094556492055,True,False
+H2,kg_query_only,llm_only,greater,0.4,"[0.29, 0.51]",44,4,48,1.5138326148189662e-09,4.541497844456899e-09,True,True
+H3,hybrid_kag,kg_query_only,two_sided,0.01,"[-0.02, 0.04]",2,1,3,1.0,1.0,False,False

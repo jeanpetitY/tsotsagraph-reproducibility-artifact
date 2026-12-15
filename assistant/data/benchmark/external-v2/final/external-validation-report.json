@@ -1,0 +1,29 @@
+{
+  "questions_file": "external-questions.jsonl",
+  "questions_sha256": "14c490c5fa9bfcda725994e9380601f15fdb0154c27cd55e5c42eafb8aac402e",
+  "annotations_file": "external-gold-annotation.csv",
+  "annotations_sha256": "9b62529cbaa8802c809f9bed7714567dc6deab4a3dbfbbe7f7600d522529865b",
+  "submitted_question_count": 296,
+  "retained_question_count": 296,
+  "excluded_question_count": 0,
+  "status_counts": {
+    "ambiguous": 36,
+    "answerable": 24,
+    "partially_answerable": 3,
+    "unsupported": 233
+  },
+  "category_counts": {
+    "common_name": 4,
+    "eaten_with": 13,
+    "food_group": 31,
+    "geographic_provenance": 4,
+    "ingredient_relation": 59,
+    "nutrient_comparison": 76,
+    "nutrient_lookup": 63,
+    "scientific_name": 40,
+    "unsupported": 6
+  },
+  "issue_count": 0,
+  "valid": true,
+  "issues": []
+}

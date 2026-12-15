@@ -1,0 +1,84 @@
+{
+  "gold_used_during_generation": false,
+  "inputs": {
+    "entity-map.csv": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/entity-map.csv",
+      "sha256": "01f72ccbe176511fbc8c375ba53b82243b54e60e2b80d33a97244127e989cb99",
+      "size_bytes": 44793179
+    },
+    "manifest.json": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/manifest.json",
+      "sha256": "16a6e5b99cb2bef98cd7d2b6f1a8521d8fc29fbb21805fd0410475ca97e1b9e9",
+      "size_bytes": 2473
+    },
+    "reference.tsv": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/reference.tsv",
+      "sha256": "b0fa30f2a1da79b27bdf770f16e93537c6e54a67e9383a9e7e0e502aa3de0bef",
+      "size_bytes": 20532
+    },
+    "source-proxy.owl": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/source-proxy.owl",
+      "sha256": "54bf458ca87bc09c0984048004f5618011cd0e801442feba6e56d0fb7bd97f39",
+      "size_bytes": 29826
+    },
+    "target-proxy.owl": {
+      "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/ncit-components/target-proxy.owl",
+      "sha256": "405dd88b83a409b917ea0532dfe6098a070f45a91eb77b402f996ffef872f8a3",
+      "size_bytes": 91946898
+    }
+  },
+  "java": "java",
+  "log": {
+    "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/results/ncit-components/logmap-4.0/logmap.log",
+    "sha256": "169f24774e13a79b6341d6c41c58f159e180701e87e9028aa70afdf8712b6fbb",
+    "size_bytes": 16
+  },
+  "max_memory": "25G",
+  "metrics": {
+    "candidate_recall_at_k": 0.4731182795698925,
+    "coverage": 0.6818181818181818,
+    "f1": 0.36904761904761907,
+    "gold_positive_count": 93,
+    "native_alignment_f1": 0.4444444444444444,
+    "native_alignment_precision": 0.41904761904761906,
+    "native_alignment_predicted_count": 105,
+    "native_alignment_recall": 0.4731182795698925,
+    "native_alignment_true_positive_count": 44,
+    "precision": 0.41333333333333333,
+    "predicted_count": 75,
+    "recall": 0.3333333333333333,
+    "source_count": 110,
+    "top1_accuracy": 0.2818181818181818,
+    "true_positive_count": 31
+  },
+  "native_alignment": {
+    "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/results/ncit-components/logmap-4.0/native/logmap2_mappings.rdf",
+    "sha256": "4fcf28692f02a9995283ab82b9faaae6c04de1a4c7f4f475c509167af978964a",
+    "size_bytes": 40564
+  },
+  "official_archive_sha256": "b807c02092e420562e0e010fedfc04f146bca3deb2dbc076ac9caab4237cd3f2",
+  "official_release_url": "https://github.com/ernestojimenezruiz/logmap-matcher/releases/download/logmap-matcher-july-2021/logmap-matcher-standalone-july-2021.zip",
+  "peak_child_rss_mib": 5560.5546875,
+  "predictions": {
+    "path": "${ARTIFACT_ROOT}/alignment/data/established_matchers/results/ncit-components/logmap-4.0/predictions.jsonl",
+    "sha256": "99ac4ba1529d117328062a3a41e6d890e10a254d6c6a603955a1cc57fb1fca0f",
+    "size_bytes": 17373
+  },
+  "release": "logmap-matcher-july-2021",
+  "runtime_seconds": 21.11076154652983,
+  "schema_version": 1,
+  "software": {
+    "jar": {
+      "path": "${ARTIFACT_ROOT}/alignment/established_matchers/tools/logmap-4.0/logmap-matcher-4.0.jar",
+      "sha256": "e0b217156ffece911c472cc2cb2b25e7948b3c46801037e0161c3a752332d6a3",
+      "size_bytes": 3393718
+    },
+    "parameters": {
+      "path": "${ARTIFACT_ROOT}/alignment/established_matchers/tools/logmap-4.0/parameters.txt",
+      "sha256": "01826f9c02c521978106e215ff3cb6ae810004a948d71870fa5b7bd75ddfacba",
+      "size_bytes": 7354
+    }
+  },
+  "system": "LogMap",
+  "system_version": "4.0"
+}
