@@ -5,6 +5,11 @@ TSOTSAGraph v2.1.0 release, reviewed alignment data, frozen candidate and model
 outputs, the nutrition-QA benchmark, predictions, statistical reports, and the
 code and configurations needed to verify the reported results.
 
+## Prerequisites
+
+- **Python 3.14+** — the project includes a `.python-version` file for tool compatibility
+- **[uv](https://docs.astral.sh/uv/)** — used as the package manager, build system, and script runner
+
 ## Quick verification
 
 From the extracted artifact root, first verify the paper-facing claim registry:
